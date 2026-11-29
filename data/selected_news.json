@@ -1,43 +1,87 @@
 {
-  "generated_at": "2026-11-29T15:45:58.877022+00:00",
-  "candidate_count": 66,
+  "generated_at": "2026-11-29T20:50:19.230243+00:00",
+  "candidate_count": 72,
   "event_group_count": 48,
-  "multi_publisher_event_count": 6,
+  "multi_publisher_event_count": 9,
   "selection_count": 3,
   "target_count": 3,
   "note": "Trend score is a heuristic proxy based on distinct publisher coverage, discovery-feed repetition and recency; it is not a measured view/share count. Selected items still require verification and visual-rights review.",
   "items": [
     {
-      "title": "Yavuz Bingöl ameliyat olamadı: Eşi sağlık durumunu açıkladı",
-      "normalized_title": "yavuz bingol ameliyat olamadi esi saglik durumunu acikladi",
-      "url": "https://www.cumhuriyet.com.tr/yasam/yavuz-bingol-ameliyat-olamadi-esi-saglik-durumunu-acikladi-2560411",
-      "source": "cumhuriyet.com.tr",
+      "title": "Derin Mermerci'den yalı açıklaması: Ekmeğe muhtaç kalsam yine de satmam",
+      "normalized_title": "derin mermerci den yali aciklamasi ekmege muhtac kalsam yine de satmam",
+      "url": "https://t24.com.tr/magazin/derin-mermerciden-yali-aciklamasi-ekmege-muhtac-kalsam-yine-de-satmam,1361525",
+      "source": "t24.com.tr",
       "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
+      "source_domain": "t24.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.350621+00:00",
+      "collected_at": "2026-11-29T20:49:43.634902+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/yasam/yavuz-bingol-ameliyat-olamadi-esi-saglik-durumunu-acikladi-2560411",
-          "title": "Yavuz Bingöl ameliyat olamadı: Eşi sağlık durumunu açıkladı"
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/derin-mermerci-ekmege-muhtac-kalsam-yine-de-satmam-43394866",
+          "title": "Derin Mermerci: Ekmeğe muhtaç kalsam yine de satmam - Magazin Haberleri"
         },
         {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/yavuz-bingol-hala-ameliyat-olamadi-esi-nedenini-acikladi-p385255",
-          "title": "Yavuz Bingöl hala ameliyat olamadı: Eşi nedenini açıkladı"
+          "source": "t24.com.tr",
+          "source_domain": "t24.com.tr",
+          "url": "https://t24.com.tr/magazin/derin-mermerciden-yali-aciklamasi-ekmege-muhtac-kalsam-yine-de-satmam,1361525",
+          "title": "Derin Mermerci'den yalı açıklaması: Ekmeğe muhtaç kalsam yine de satmam"
         }
       ],
       "publisher_domains": [
-        "cumhuriyet.com.tr",
-        "sozcu.com.tr"
+        "hurriyet.com.tr",
+        "t24.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Mustafa Keser'den 48 yıllık eşi Nilüfer Keser'e son veda. \"Sırayı bozdu, benden önce gitmemeliydi\"",
+      "normalized_title": "mustafa keser den 48 yillik esi nilufer keser e son veda sirayi bozdu benden once gitmemeliydi",
+      "url": "https://www.ntv.com.tr/yasam/galeri-mustafa-keserden-48-yillik-esi-nilufer-kesere-son-veda-sirayi-bozdu-benden-once-gitmemeliydi-1752998",
+      "source": "ntv.com.tr",
+      "source_role": "publisher",
+      "source_domain": "ntv.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-29T20:49:43.635176+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "ntv.com.tr",
+          "source_domain": "ntv.com.tr",
+          "url": "https://www.ntv.com.tr/yasam/galeri-mustafa-keserden-48-yillik-esi-nilufer-kesere-son-veda-sirayi-bozdu-benden-once-gitmemeliydi-1752998",
+          "title": "Mustafa Keser'den 48 yıllık eşi Nilüfer Keser'e son veda. \"Sırayı bozdu, benden önce gitmemeliydi\""
+        },
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/mustafa-keser-esine-veda-etti-3930798",
+          "title": "Mustafa Keser 48 yıllık eşi Nilüfer Keser'e veda etti! Nilüfer Keser neden öldü, hastalığı neydi?"
+        }
+      ],
+      "publisher_domains": [
+        "haberturk.com",
+        "ntv.com.tr"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -61,7 +105,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.350786+00:00",
+      "collected_at": "2026-11-29T20:49:43.635974+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -94,50 +138,6 @@
       "verification_status": "manual_review_required",
       "publication_approved": false,
       "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "K-Pop yıldızı Taemin İstanbul'da Türk bayrağıyla sahneye çıktı",
-      "normalized_title": "k pop yildizi taemin istanbul da turk bayragiyla sahneye cikti",
-      "url": "https://www.cumhuriyet.com.tr/magazin/k-pop-yildizi-taemin-istanbul-da-turk-bayragiyla-sahneye-cikti-2560342",
-      "source": "cumhuriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.350978+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/magazin/k-pop-yildizi-taemin-istanbul-da-turk-bayragiyla-sahneye-cikti-2560342",
-          "title": "K-Pop yıldızı Taemin İstanbul'da Türk bayrağıyla sahneye çıktı"
-        },
-        {
-          "source": "odatv.com",
-          "source_domain": "odatv.com",
-          "url": "https://www.odatv.com/kultur-sanat/taemin-turk-bayragiyla-sahnede-istanbul-liminal-konseri-yorumlari-neler-yasandi-120173220",
-          "title": "K-Pop yıldızı Taemin İstanbul'u salladı: Dark romance* rüzgarı"
-        }
-      ],
-      "publisher_domains": [
-        "cumhuriyet.com.tr",
-        "odatv.com"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
     }
   ],
   "event_groups_preview": [
@@ -151,7 +151,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.350040+00:00",
+      "collected_at": "2026-11-29T20:49:43.635637+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -200,57 +200,6 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "The Beach Boys'un kurucularından, efsane şarkıcı Mike Love hayatını kaybetti",
-      "normalized_title": "the beach boys un kurucularindan efsane sarkici mike love hayatini kaybetti",
-      "url": "https://www.ntv.com.tr/dunya/the-beach-boysun-kurucularindan-efsane-sarkici-mike-love-hayatini-kaybetti-1753120",
-      "source": "ntv.com.tr",
-      "source_role": "publisher",
-      "source_domain": "ntv.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.349284+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/magazin/efsane-muzisyen-85-yasinda-hayatini-kaybetti-43394817",
-          "title": "Efsane müzisyen 85 yaşında hayatını kaybetti"
-        },
-        {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/dunya/the-beach-boysun-kurucularindan-efsane-sarkici-mike-love-hayatini-kaybetti-1753120",
-          "title": "The Beach Boys'un kurucularından, efsane şarkıcı Mike Love hayatını kaybetti"
-        },
-        {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/yasam/the-beach-boys-un-kurucusu-mike-love-85-yasinda-hayatini-kaybetti-2560417",
-          "title": "The Beach Boys'un kurucusu Mike Love 85 yaşında hayatını kaybetti"
-        }
-      ],
-      "publisher_domains": [
-        "cumhuriyet.com.tr",
-        "hurriyet.com.tr",
-        "ntv.com.tr"
-      ],
-      "publisher_count": 3,
-      "direct_article_count": 3,
-      "event_member_count": 3,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 30.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
       "title": "Yoğun bakımda tedavi görüyordu. Killa Hakan'dan haftalar sonra güzel haber",
       "normalized_title": "yogun bakimda tedavi goruyordu killa hakan dan haftalar sonra guzel haber",
       "url": "https://www.ntv.com.tr/yasam/yogun-bakimda-tedavi-goruyordu-killa-hakandan-haftalar-sonra-guzel-haber-1752802",
@@ -260,7 +209,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.351204+00:00",
+      "collected_at": "2026-11-29T20:49:43.636309+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -302,36 +251,124 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Yavuz Bingöl ameliyat olamadı: Eşi sağlık durumunu açıkladı",
-      "normalized_title": "yavuz bingol ameliyat olamadi esi saglik durumunu acikladi",
-      "url": "https://www.cumhuriyet.com.tr/yasam/yavuz-bingol-ameliyat-olamadi-esi-saglik-durumunu-acikladi-2560411",
-      "source": "cumhuriyet.com.tr",
+      "title": "The Beach Boys'un kurucularından, efsane şarkıcı Mike Love hayatını kaybetti",
+      "normalized_title": "the beach boys un kurucularindan efsane sarkici mike love hayatini kaybetti",
+      "url": "https://www.ntv.com.tr/dunya/the-beach-boysun-kurucularindan-efsane-sarkici-mike-love-hayatini-kaybetti-1753120",
+      "source": "ntv.com.tr",
       "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
+      "source_domain": "ntv.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.350621+00:00",
+      "collected_at": "2026-11-29T20:49:43.634614+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/yasam/yavuz-bingol-ameliyat-olamadi-esi-saglik-durumunu-acikladi-2560411",
-          "title": "Yavuz Bingöl ameliyat olamadı: Eşi sağlık durumunu açıkladı"
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/magazin/efsane-muzisyen-85-yasinda-hayatini-kaybetti-43394817",
+          "title": "Efsane müzisyen 85 yaşında hayatını kaybetti"
         },
         {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/yavuz-bingol-hala-ameliyat-olamadi-esi-nedenini-acikladi-p385255",
-          "title": "Yavuz Bingöl hala ameliyat olamadı: Eşi nedenini açıkladı"
+          "source": "ntv.com.tr",
+          "source_domain": "ntv.com.tr",
+          "url": "https://www.ntv.com.tr/dunya/the-beach-boysun-kurucularindan-efsane-sarkici-mike-love-hayatini-kaybetti-1753120",
+          "title": "The Beach Boys'un kurucularından, efsane şarkıcı Mike Love hayatını kaybetti"
         }
       ],
       "publisher_domains": [
-        "cumhuriyet.com.tr",
-        "sozcu.com.tr"
+        "hurriyet.com.tr",
+        "ntv.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Derin Mermerci'den yalı açıklaması: Ekmeğe muhtaç kalsam yine de satmam",
+      "normalized_title": "derin mermerci den yali aciklamasi ekmege muhtac kalsam yine de satmam",
+      "url": "https://t24.com.tr/magazin/derin-mermerciden-yali-aciklamasi-ekmege-muhtac-kalsam-yine-de-satmam,1361525",
+      "source": "t24.com.tr",
+      "source_role": "publisher",
+      "source_domain": "t24.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-29T20:49:43.634902+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/derin-mermerci-ekmege-muhtac-kalsam-yine-de-satmam-43394866",
+          "title": "Derin Mermerci: Ekmeğe muhtaç kalsam yine de satmam - Magazin Haberleri"
+        },
+        {
+          "source": "t24.com.tr",
+          "source_domain": "t24.com.tr",
+          "url": "https://t24.com.tr/magazin/derin-mermerciden-yali-aciklamasi-ekmege-muhtac-kalsam-yine-de-satmam,1361525",
+          "title": "Derin Mermerci'den yalı açıklaması: Ekmeğe muhtaç kalsam yine de satmam"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr",
+        "t24.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Mustafa Keser'den 48 yıllık eşi Nilüfer Keser'e son veda. \"Sırayı bozdu, benden önce gitmemeliydi\"",
+      "normalized_title": "mustafa keser den 48 yillik esi nilufer keser e son veda sirayi bozdu benden once gitmemeliydi",
+      "url": "https://www.ntv.com.tr/yasam/galeri-mustafa-keserden-48-yillik-esi-nilufer-kesere-son-veda-sirayi-bozdu-benden-once-gitmemeliydi-1752998",
+      "source": "ntv.com.tr",
+      "source_role": "publisher",
+      "source_domain": "ntv.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-29T20:49:43.635176+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "ntv.com.tr",
+          "source_domain": "ntv.com.tr",
+          "url": "https://www.ntv.com.tr/yasam/galeri-mustafa-keserden-48-yillik-esi-nilufer-kesere-son-veda-sirayi-bozdu-benden-once-gitmemeliydi-1752998",
+          "title": "Mustafa Keser'den 48 yıllık eşi Nilüfer Keser'e son veda. \"Sırayı bozdu, benden önce gitmemeliydi\""
+        },
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/mustafa-keser-esine-veda-etti-3930798",
+          "title": "Mustafa Keser 48 yıllık eşi Nilüfer Keser'e veda etti! Nilüfer Keser neden öldü, hastalığı neydi?"
+        }
+      ],
+      "publisher_domains": [
+        "haberturk.com",
+        "ntv.com.tr"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -355,7 +392,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.350786+00:00",
+      "collected_at": "2026-11-29T20:49:43.635974+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -390,6 +427,94 @@
       "coverage_label": "multi_publisher"
     },
     {
+      "title": "Yavuz Bingöl ameliyat olamadı: Eşi sağlık durumunu açıkladı",
+      "normalized_title": "yavuz bingol ameliyat olamadi esi saglik durumunu acikladi",
+      "url": "https://www.cumhuriyet.com.tr/yasam/yavuz-bingol-ameliyat-olamadi-esi-saglik-durumunu-acikladi-2560411",
+      "source": "cumhuriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "cumhuriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-29T20:49:43.636152+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/yasam/yavuz-bingol-ameliyat-olamadi-esi-saglik-durumunu-acikladi-2560411",
+          "title": "Yavuz Bingöl ameliyat olamadı: Eşi sağlık durumunu açıkladı"
+        },
+        {
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/yavuz-bingol-hala-ameliyat-olamadi-esi-nedenini-acikladi-p385255",
+          "title": "Yavuz Bingöl hala ameliyat olamadı: Eşi nedenini açıkladı"
+        }
+      ],
+      "publisher_domains": [
+        "cumhuriyet.com.tr",
+        "sozcu.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Cem Yiğit Üzümoğlu, Kazım Koyuncu rolü için 19 kilo verdi",
+      "normalized_title": "cem yigit uzumoglu kazim koyuncu rolu icin 19 kilo verdi",
+      "url": "https://www.cumhuriyet.com.tr/magazin/cem-yigit-uzumoglu-kazim-koyuncu-rolu-icin-19-kilo-verdi-2560345",
+      "source": "cumhuriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "cumhuriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-29T20:49:43.636485+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/magazin/cem-yigit-uzumoglu-kazim-koyuncu-rolu-icin-19-kilo-verdi-2560345",
+          "title": "Cem Yiğit Üzümoğlu, Kazım Koyuncu rolü için 19 kilo verdi"
+        },
+        {
+          "source": "milliyet.com.tr",
+          "source_domain": "milliyet.com.tr",
+          "url": "https://www.milliyet.com.tr/magazin/koyuncu-icin-19-kilo-verdi-7709611",
+          "title": "Koyuncu için 19 kilo verdi"
+        }
+      ],
+      "publisher_domains": [
+        "cumhuriyet.com.tr",
+        "milliyet.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
       "title": "K-Pop yıldızı Taemin İstanbul'da Türk bayrağıyla sahneye çıktı",
       "normalized_title": "k pop yildizi taemin istanbul da turk bayragiyla sahneye cikti",
       "url": "https://www.cumhuriyet.com.tr/magazin/k-pop-yildizi-taemin-istanbul-da-turk-bayragiyla-sahneye-cikti-2560342",
@@ -399,7 +524,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.350978+00:00",
+      "collected_at": "2026-11-29T20:49:43.636662+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -434,29 +559,29 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "LVBEL C5 CENGİZ TOPEL SÖZLERİ | Cengiz Topel Kimdir? Lvbel C5 Şarkısında Cengiz Topel Hakkında Ne Dedi?",
-      "normalized_title": "lvbel c5 cengiz topel sozleri cengiz topel kimdir lvbel c5 sarkisinda cengiz topel hakkinda ne dedi",
-      "url": "https://www.cnnturk.com/magazin/galeri/lvbel-c5-cengiz-topel-sozleri-cengiz-topel-kimdir-lvbel-c5-sarkisinda-cengiz-topel-hakkinda-ne-dedi-3499111",
-      "source": "cnnturk.com",
+      "title": "Lvbel C5 Şehit Cengiz Topel'in isminin geçtiği şarkı yaptı: Tepkiler çığ gibi gelince sözleri değiştirdi",
+      "normalized_title": "lvbel c5 sehit cengiz topel in isminin gectigi sarki yapti tepkiler cig gibi gelince sozleri degistirdi",
+      "url": "https://www.sozcu.com.tr/lvbel-c5-sehit-cengiz-topel-in-isminin-gectigi-sarki-yapti-tepkiler-cig-gibi-gelince-sozleri-p385037",
+      "source": "sozcu.com.tr",
       "source_role": "publisher",
-      "source_domain": "cnnturk.com",
+      "source_domain": "sozcu.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.351634+00:00",
+      "collected_at": "2026-11-29T20:49:43.636996+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "cnnturk.com",
-          "source_domain": "cnnturk.com",
-          "url": "https://www.cnnturk.com/magazin/galeri/lvbel-c5-cengiz-topel-sozleri-cengiz-topel-kimdir-lvbel-c5-sarkisinda-cengiz-topel-hakkinda-ne-dedi-3499111",
-          "title": "LVBEL C5 CENGİZ TOPEL SÖZLERİ | Cengiz Topel Kimdir? Lvbel C5 Şarkısında Cengiz Topel Hakkında Ne Dedi?"
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/lvbel-c5-sehit-cengiz-topel-in-isminin-gectigi-sarki-yapti-tepkiler-cig-gibi-gelince-sozleri-p385037",
+          "title": "Lvbel C5 Şehit Cengiz Topel'in isminin geçtiği şarkı yaptı: Tepkiler çığ gibi gelince sözleri değiştirdi"
         }
       ],
       "publisher_domains": [
-        "cnnturk.com"
+        "sozcu.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -480,7 +605,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.348969+00:00",
+      "collected_at": "2026-11-29T20:49:43.634333+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -517,7 +642,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.349059+00:00",
+      "collected_at": "2026-11-29T20:49:43.634407+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -554,7 +679,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.349130+00:00",
+      "collected_at": "2026-11-29T20:49:43.634472+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -591,7 +716,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.349180+00:00",
+      "collected_at": "2026-11-29T20:49:43.634516+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -628,7 +753,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.349345+00:00",
+      "collected_at": "2026-11-29T20:49:43.634672+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -656,6 +781,117 @@
       "coverage_label": "single_publisher"
     },
     {
+      "title": "Beach Boys grubunun kurucusu Mike Love hayatını kaybetti",
+      "normalized_title": "beach boys grubunun kurucusu mike love hayatini kaybetti",
+      "url": "https://www.haberturk.com/magazin/beach-boys-grubunun-kurucusu-mike-love-hayatini-kaybetti-3930996",
+      "source": "haberturk.com",
+      "source_role": "publisher",
+      "source_domain": "haberturk.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-29T20:49:43.634715+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/beach-boys-grubunun-kurucusu-mike-love-hayatini-kaybetti-3930996",
+          "title": "Beach Boys grubunun kurucusu Mike Love hayatını kaybetti"
+        }
+      ],
+      "publisher_domains": [
+        "haberturk.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "\"Mama gönderiyorlar ama bakamıyorlar\"",
+      "normalized_title": "mama gonderiyorlar ama bakamiyorlar",
+      "url": "https://htkulup.haberturk.com/guncel/haber/3930753-babamdan-kalan-evi-satmam",
+      "source": "htkulup.haberturk.com",
+      "source_role": "publisher",
+      "source_domain": "htkulup.haberturk.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-29T20:49:43.634798+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "htkulup.haberturk.com",
+          "source_domain": "htkulup.haberturk.com",
+          "url": "https://htkulup.haberturk.com/guncel/haber/3930753-babamdan-kalan-evi-satmam",
+          "title": "\"Mama gönderiyorlar ama bakamıyorlar\""
+        }
+      ],
+      "publisher_domains": [
+        "htkulup.haberturk.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "200 yıllık mirasından vazgeçmeye niyeti yok! Derin Mermerci’den yalısı için çok net sözler...",
+      "normalized_title": "200 yillik mirasindan vazgecmeye niyeti yok derin mermerci den yalisi icin cok net sozler",
+      "url": "https://www.sabah.com.tr/trend/galeri/magazin/200-yillik-mirasindan-vazgecmeye-niyeti-yok-derin-mermerciden-yalisi-icin-cok-net-sozler",
+      "source": "sabah.com.tr",
+      "source_role": "publisher",
+      "source_domain": "sabah.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-29T20:49:43.634856+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "sabah.com.tr",
+          "source_domain": "sabah.com.tr",
+          "url": "https://www.sabah.com.tr/trend/galeri/magazin/200-yillik-mirasindan-vazgecmeye-niyeti-yok-derin-mermerciden-yalisi-icin-cok-net-sozler",
+          "title": "200 yıllık mirasından vazgeçmeye niyeti yok! Derin Mermerci’den yalısı için çok net sözler..."
+        }
+      ],
+      "publisher_domains": [
+        "sabah.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
       "title": "Annemle babamın sesi olmaya gayret ediyorum",
       "normalized_title": "annemle babamin sesi olmaya gayret ediyorum",
       "url": "https://www.hurriyet.com.tr/kelebek/hayat/annemle-babamin-sesi-olmaya-gayret-ediyorum-43394804",
@@ -665,7 +901,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.349439+00:00",
+      "collected_at": "2026-11-29T20:49:43.634938+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -702,7 +938,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.349491+00:00",
+      "collected_at": "2026-11-29T20:49:43.634986+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -739,7 +975,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.349538+00:00",
+      "collected_at": "2026-11-29T20:49:43.635029+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -776,7 +1012,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.349598+00:00",
+      "collected_at": "2026-11-29T20:49:43.635083+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -804,16 +1040,16 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Derin Mermerci: Ekmeğe muhtaç kalsam yine de satmam",
-      "normalized_title": "derin mermerci ekmege muhtac kalsam yine de satmam",
-      "url": "https://www.hurriyet.com.tr/kelebek/hayat/derin-mermerci-ekmege-muhtac-kalsam-yine-de-satmam-43394866",
+      "title": "48 yıllık eşine son kez baktı: Helalleşemedim",
+      "normalized_title": "48 yillik esine son kez bakti helallesemedim",
+      "url": "https://www.hurriyet.com.tr/kelebek/hayat/48-yillik-esine-son-kez-bakti-helallesemedim-43394302",
       "source": "hurriyet.com.tr",
       "source_role": "publisher",
       "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.349640+00:00",
+      "collected_at": "2026-11-29T20:49:43.635121+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -821,8 +1057,8 @@
         {
           "source": "hurriyet.com.tr",
           "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/derin-mermerci-ekmege-muhtac-kalsam-yine-de-satmam-43394866",
-          "title": "Derin Mermerci: Ekmeğe muhtaç kalsam yine de satmam"
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/48-yillik-esine-son-kez-bakti-helallesemedim-43394302",
+          "title": "48 yıllık eşine son kez baktı: Helalleşemedim"
         }
       ],
       "publisher_domains": [
@@ -841,29 +1077,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Kızılcık Şerbeti Nurullah (Kahraman Sivri) kimdir, kaç yaşında, nereli? İşte rol aldığı dizi ve filmler",
-      "normalized_title": "kizilcik serbeti nurullah kahraman sivri kimdir kac yasinda nereli iste rol aldigi dizi ve filmler",
-      "url": "https://www.sozcu.com.tr/kizilcik-serbeti-nin-nurullah-i-kahraman-sivri-kimdir-kac-yasinda-nereli-iste-hayati-p384927",
-      "source": "sozcu.com.tr",
+      "title": "Damla Ersubaşı’nın eski eşi Mustafa Can Keser, şarkıcı Mustafa Keser’in eşinin cenazesini paylaştı: Darısı eski eşimin başına",
+      "normalized_title": "damla ersubasi nin eski esi mustafa can keser sarkici mustafa keser in esinin cenazesini paylasti darisi eski esimin basina",
+      "url": "https://t24.com.tr/magazin/damla-ersubasinin-eski-esi-mustafa-can-keser-sarkici-mustafa-keserin-esinin-cenazesini-paylasti-darisi-eski-esimin-basina,1361533",
+      "source": "t24.com.tr",
       "source_role": "publisher",
-      "source_domain": "sozcu.com.tr",
+      "source_domain": "t24.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.349700+00:00",
+      "collected_at": "2026-11-29T20:49:43.635294+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/kizilcik-serbeti-nin-nurullah-i-kahraman-sivri-kimdir-kac-yasinda-nereli-iste-hayati-p384927",
-          "title": "Kızılcık Şerbeti Nurullah (Kahraman Sivri) kimdir, kaç yaşında, nereli? İşte rol aldığı dizi ve filmler"
+          "source": "t24.com.tr",
+          "source_domain": "t24.com.tr",
+          "url": "https://t24.com.tr/magazin/damla-ersubasinin-eski-esi-mustafa-can-keser-sarkici-mustafa-keserin-esinin-cenazesini-paylasti-darisi-eski-esimin-basina,1361533",
+          "title": "Damla Ersubaşı’nın eski eşi Mustafa Can Keser, şarkıcı Mustafa Keser’in eşinin cenazesini paylaştı: Darısı eski eşimin başına"
         }
       ],
       "publisher_domains": [
-        "sozcu.com.tr"
+        "t24.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -878,90 +1114,16 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Kızılcık Şerbeti'ne yeni transfer: Tüm dengeler değişecek",
-      "normalized_title": "kizilcik serbeti ne yeni transfer tum dengeler degisecek",
-      "url": "https://www.sozcu.com.tr/kizilcik-serbeti-ne-yeni-transfer-tum-dengeler-degisecek-p384928",
-      "source": "sozcu.com.tr",
-      "source_role": "publisher",
-      "source_domain": "sozcu.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.349743+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/kizilcik-serbeti-ne-yeni-transfer-tum-dengeler-degisecek-p384928",
-          "title": "Kızılcık Şerbeti'ne yeni transfer: Tüm dengeler değişecek"
-        }
-      ],
-      "publisher_domains": [
-        "sozcu.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "'Kızılcık Şerbeti'nde Ömer ve Kıvılcım arasında soğuk rüzgarlar esti",
-      "normalized_title": "kizilcik serbeti nde omer ve kivilcim arasinda soguk ruzgarlar esti",
-      "url": "https://www.haberturk.com/magazin/kizilcik-serbeti-nde-omer-ve-kivilcim-arasinda-soguk-ruzgarlar-esti-3930807",
-      "source": "haberturk.com",
-      "source_role": "publisher",
-      "source_domain": "haberturk.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.349790+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/kizilcik-serbeti-nde-omer-ve-kivilcim-arasinda-soguk-ruzgarlar-esti-3930807",
-          "title": "'Kızılcık Şerbeti'nde Ömer ve Kıvılcım arasında soğuk rüzgarlar esti"
-        }
-      ],
-      "publisher_domains": [
-        "haberturk.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Kızılcık Şerbeti 27 Kasım 2026 - Saat Kaçta Başlıyor? - TV Rehberi",
-      "normalized_title": "kizilcik serbeti 27 kasim 2026 saat kacta basliyor tv rehberi",
-      "url": "https://www.hurriyet.com.tr/tv-rehberi/program-detay/24635891/kizilcik-serbeti/",
+      "title": "‘Ben kendim yapabilirim’",
+      "normalized_title": "ben kendim yapabilirim",
+      "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/ben-kendim-yapabilirim-43394674",
       "source": "hurriyet.com.tr",
       "source_role": "publisher",
       "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.349837+00:00",
+      "collected_at": "2026-11-29T20:49:43.635339+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -969,12 +1131,123 @@
         {
           "source": "hurriyet.com.tr",
           "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/tv-rehberi/program-detay/24635891/kizilcik-serbeti/",
-          "title": "Kızılcık Şerbeti 27 Kasım 2026 - Saat Kaçta Başlıyor? - TV Rehberi"
+          "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/ben-kendim-yapabilirim-43394674",
+          "title": "‘Ben kendim yapabilirim’"
         }
       ],
       "publisher_domains": [
         "hurriyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Pop Müziğin Kraliçesi: Müziğin Efsanelerinde Bu Hafta Madonna",
+      "normalized_title": "pop muzigin kralicesi muzigin efsanelerinde bu hafta madonna",
+      "url": "https://onedio.com/haber/pop-muzigin-kralicesi-muzigin-efsanelerinde-bu-hafta-madonna-1391350",
+      "source": "onedio.com",
+      "source_role": "publisher",
+      "source_domain": "onedio.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-29T20:49:43.635383+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "onedio.com",
+          "source_domain": "onedio.com",
+          "url": "https://onedio.com/haber/pop-muzigin-kralicesi-muzigin-efsanelerinde-bu-hafta-madonna-1391350",
+          "title": "Pop Müziğin Kraliçesi: Müziğin Efsanelerinde Bu Hafta Madonna"
+        }
+      ],
+      "publisher_domains": [
+        "onedio.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Madonna Grammy'e Damga Vurdu!",
+      "normalized_title": "madonna grammy e damga vurdu",
+      "url": "https://www.nrgplay.com/haberler/madonna-grammye-damga-vurdu",
+      "source": "nrgplay.com",
+      "source_role": "publisher",
+      "source_domain": "nrgplay.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-29T20:49:43.635414+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "nrgplay.com",
+          "source_domain": "nrgplay.com",
+          "url": "https://www.nrgplay.com/haberler/madonna-grammye-damga-vurdu",
+          "title": "Madonna Grammy'e Damga Vurdu!"
+        }
+      ],
+      "publisher_domains": [
+        "nrgplay.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "2027 Grammy Ödülleri Hakkında Bilmeniz Gereken Her Şey",
+      "normalized_title": "2027 grammy odulleri hakkinda bilmeniz gereken her sey",
+      "url": "https://vogue.com.tr/muzik/2027-grammy-odulleri-hakkinda-bilmeniz-gereken-her-sey",
+      "source": "vogue.com.tr",
+      "source_role": "publisher",
+      "source_domain": "vogue.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-29T20:49:43.635454+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "vogue.com.tr",
+          "source_domain": "vogue.com.tr",
+          "url": "https://vogue.com.tr/muzik/2027-grammy-odulleri-hakkinda-bilmeniz-gereken-her-sey",
+          "title": "2027 Grammy Ödülleri Hakkında Bilmeniz Gereken Her Şey"
+        }
+      ],
+      "publisher_domains": [
+        "vogue.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -998,7 +1271,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.349880+00:00",
+      "collected_at": "2026-11-29T20:49:43.635491+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1035,7 +1308,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.349921+00:00",
+      "collected_at": "2026-11-29T20:49:43.635530+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1049,265 +1322,6 @@
       ],
       "publisher_domains": [
         "hurriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "'Susuz Yaz' izleyiciyi sarıp sarmalayacak",
-      "normalized_title": "susuz yaz izleyiciyi sarip sarmalayacak",
-      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/susuz-yaz-izleyiciyi-sarip-sarmalayacak-43392717",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.350178+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/susuz-yaz-izleyiciyi-sarip-sarmalayacak-43392717",
-          "title": "'Susuz Yaz' izleyiciyi sarıp sarmalayacak"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "‘Susuz Yaz’da başrolü üstlenen Lizge Cömert: Adana'nın atmosferi karakteri etkiliyor",
-      "normalized_title": "susuz yaz da basrolu ustlenen lizge comert adana nin atmosferi karakteri etkiliyor",
-      "url": "https://www.hurriyet.com.tr/kelebek/hayat/duygular-degismiyor-43395105",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.350232+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/duygular-degismiyor-43395105",
-          "title": "‘Susuz Yaz’da başrolü üstlenen Lizge Cömert: Adana'nın atmosferi karakteri etkiliyor"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "‘Dönem değişse de duygular değişmiyor’",
-      "normalized_title": "donem degisse de duygular degismiyor",
-      "url": "https://www.milliyet.com.tr/magazin/donem-degisse-de-duygular-degismiyor-7710135",
-      "source": "milliyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "milliyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.350271+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "milliyet.com.tr",
-          "source_domain": "milliyet.com.tr",
-          "url": "https://www.milliyet.com.tr/magazin/donem-degisse-de-duygular-degismiyor-7710135",
-          "title": "‘Dönem değişse de duygular değişmiyor’"
-        }
-      ],
-      "publisher_domains": [
-        "milliyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Hasan karakteriyle ezber bozacak",
-      "normalized_title": "hasan karakteriyle ezber bozacak",
-      "url": "https://www.dha.com.tr/kultur-sanat/hasan-karakteriyle-ezber-bozacak-2990321",
-      "source": "dha.com.tr",
-      "source_role": "publisher",
-      "source_domain": "dha.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.350303+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "dha.com.tr",
-          "source_domain": "dha.com.tr",
-          "url": "https://www.dha.com.tr/kultur-sanat/hasan-karakteriyle-ezber-bozacak-2990321",
-          "title": "Hasan karakteriyle ezber bozacak"
-        }
-      ],
-      "publisher_domains": [
-        "dha.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Rihanna ve A$AP Rocky Kusursuz Bir Uyum İçinde",
-      "normalized_title": "rihanna ve a ap rocky kusursuz bir uyum icinde",
-      "url": "https://vogue.com.tr/unlu-stili/rihanna-ve-a-ap-rocky-kusursuz-bir-uyum-icinde",
-      "source": "vogue.com.tr",
-      "source_role": "publisher",
-      "source_domain": "vogue.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.350346+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "vogue.com.tr",
-          "source_domain": "vogue.com.tr",
-          "url": "https://vogue.com.tr/unlu-stili/rihanna-ve-a-ap-rocky-kusursuz-bir-uyum-icinde",
-          "title": "Rihanna ve A$AP Rocky Kusursuz Bir Uyum İçinde"
-        }
-      ],
-      "publisher_domains": [
-        "vogue.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "48 yıllık eşine son kez baktı: Helalleşemedim",
-      "normalized_title": "48 yillik esine son kez bakti helallesemedim",
-      "url": "https://www.hurriyet.com.tr/kelebek/hayat/48-yillik-esine-son-kez-bakti-helallesemedim-43394302",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.350388+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/48-yillik-esine-son-kez-bakti-helallesemedim-43394302",
-          "title": "48 yıllık eşine son kez baktı: Helalleşemedim"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Mustafa Keser’in en acı vedası! 48 yıllık hayat arkadaşı Nilüfer Keser son yolculuğuna uğurlandı!",
-      "normalized_title": "mustafa keser in en aci vedasi 48 yillik hayat arkadasi nilufer keser son yolculuguna ugurlandi",
-      "url": "https://www.sabah.com.tr/trend/galeri/magazin/mustafa-keserin-en-aci-vedasi-48-yillik-hayat-arkadasi-nilufer-keser-son-yolculuguna-ugurlandi",
-      "source": "sabah.com.tr",
-      "source_role": "publisher",
-      "source_domain": "sabah.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-29T15:45:23.350450+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "sabah.com.tr",
-          "source_domain": "sabah.com.tr",
-          "url": "https://www.sabah.com.tr/trend/galeri/magazin/mustafa-keserin-en-aci-vedasi-48-yillik-hayat-arkadasi-nilufer-keser-son-yolculuguna-ugurlandi",
-          "title": "Mustafa Keser’in en acı vedası! 48 yıllık hayat arkadaşı Nilüfer Keser son yolculuğuna uğurlandı!"
-        }
-      ],
-      "publisher_domains": [
-        "sabah.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
