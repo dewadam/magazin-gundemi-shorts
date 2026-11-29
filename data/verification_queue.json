@@ -1,20 +1,116 @@
 {
-  "generated_at": "2026-11-28T20:30:20.573963+00:00",
+  "generated_at": "2026-11-29T09:59:07.572626+00:00",
   "checked_count": 3,
   "publication_approved_count": 0,
   "note": "Başlık ve özet benzerliği geniş bir manuel inceleme aday listesi üretir. Adaylar haber doğrulaması, bağımsız teyit veya yayın onayı değildir.",
   "items": [
     {
-      "title": "48 yıllık eşine son kez baktı: Helalleşemedim",
-      "normalized_title": "48 yillik esine son kez bakti helallesemedim",
-      "url": "https://www.hurriyet.com.tr/kelebek/hayat/48-yillik-esine-son-kez-bakti-helallesemedim-43394302",
-      "source": "hurriyet.com.tr",
+      "title": "Kazım Koyuncu rolüne hazırlık: Cem Yiğit Üzümoğlu 19 kilo verdi",
+      "normalized_title": "kazim koyuncu rolune hazirlik cem yigit uzumoglu 19 kilo verdi",
+      "url": "https://www.birgun.net/haber/kazim-koyuncu-rolune-hazirlik-cem-yigit-uzumoglu-19-kilo-verdi-749060",
+      "source": "birgun.net",
       "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
+      "source_domain": "birgun.net",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-28T20:29:47.854658+00:00",
+      "collected_at": "2026-11-29T09:58:31.081391+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/magazin/cem-yigit-uzumoglu-kazim-koyuncu-rolu-icin-19-kilo-verdi-2560345",
+          "title": "Cem Yiğit Üzümoğlu, Kazım Koyuncu rolü için 19 kilo verdi"
+        },
+        {
+          "source": "milliyet.com.tr",
+          "source_domain": "milliyet.com.tr",
+          "url": "https://www.milliyet.com.tr/magazin/koyuncu-icin-19-kilo-verdi-7709611",
+          "title": "Koyuncu için 19 kilo verdi"
+        },
+        {
+          "source": "birgun.net",
+          "source_domain": "birgun.net",
+          "url": "https://www.birgun.net/haber/kazim-koyuncu-rolune-hazirlik-cem-yigit-uzumoglu-19-kilo-verdi-749060",
+          "title": "Kazım Koyuncu rolüne hazırlık: Cem Yiğit Üzümoğlu 19 kilo verdi"
+        }
+      ],
+      "publisher_domains": [
+        "birgun.net",
+        "cumhuriyet.com.tr",
+        "milliyet.com.tr"
+      ],
+      "publisher_count": 3,
+      "direct_article_count": 3,
+      "event_member_count": 3,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 30.0,
+      "possible_syndication": false,
+      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher",
+      "source_page_check": {
+        "reachable": true,
+        "http_status": 200,
+        "page_title": "Kazım Koyuncu rolüne hazırlık: Cem Yiğit Üzümoğlu 19 kilo verdi | BirGün",
+        "og_title": "Kazım Koyuncu rolüne hazırlık: Cem Yiğit Üzümoğlu 19 kilo verdi",
+        "description": "Cem Yiğit Üzümoğlu, Kazım Koyuncu’yu canlandırmak için aylar süren hazırlık sürecinde 19 kilo verdi. Oyuncu, sanatçının karakteristik görünümünü ve sahne performansını yansıtmak için özel çalışmalar yaptı.",
+        "error": null
+      },
+      "independent_source_matches": [
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "title": "Cem Yiğit Üzümoğlu, Kazım Koyuncu rolü için 19 kilo verdi",
+          "summary": "",
+          "url": "https://www.cumhuriyet.com.tr/magazin/cem-yigit-uzumoglu-kazim-koyuncu-rolu-icin-19-kilo-verdi-2560345",
+          "match_score": 0.7,
+          "shared_keywords": [
+            "cem",
+            "kaz",
+            "kilo",
+            "koyuncu",
+            "uzumoglu",
+            "verdi",
+            "yigit"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        },
+        {
+          "source": "milliyet.com.tr",
+          "source_domain": "milliyet.com.tr",
+          "title": "Koyuncu için 19 kilo verdi",
+          "summary": "",
+          "url": "https://www.milliyet.com.tr/magazin/koyuncu-icin-19-kilo-verdi-7709611",
+          "match_score": 0.71,
+          "shared_keywords": [
+            "kilo",
+            "koyuncu",
+            "verdi"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        }
+      ],
+      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
+    },
+    {
+      "title": "The Beach Boys'un kurucularından, efsane şarkıcı Mike Love hayatını kaybetti",
+      "normalized_title": "the beach boys un kurucularindan efsane sarkici mike love hayatini kaybetti",
+      "url": "https://www.ntv.com.tr/dunya/the-beach-boysun-kurucularindan-efsane-sarkici-mike-love-hayatini-kaybetti-1753120",
+      "source": "ntv.com.tr",
+      "source_role": "publisher",
+      "source_domain": "ntv.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-29T09:58:31.078616+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -22,93 +118,68 @@
         {
           "source": "hurriyet.com.tr",
           "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/48-yillik-esine-son-kez-bakti-helallesemedim-43394302",
-          "title": "48 yıllık eşine son kez baktı: Helalleşemedim"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "source_page_reachable_no_second_source_match",
-      "publication_approved": false,
-      "coverage_label": "single_publisher",
-      "source_page_check": {
-        "reachable": true,
-        "http_status": 200,
-        "page_title": "48 yıllık eşine son kez baktı: Helalleşemedim - Magazin Hayat",
-        "og_title": "48 yıllık eşine son kez baktı: Helalleşemedim",
-        "description": "3,5 yıldır kanser ile mücadele eden Nilüfer Keser, hayatını kaybetti. Mustafa Keser, 48 yıllık hayat arkadaşını bugün son yolculuğuna uğurladı. Keser, 'Helalleşemedim' dedi.",
-        "error": null
-      },
-      "independent_source_matches": [],
-      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
-    },
-    {
-      "title": "Mihriban Er yakın dostu Nilüfer Keser'in son anlarını anlattı! 'Benim yanımda vefat etti'",
-      "normalized_title": "mihriban er yakin dostu nilufer keser in son anlarini anlatti benim yanimda vefat etti",
-      "url": "https://www.milliyet.com.tr/magazin/mihriban-er-yakin-dostu-nilufer-keserin-son-anlarini-anlatti-benim-yanimda-vefat-etti-7709965",
-      "source": "milliyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "milliyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-28T20:29:47.855024+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
+          "url": "https://www.hurriyet.com.tr/kelebek/magazin/efsane-muzisyen-85-yasinda-hayatini-kaybetti-43394817",
+          "title": "Efsane müzisyen 85 yaşında hayatını kaybetti"
+        },
         {
-          "source": "milliyet.com.tr",
-          "source_domain": "milliyet.com.tr",
-          "url": "https://www.milliyet.com.tr/magazin/mihriban-er-yakin-dostu-nilufer-keserin-son-anlarini-anlatti-benim-yanimda-vefat-etti-7709965",
-          "title": "Mihriban Er yakın dostu Nilüfer Keser'in son anlarını anlattı! 'Benim yanımda vefat etti'"
+          "source": "ntv.com.tr",
+          "source_domain": "ntv.com.tr",
+          "url": "https://www.ntv.com.tr/dunya/the-beach-boysun-kurucularindan-efsane-sarkici-mike-love-hayatini-kaybetti-1753120",
+          "title": "The Beach Boys'un kurucularından, efsane şarkıcı Mike Love hayatını kaybetti"
         }
       ],
       "publisher_domains": [
-        "milliyet.com.tr"
+        "hurriyet.com.tr",
+        "ntv.com.tr"
       ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
       "discovery_item_count": 0,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 10.0,
+      "popularity_score": 20.0,
       "possible_syndication": false,
-      "verification_status": "source_page_reachable_no_second_source_match",
+      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
       "publication_approved": false,
-      "coverage_label": "single_publisher",
+      "coverage_label": "multi_publisher",
       "source_page_check": {
         "reachable": true,
         "http_status": 200,
-        "page_title": "Mihriban Er yakın dostu Nilüfer Keser'in son anlarını anlattı! 'Benim yanımda vefat etti' - Magazin Haberleri - Milliyet",
-        "og_title": "Mihriban Er yakın dostu Nilüfer Keser'in son anlarını anlattı! 'Benim yanımda vefat etti'",
-        "description": "Sanatçı Mustafa Keser'in kanserle mücadele eden eşi Nilüfer Keser, son yolculuğuna uğurlandı. Ölümüyle yasa boğan Keser'in yakın dostu oyuncu Mihriban Er cenaze töreninde gözyaşlarına hakim olamadı. Ünlü oyuncu, ''Benim yanımda vefat etti'' sözleriyle acısını dile getirdi.",
+        "page_title": "The Beach Boys'un kurucularından, efsane şarkıcı Mike Love hayatını kaybetti | NTV Haber",
+        "og_title": "The Beach Boys'un kurucularından, efsane şarkıcı Mike Love hayatını kaybetti | NTV Haber",
+        "description": "ABD'nin efsane gruplarından The Beach Boys'un kurucularından olan müzisyen Mike Love 85 yaşında hayatını kaybetti.",
         "error": null
       },
-      "independent_source_matches": [],
+      "independent_source_matches": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "title": "Efsane müzisyen 85 yaşında hayatını kaybetti",
+          "summary": "",
+          "url": "https://www.hurriyet.com.tr/kelebek/magazin/efsane-muzisyen-85-yasinda-hayatini-kaybetti-43394817",
+          "match_score": 0.4,
+          "shared_keywords": [
+            "efsane",
+            "kaybetti"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        }
+      ],
       "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
     },
     {
-      "title": "Kızılcık Şerbeti Nurullah (Kahraman Sivri) kimdir, kaç yaşında, nereli? İşte rol aldığı dizi ve filmler",
-      "normalized_title": "kizilcik serbeti nurullah kahraman sivri kimdir kac yasinda nereli iste rol aldigi dizi ve filmler",
-      "url": "https://www.sozcu.com.tr/kizilcik-serbeti-nin-nurullah-i-kahraman-sivri-kimdir-kac-yasinda-nereli-iste-hayati-p384927",
+      "title": "Lvbel C5 Şehit Cengiz Topel'in isminin geçtiği şarkı yaptı: Tepkiler çığ gibi gelince sözleri değiştirdi",
+      "normalized_title": "lvbel c5 sehit cengiz topel in isminin gectigi sarki yapti tepkiler cig gibi gelince sozleri degistirdi",
+      "url": "https://www.sozcu.com.tr/lvbel-c5-sehit-cengiz-topel-in-isminin-gectigi-sarki-yapti-tepkiler-cig-gibi-gelince-sozleri-p385037",
       "source": "sozcu.com.tr",
       "source_role": "publisher",
       "source_domain": "sozcu.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-28T20:29:47.855121+00:00",
+      "collected_at": "2026-11-29T09:58:31.081560+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -116,33 +187,58 @@
         {
           "source": "sozcu.com.tr",
           "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/kizilcik-serbeti-nin-nurullah-i-kahraman-sivri-kimdir-kac-yasinda-nereli-iste-hayati-p384927",
-          "title": "Kızılcık Şerbeti Nurullah (Kahraman Sivri) kimdir, kaç yaşında, nereli? İşte rol aldığı dizi ve filmler"
+          "url": "https://www.sozcu.com.tr/lvbel-c5-sehit-cengiz-topel-in-isminin-gectigi-sarki-yapti-tepkiler-cig-gibi-gelince-sozleri-p385037",
+          "title": "Lvbel C5 Şehit Cengiz Topel'in isminin geçtiği şarkı yaptı: Tepkiler çığ gibi gelince sözleri değiştirdi"
+        },
+        {
+          "source": "cnnturk.com",
+          "source_domain": "cnnturk.com",
+          "url": "https://www.cnnturk.com/magazin/galeri/lvbel-c5-cengiz-topel-sozleri-cengiz-topel-kimdir-lvbel-c5-sarkisinda-cengiz-topel-hakkinda-ne-dedi-3499111",
+          "title": "LVBEL C5 CENGİZ TOPEL SÖZLERİ | Cengiz Topel Kimdir? Lvbel C5 Şarkısında Cengiz Topel Hakkında Ne Dedi?"
         }
       ],
       "publisher_domains": [
+        "cnnturk.com",
         "sozcu.com.tr"
       ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
       "discovery_item_count": 0,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 10.0,
+      "popularity_score": 20.0,
       "possible_syndication": false,
-      "verification_status": "source_page_reachable_no_second_source_match",
+      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
       "publication_approved": false,
-      "coverage_label": "single_publisher",
+      "coverage_label": "multi_publisher",
       "source_page_check": {
         "reachable": true,
         "http_status": 200,
-        "page_title": "Kızılcık Şerbeti Nurullah (Kahraman Sivri) kimdir, kaç yaşında, nereli? İşte rol aldığı dizi ve filmler - Sözcü",
-        "og_title": "Kızılcık Şerbeti Nurullah (Kahraman Sivri) kimdir, kaç yaşında, nereli? İşte rol aldığı dizi ve filmler - Sözcü Gazetesi",
-        "description": "Show TV’nin sevilen dizisi Kızılcık Şerbeti’nin 148. bölümüne Nurullah Kalender karakteriyle dahil olan usta oyuncu Kahraman Sivri’nin hayatı merak ediliyor. Peki, Kızılcık Şerbeti'nin Nurullah'ı Kahraman Sivri kimdir, kaç yaşında ve aslen nereli? İşte deneyimli oyuncunun biyografisi ve rol aldığı",
+        "page_title": "Lvbel C5 Şehit Cengiz Topel'in isminin geçtiği şarkı yaptı: Tepkiler çığ gibi gelince sözleri değiştirdi - Sözcü",
+        "og_title": "Lvbel C5 Şehit Cengiz Topel'in isminin geçtiği şarkı yaptı: Tepkiler çığ gibi gelince sözleri değiştirdi - Sözcü Gazetesi",
+        "description": "Ünlü rapçi Lvbel C5'in(Süleyman Burak Bodur) yeni yayımladığı \"OHAOHAOHA\" adlı şarkısında, Kıbrıs Barış Harekatı sırasında esir düşerek ağır işkenceler sonucu şehit edilen Pilot Yüzbaşı Cengiz Topel'in adını kullanması sosyal medyada tepki çekti. Konuyla ilgili açıklama yapan Lvbel C5, sözlerinin",
         "error": null
       },
-      "independent_source_matches": [],
+      "independent_source_matches": [
+        {
+          "source": "cnnturk.com",
+          "source_domain": "cnnturk.com",
+          "title": "LVBEL C5 CENGİZ TOPEL SÖZLERİ | Cengiz Topel Kimdir? Lvbel C5 Şarkısında Cengiz Topel Hakkında Ne Dedi?",
+          "summary": "",
+          "url": "https://www.cnnturk.com/magazin/galeri/lvbel-c5-cengiz-topel-sozleri-cengiz-topel-kimdir-lvbel-c5-sarkisinda-cengiz-topel-hakkinda-ne-dedi-3499111",
+          "match_score": 0.48,
+          "shared_keywords": [
+            "cengiz",
+            "lvbel",
+            "sark",
+            "sozleri",
+            "topel"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        }
+      ],
       "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
     }
   ]
