@@ -1,23 +1,74 @@
 {
-  "generated_at": "2026-11-29T20:50:19.230243+00:00",
-  "candidate_count": 72,
-  "event_group_count": 48,
+  "generated_at": "2026-11-30T11:15:36.650021+00:00",
+  "candidate_count": 71,
+  "event_group_count": 46,
   "multi_publisher_event_count": 9,
   "selection_count": 3,
   "target_count": 3,
   "note": "Trend score is a heuristic proxy based on distinct publisher coverage, discovery-feed repetition and recency; it is not a measured view/share count. Selected items still require verification and visual-rights review.",
   "items": [
     {
-      "title": "Derin Mermerci'den yalı açıklaması: Ekmeğe muhtaç kalsam yine de satmam",
-      "normalized_title": "derin mermerci den yali aciklamasi ekmege muhtac kalsam yine de satmam",
-      "url": "https://t24.com.tr/magazin/derin-mermerciden-yali-aciklamasi-ekmege-muhtac-kalsam-yine-de-satmam,1361525",
-      "source": "t24.com.tr",
+      "title": "7 yıllık ilişkide sürpriz son! Sıla Gençoğlu ve İlker Kaleli cephesinden ayrılık iddiası!",
+      "normalized_title": "7 yillik iliskide surpriz son sila gencoglu ve ilker kaleli cephesinden ayrilik iddiasi",
+      "url": "https://www.sabah.com.tr/trend/galeri/magazin/7-yillik-iliskide-surpriz-son-sila-gencoglu-ve-ilker-kaleli-cephesinden-ayrilik-iddiasi",
+      "source": "sabah.com.tr",
       "source_role": "publisher",
-      "source_domain": "t24.com.tr",
+      "source_domain": "sabah.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.634902+00:00",
+      "collected_at": "2026-11-30T11:15:01.449251+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/6-yillik-ask-sona-erdi-sila-ve-ilker-kaleli-ayrildi-p385468",
+          "title": "6 yıllık aşk sona erdi: Sıla ve İlker Kaleli ayrıldı"
+        },
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/6-yillik-ask-bitti-sila-ile-ilker-kaleli-ayrildi-43395615",
+          "title": "6 yıllık aşk bitti... Sıla ile İlker Kaleli ayrıldı"
+        },
+        {
+          "source": "sabah.com.tr",
+          "source_domain": "sabah.com.tr",
+          "url": "https://www.sabah.com.tr/trend/galeri/magazin/7-yillik-iliskide-surpriz-son-sila-gencoglu-ve-ilker-kaleli-cephesinden-ayrilik-iddiasi",
+          "title": "7 yıllık ilişkide sürpriz son! Sıla Gençoğlu ve İlker Kaleli cephesinden ayrılık iddiası!"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr",
+        "sabah.com.tr",
+        "sozcu.com.tr"
+      ],
+      "publisher_count": 3,
+      "direct_article_count": 3,
+      "event_member_count": 3,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 30.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Selda Bağcan vasiyetini hazırlama kararı aldı",
+      "normalized_title": "selda bagcan vasiyetini hazirlama karari aldi",
+      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/selda-bagcan-vasiyetini-hazirlama-karari-aldi-43395905",
+      "source": "hurriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "hurriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-30T11:15:01.449551+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -25,63 +76,19 @@
         {
           "source": "hurriyet.com.tr",
           "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/derin-mermerci-ekmege-muhtac-kalsam-yine-de-satmam-43394866",
-          "title": "Derin Mermerci: Ekmeğe muhtaç kalsam yine de satmam - Magazin Haberleri"
-        },
-        {
-          "source": "t24.com.tr",
-          "source_domain": "t24.com.tr",
-          "url": "https://t24.com.tr/magazin/derin-mermerciden-yali-aciklamasi-ekmege-muhtac-kalsam-yine-de-satmam,1361525",
-          "title": "Derin Mermerci'den yalı açıklaması: Ekmeğe muhtaç kalsam yine de satmam"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr",
-        "t24.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Mustafa Keser'den 48 yıllık eşi Nilüfer Keser'e son veda. \"Sırayı bozdu, benden önce gitmemeliydi\"",
-      "normalized_title": "mustafa keser den 48 yillik esi nilufer keser e son veda sirayi bozdu benden once gitmemeliydi",
-      "url": "https://www.ntv.com.tr/yasam/galeri-mustafa-keserden-48-yillik-esi-nilufer-kesere-son-veda-sirayi-bozdu-benden-once-gitmemeliydi-1752998",
-      "source": "ntv.com.tr",
-      "source_role": "publisher",
-      "source_domain": "ntv.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.635176+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/galeri-mustafa-keserden-48-yillik-esi-nilufer-kesere-son-veda-sirayi-bozdu-benden-once-gitmemeliydi-1752998",
-          "title": "Mustafa Keser'den 48 yıllık eşi Nilüfer Keser'e son veda. \"Sırayı bozdu, benden önce gitmemeliydi\""
+          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/selda-bagcan-vasiyetini-hazirlama-karari-aldi-43395905",
+          "title": "Selda Bağcan vasiyetini hazırlama kararı aldı"
         },
         {
           "source": "haberturk.com",
           "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/mustafa-keser-esine-veda-etti-3930798",
-          "title": "Mustafa Keser 48 yıllık eşi Nilüfer Keser'e veda etti! Nilüfer Keser neden öldü, hastalığı neydi?"
+          "url": "https://www.haberturk.com/magazin/foto/selda-bagcan-vasiyetimi-hazirlama-karari-aldim-3931200",
+          "title": "Selda Bağcan: Vasiyetimi hazırlama kararı aldım"
         }
       ],
       "publisher_domains": [
         "haberturk.com",
-        "ntv.com.tr"
+        "hurriyet.com.tr"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -105,7 +112,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.635974+00:00",
+      "collected_at": "2026-11-30T11:15:01.450885+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -142,6 +149,64 @@
   ],
   "event_groups_preview": [
     {
+      "title": "Derin Mermerci'den yalı satışı iddialarına net yanıt: Parasız da kalsam satmam",
+      "normalized_title": "derin mermerci den yali satisi iddialarina net yanit parasiz da kalsam satmam",
+      "url": "https://www.gunes.com/magazin/derin-mermerciden-yali-satisi-iddialarina-net-yanit-parasiz-da-kalsam-satmam-1231163",
+      "source": "gunes.com",
+      "source_role": "publisher",
+      "source_domain": "gunes.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-30T11:15:01.450227+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/derin-mermerci-ekmege-muhtac-kalsam-yine-de-satmam-43394866",
+          "title": "Derin Mermerci: Ekmeğe muhtaç kalsam yine de satmam - Magazin Haberleri"
+        },
+        {
+          "source": "t24.com.tr",
+          "source_domain": "t24.com.tr",
+          "url": "https://t24.com.tr/magazin/derin-mermerciden-yali-aciklamasi-ekmege-muhtac-kalsam-yine-de-satmam,1361525",
+          "title": "Derin Mermerci'den yalı açıklaması: Ekmeğe muhtaç kalsam yine de satmam"
+        },
+        {
+          "source": "gunes.com",
+          "source_domain": "gunes.com",
+          "url": "https://www.gunes.com/magazin/derin-mermerciden-yali-satisi-iddialarina-net-yanit-parasiz-da-kalsam-satmam-1231163",
+          "title": "Derin Mermerci'den yalı satışı iddialarına net yanıt: Parasız da kalsam satmam"
+        },
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/derin-mermerci-ekmege-muhtac-kalsam-yine-de-satmam-3930730",
+          "title": "Derin Mermerci: Ekmeğe muhtaç kalsam yine de satmam"
+        }
+      ],
+      "publisher_domains": [
+        "gunes.com",
+        "haberturk.com",
+        "hurriyet.com.tr",
+        "t24.com.tr"
+      ],
+      "publisher_count": 4,
+      "direct_article_count": 4,
+      "event_member_count": 4,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 40.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
       "title": "‘Anılar şarkısı kimin?’ krizi çıkmıştı! Ahmet Selçuk İlkan’dan Coşkun Sabah’a zeytin dalı: Gönül kırma…",
       "normalized_title": "anilar sarkisi kimin krizi cikmisti ahmet selcuk ilkan dan coskun sabah a zeytin dali gonul kirma",
       "url": "https://www.sabah.com.tr/trend/galeri/magazin/anilar-sarkisi-kimin-krizi-cikmisti-ahmet-selcuk-ilkandan-coskun-sabaha-zeytin-dali-gonul-kirma",
@@ -151,7 +216,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.635637+00:00",
+      "collected_at": "2026-11-30T11:15:01.450574+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -200,43 +265,43 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Yoğun bakımda tedavi görüyordu. Killa Hakan'dan haftalar sonra güzel haber",
-      "normalized_title": "yogun bakimda tedavi goruyordu killa hakan dan haftalar sonra guzel haber",
-      "url": "https://www.ntv.com.tr/yasam/yogun-bakimda-tedavi-goruyordu-killa-hakandan-haftalar-sonra-guzel-haber-1752802",
-      "source": "ntv.com.tr",
+      "title": "7 yıllık ilişkide sürpriz son! Sıla Gençoğlu ve İlker Kaleli cephesinden ayrılık iddiası!",
+      "normalized_title": "7 yillik iliskide surpriz son sila gencoglu ve ilker kaleli cephesinden ayrilik iddiasi",
+      "url": "https://www.sabah.com.tr/trend/galeri/magazin/7-yillik-iliskide-surpriz-son-sila-gencoglu-ve-ilker-kaleli-cephesinden-ayrilik-iddiasi",
+      "source": "sabah.com.tr",
       "source_role": "publisher",
-      "source_domain": "ntv.com.tr",
+      "source_domain": "sabah.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.636309+00:00",
+      "collected_at": "2026-11-30T11:15:01.449251+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/yogun-bakimda-tedavi-goruyordu-killa-hakandan-haftalar-sonra-guzel-haber-1752802",
-          "title": "Yoğun bakımda tedavi görüyordu. Killa Hakan'dan haftalar sonra güzel haber"
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/6-yillik-ask-sona-erdi-sila-ve-ilker-kaleli-ayrildi-p385468",
+          "title": "6 yıllık aşk sona erdi: Sıla ve İlker Kaleli ayrıldı"
         },
         {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/yasam/yogun-bakimda-tedavi-goruyordu-killa-hakan-dan-sevindiren-haber-2559663",
-          "title": "Yoğun bakımda tedavi görüyordu: Killa Hakan'dan sevindiren haber"
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/6-yillik-ask-bitti-sila-ile-ilker-kaleli-ayrildi-43395615",
+          "title": "6 yıllık aşk bitti... Sıla ile İlker Kaleli ayrıldı"
         },
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/killa-hakan-dan-haber-var-3930367",
-          "title": "Killa Hakan'dan haber var"
+          "source": "sabah.com.tr",
+          "source_domain": "sabah.com.tr",
+          "url": "https://www.sabah.com.tr/trend/galeri/magazin/7-yillik-iliskide-surpriz-son-sila-gencoglu-ve-ilker-kaleli-cephesinden-ayrilik-iddiasi",
+          "title": "7 yıllık ilişkide sürpriz son! Sıla Gençoğlu ve İlker Kaleli cephesinden ayrılık iddiası!"
         }
       ],
       "publisher_domains": [
-        "cumhuriyet.com.tr",
-        "haberturk.com",
-        "ntv.com.tr"
+        "hurriyet.com.tr",
+        "sabah.com.tr",
+        "sozcu.com.tr"
       ],
       "publisher_count": 3,
       "direct_article_count": 3,
@@ -245,6 +310,50 @@
       "latest_published_at": null,
       "age_hours": 48.0,
       "popularity_score": 30.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Selda Bağcan vasiyetini hazırlama kararı aldı",
+      "normalized_title": "selda bagcan vasiyetini hazirlama karari aldi",
+      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/selda-bagcan-vasiyetini-hazirlama-karari-aldi-43395905",
+      "source": "hurriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "hurriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-30T11:15:01.449551+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/selda-bagcan-vasiyetini-hazirlama-karari-aldi-43395905",
+          "title": "Selda Bağcan vasiyetini hazırlama kararı aldı"
+        },
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/foto/selda-bagcan-vasiyetimi-hazirlama-karari-aldim-3931200",
+          "title": "Selda Bağcan: Vasiyetimi hazırlama kararı aldım"
+        }
+      ],
+      "publisher_domains": [
+        "haberturk.com",
+        "hurriyet.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
       "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
@@ -260,7 +369,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.634614+00:00",
+      "collected_at": "2026-11-30T11:15:01.449786+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -295,94 +404,6 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Derin Mermerci'den yalı açıklaması: Ekmeğe muhtaç kalsam yine de satmam",
-      "normalized_title": "derin mermerci den yali aciklamasi ekmege muhtac kalsam yine de satmam",
-      "url": "https://t24.com.tr/magazin/derin-mermerciden-yali-aciklamasi-ekmege-muhtac-kalsam-yine-de-satmam,1361525",
-      "source": "t24.com.tr",
-      "source_role": "publisher",
-      "source_domain": "t24.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.634902+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/derin-mermerci-ekmege-muhtac-kalsam-yine-de-satmam-43394866",
-          "title": "Derin Mermerci: Ekmeğe muhtaç kalsam yine de satmam - Magazin Haberleri"
-        },
-        {
-          "source": "t24.com.tr",
-          "source_domain": "t24.com.tr",
-          "url": "https://t24.com.tr/magazin/derin-mermerciden-yali-aciklamasi-ekmege-muhtac-kalsam-yine-de-satmam,1361525",
-          "title": "Derin Mermerci'den yalı açıklaması: Ekmeğe muhtaç kalsam yine de satmam"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr",
-        "t24.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Mustafa Keser'den 48 yıllık eşi Nilüfer Keser'e son veda. \"Sırayı bozdu, benden önce gitmemeliydi\"",
-      "normalized_title": "mustafa keser den 48 yillik esi nilufer keser e son veda sirayi bozdu benden once gitmemeliydi",
-      "url": "https://www.ntv.com.tr/yasam/galeri-mustafa-keserden-48-yillik-esi-nilufer-kesere-son-veda-sirayi-bozdu-benden-once-gitmemeliydi-1752998",
-      "source": "ntv.com.tr",
-      "source_role": "publisher",
-      "source_domain": "ntv.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.635176+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/galeri-mustafa-keserden-48-yillik-esi-nilufer-kesere-son-veda-sirayi-bozdu-benden-once-gitmemeliydi-1752998",
-          "title": "Mustafa Keser'den 48 yıllık eşi Nilüfer Keser'e son veda. \"Sırayı bozdu, benden önce gitmemeliydi\""
-        },
-        {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/mustafa-keser-esine-veda-etti-3930798",
-          "title": "Mustafa Keser 48 yıllık eşi Nilüfer Keser'e veda etti! Nilüfer Keser neden öldü, hastalığı neydi?"
-        }
-      ],
-      "publisher_domains": [
-        "haberturk.com",
-        "ntv.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
       "title": "Ünlülere uyuşturucu operasyonu: Test sonuçları çıktı",
       "normalized_title": "unlulere uyusturucu operasyonu test sonuclari cikti",
       "url": "https://www.tr724.com/unlulere-uyusturucu-operasyonu-test-sonuclari-cikti/",
@@ -392,7 +413,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.635974+00:00",
+      "collected_at": "2026-11-30T11:15:01.450885+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -427,50 +448,6 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Yavuz Bingöl ameliyat olamadı: Eşi sağlık durumunu açıkladı",
-      "normalized_title": "yavuz bingol ameliyat olamadi esi saglik durumunu acikladi",
-      "url": "https://www.cumhuriyet.com.tr/yasam/yavuz-bingol-ameliyat-olamadi-esi-saglik-durumunu-acikladi-2560411",
-      "source": "cumhuriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.636152+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/yasam/yavuz-bingol-ameliyat-olamadi-esi-saglik-durumunu-acikladi-2560411",
-          "title": "Yavuz Bingöl ameliyat olamadı: Eşi sağlık durumunu açıkladı"
-        },
-        {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/yavuz-bingol-hala-ameliyat-olamadi-esi-nedenini-acikladi-p385255",
-          "title": "Yavuz Bingöl hala ameliyat olamadı: Eşi nedenini açıkladı"
-        }
-      ],
-      "publisher_domains": [
-        "cumhuriyet.com.tr",
-        "sozcu.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
       "title": "Cem Yiğit Üzümoğlu, Kazım Koyuncu rolü için 19 kilo verdi",
       "normalized_title": "cem yigit uzumoglu kazim koyuncu rolu icin 19 kilo verdi",
       "url": "https://www.cumhuriyet.com.tr/magazin/cem-yigit-uzumoglu-kazim-koyuncu-rolu-icin-19-kilo-verdi-2560345",
@@ -480,7 +457,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.636485+00:00",
+      "collected_at": "2026-11-30T11:15:01.451132+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -524,7 +501,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.636662+00:00",
+      "collected_at": "2026-11-30T11:15:01.451326+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -559,16 +536,97 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Lvbel C5 Şehit Cengiz Topel'in isminin geçtiği şarkı yaptı: Tepkiler çığ gibi gelince sözleri değiştirdi",
-      "normalized_title": "lvbel c5 sehit cengiz topel in isminin gectigi sarki yapti tepkiler cig gibi gelince sozleri degistirdi",
-      "url": "https://www.sozcu.com.tr/lvbel-c5-sehit-cengiz-topel-in-isminin-gectigi-sarki-yapti-tepkiler-cig-gibi-gelince-sozleri-p385037",
+      "title": "Yavuz Bingöl ameliyat olamadı: Eşi sağlık durumunu açıkladı",
+      "normalized_title": "yavuz bingol ameliyat olamadi esi saglik durumunu acikladi",
+      "url": "https://www.cumhuriyet.com.tr/yasam/yavuz-bingol-ameliyat-olamadi-esi-saglik-durumunu-acikladi-2560411",
+      "source": "cumhuriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "cumhuriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-30T11:15:01.451490+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/yasam/yavuz-bingol-ameliyat-olamadi-esi-saglik-durumunu-acikladi-2560411",
+          "title": "Yavuz Bingöl ameliyat olamadı: Eşi sağlık durumunu açıkladı"
+        },
+        {
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/yavuz-bingol-hala-ameliyat-olamadi-esi-nedenini-acikladi-p385255",
+          "title": "Yavuz Bingöl hala ameliyat olamadı: Eşi nedenini açıkladı"
+        }
+      ],
+      "publisher_domains": [
+        "cumhuriyet.com.tr",
+        "sozcu.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Damla Ersubaşı'nın eski eşi Mustafa Can Keser'den tepki çeken paylaşım",
+      "normalized_title": "damla ersubasi nin eski esi mustafa can keser den tepki ceken paylasim",
+      "url": "https://www.cumhuriyet.com.tr/magazin/damla-ersubasi-nin-eski-esi-mustafa-can-keser-den-tepki-ceken-paylasim-2560615",
+      "source": "cumhuriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "cumhuriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-30T11:15:01.448806+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/magazin/damla-ersubasi-nin-eski-esi-mustafa-can-keser-den-tepki-ceken-paylasim-2560615",
+          "title": "Damla Ersubaşı'nın eski eşi Mustafa Can Keser'den tepki çeken paylaşım"
+        }
+      ],
+      "publisher_domains": [
+        "cumhuriyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Mustafa Keser'in eşinin cenazesini paylaştı! Eski eşini hedef aldı",
+      "normalized_title": "mustafa keser in esinin cenazesini paylasti eski esini hedef aldi",
+      "url": "https://www.sozcu.com.tr/mustafa-keser-in-esinin-cenazesini-paylasti-eski-esini-hedef-aldi-p385350",
       "source": "sozcu.com.tr",
       "source_role": "publisher",
       "source_domain": "sozcu.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.636996+00:00",
+      "collected_at": "2026-11-30T11:15:01.448892+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -576,8 +634,8 @@
         {
           "source": "sozcu.com.tr",
           "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/lvbel-c5-sehit-cengiz-topel-in-isminin-gectigi-sarki-yapti-tepkiler-cig-gibi-gelince-sozleri-p385037",
-          "title": "Lvbel C5 Şehit Cengiz Topel'in isminin geçtiği şarkı yaptı: Tepkiler çığ gibi gelince sözleri değiştirdi"
+          "url": "https://www.sozcu.com.tr/mustafa-keser-in-esinin-cenazesini-paylasti-eski-esini-hedef-aldi-p385350",
+          "title": "Mustafa Keser'in eşinin cenazesini paylaştı! Eski eşini hedef aldı"
         }
       ],
       "publisher_domains": [
@@ -585,11 +643,196 @@
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
-      "event_member_count": 2,
-      "discovery_item_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 10.5,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Cenaze fotoğrafına yazdığı not tepki çekti! Damla Ersubaşı’nın eski eşinden skandal sözler",
+      "normalized_title": "cenaze fotografina yazdigi not tepki cekti damla ersubasi nin eski esinden skandal sozler",
+      "url": "https://www.sabah.com.tr/trend/galeri/magazin/cenaze-fotografina-yazdigi-not-tepki-cekti-damla-ersubasinin-eski-esinden-skandal-sozler",
+      "source": "sabah.com.tr",
+      "source_role": "publisher",
+      "source_domain": "sabah.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-30T11:15:01.448966+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "sabah.com.tr",
+          "source_domain": "sabah.com.tr",
+          "url": "https://www.sabah.com.tr/trend/galeri/magazin/cenaze-fotografina-yazdigi-not-tepki-cekti-damla-ersubasinin-eski-esinden-skandal-sozler",
+          "title": "Cenaze fotoğrafına yazdığı not tepki çekti! Damla Ersubaşı’nın eski eşinden skandal sözler"
+        }
+      ],
+      "publisher_domains": [
+        "sabah.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "48 yıllık eşine son kez baktı: Helalleşemedim",
+      "normalized_title": "48 yillik esine son kez bakti helallesemedim",
+      "url": "https://www.hurriyet.com.tr/kelebek/hayat/48-yillik-esine-son-kez-bakti-helallesemedim-43394302",
+      "source": "hurriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "hurriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-30T11:15:01.449026+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/48-yillik-esine-son-kez-bakti-helallesemedim-43394302",
+          "title": "48 yıllık eşine son kez baktı: Helalleşemedim"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Oyuncu Lilya İrem Salman’ın evinde mum patladı, kıvılcımı yangın çıkardı",
+      "normalized_title": "oyuncu lilya irem salman in evinde mum patladi kivilcimi yangin cikardi",
+      "url": "https://www.birsenaltuntas.com/magazin/oyuncu-lilya-irem-salmanin-evinde-mum-patladi-kivilcimi-yangin-cikardi/79846/",
+      "source": "birsenaltuntas.com",
+      "source_role": "publisher",
+      "source_domain": "birsenaltuntas.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-30T11:15:01.449188+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "birsenaltuntas.com",
+          "source_domain": "birsenaltuntas.com",
+          "url": "https://www.birsenaltuntas.com/magazin/oyuncu-lilya-irem-salmanin-evinde-mum-patladi-kivilcimi-yangin-cikardi/79846/",
+          "title": "Oyuncu Lilya İrem Salman’ın evinde mum patladı, kıvılcımı yangın çıkardı"
+        }
+      ],
+      "publisher_domains": [
+        "birsenaltuntas.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Babam oyuncu olmamı istemedi",
+      "normalized_title": "babam oyuncu olmami istemedi",
+      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/babam-oyuncu-olmami-istemedi-43395740",
+      "source": "hurriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "hurriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-30T11:15:01.449288+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/babam-oyuncu-olmami-istemedi-43395740",
+          "title": "Babam oyuncu olmamı istemedi"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Yalnızlığı sona erdi",
+      "normalized_title": "yalnizligi sona erdi",
+      "url": "https://www.hurriyet.com.tr/kelebek/stil/yalnizligi-sona-erdi-43395691",
+      "source": "hurriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "hurriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-30T11:15:01.449321+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/stil/yalnizligi-sona-erdi-43395691",
+          "title": "Yalnızlığı sona erdi"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
       "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
@@ -605,7 +848,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.634333+00:00",
+      "collected_at": "2026-11-30T11:15:01.449373+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -633,29 +876,66 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Bul Beni’ye beğeni rekoru",
-      "normalized_title": "bul beni ye begeni rekoru",
-      "url": "https://www.sabah.com.tr/magazin/bul-beniye-begeni-rekoru-7709948",
-      "source": "sabah.com.tr",
+      "title": "Emre Aydın... TRENDLERDE ÇİFTE ZAFER!",
+      "normalized_title": "emre aydin trendlerde cifte zafer",
+      "url": "https://www.magazinkolik.com/emre-aydin-trendlerde-cifte-zafer-112438h.htm",
+      "source": "magazinkolik.com",
       "source_role": "publisher",
-      "source_domain": "sabah.com.tr",
+      "source_domain": "magazinkolik.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.634407+00:00",
+      "collected_at": "2026-11-30T11:15:01.449413+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "sabah.com.tr",
-          "source_domain": "sabah.com.tr",
-          "url": "https://www.sabah.com.tr/magazin/bul-beniye-begeni-rekoru-7709948",
-          "title": "Bul Beni’ye beğeni rekoru"
+          "source": "magazinkolik.com",
+          "source_domain": "magazinkolik.com",
+          "url": "https://www.magazinkolik.com/emre-aydin-trendlerde-cifte-zafer-112438h.htm",
+          "title": "Emre Aydın... TRENDLERDE ÇİFTE ZAFER!"
         }
       ],
       "publisher_domains": [
-        "sabah.com.tr"
+        "magazinkolik.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "20 yıldır herkesin özlemi farklı",
+      "normalized_title": "20 yildir herkesin ozlemi farkli",
+      "url": "https://gazeteoksijen.com/yazarlar/alper-bahcekapili/20-yildir-herkesin-ozlemi-farkli-297408",
+      "source": "gazeteoksijen.com",
+      "source_role": "publisher",
+      "source_domain": "gazeteoksijen.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-30T11:15:01.449451+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "gazeteoksijen.com",
+          "source_domain": "gazeteoksijen.com",
+          "url": "https://gazeteoksijen.com/yazarlar/alper-bahcekapili/20-yildir-herkesin-ozlemi-farkli-297408",
+          "title": "20 yıldır herkesin özlemi farklı"
+        }
+      ],
+      "publisher_domains": [
+        "gazeteoksijen.com"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -679,7 +959,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.634472+00:00",
+      "collected_at": "2026-11-30T11:15:01.449509+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -707,29 +987,103 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Emre Aydın'dan Yeni Şarkı ve Klip: \"Bul Beni\"",
-      "normalized_title": "emre aydin dan yeni sarki ve klip bul beni",
-      "url": "https://www.istanbulfm.com.tr/kategori/haberler/muzik-haber/emre-aydindan-yeni-sarki-ve-klip-bul-beni-249076",
-      "source": "istanbulfm.com.tr",
+      "title": "Selda Bağcan'dan miras açıklaması: Tüm mal varlığını kime bırakacağını açıkladı",
+      "normalized_title": "selda bagcan dan miras aciklamasi tum mal varligini kime birakacagini acikladi",
+      "url": "https://www.sozcu.com.tr/selda-bagcan-dan-miras-aciklamasi-tum-mal-varligini-kime-birakacagini-acikladi-p385553",
+      "source": "sozcu.com.tr",
       "source_role": "publisher",
-      "source_domain": "istanbulfm.com.tr",
+      "source_domain": "sozcu.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.634516+00:00",
+      "collected_at": "2026-11-30T11:15:01.449605+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "istanbulfm.com.tr",
-          "source_domain": "istanbulfm.com.tr",
-          "url": "https://www.istanbulfm.com.tr/kategori/haberler/muzik-haber/emre-aydindan-yeni-sarki-ve-klip-bul-beni-249076",
-          "title": "Emre Aydın'dan Yeni Şarkı ve Klip: \"Bul Beni\""
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/selda-bagcan-dan-miras-aciklamasi-tum-mal-varligini-kime-birakacagini-acikladi-p385553",
+          "title": "Selda Bağcan'dan miras açıklaması: Tüm mal varlığını kime bırakacağını açıkladı"
         }
       ],
       "publisher_domains": [
-        "istanbulfm.com.tr"
+        "sozcu.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Selda Bağcan: Soyundukça soyunuyorlar",
+      "normalized_title": "selda bagcan soyundukca soyunuyorlar",
+      "url": "https://www.odatv.com/magazin/selda-bagcan-dunun-turkuculeri-bile-soyunmaya-basladi-120173341",
+      "source": "odatv.com",
+      "source_role": "publisher",
+      "source_domain": "odatv.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-30T11:15:01.449689+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "odatv.com",
+          "source_domain": "odatv.com",
+          "url": "https://www.odatv.com/magazin/selda-bagcan-dunun-turkuculeri-bile-soyunmaya-basladi-120173341",
+          "title": "Selda Bağcan: Soyundukça soyunuyorlar"
+        }
+      ],
+      "publisher_domains": [
+        "odatv.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Rock yıldızı vefat etti",
+      "normalized_title": "rock yildizi vefat etti",
+      "url": "https://www.hurriyet.com.tr/kelebek/rock-yildizi-vefat-etti-43395545",
+      "source": "hurriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "hurriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-11-30T11:15:01.449819+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/rock-yildizi-vefat-etti-43395545",
+          "title": "Rock yıldızı vefat etti"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -753,7 +1107,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.634672+00:00",
+      "collected_at": "2026-11-30T11:15:01.449871+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -781,117 +1135,6 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Beach Boys grubunun kurucusu Mike Love hayatını kaybetti",
-      "normalized_title": "beach boys grubunun kurucusu mike love hayatini kaybetti",
-      "url": "https://www.haberturk.com/magazin/beach-boys-grubunun-kurucusu-mike-love-hayatini-kaybetti-3930996",
-      "source": "haberturk.com",
-      "source_role": "publisher",
-      "source_domain": "haberturk.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.634715+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/beach-boys-grubunun-kurucusu-mike-love-hayatini-kaybetti-3930996",
-          "title": "Beach Boys grubunun kurucusu Mike Love hayatını kaybetti"
-        }
-      ],
-      "publisher_domains": [
-        "haberturk.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "\"Mama gönderiyorlar ama bakamıyorlar\"",
-      "normalized_title": "mama gonderiyorlar ama bakamiyorlar",
-      "url": "https://htkulup.haberturk.com/guncel/haber/3930753-babamdan-kalan-evi-satmam",
-      "source": "htkulup.haberturk.com",
-      "source_role": "publisher",
-      "source_domain": "htkulup.haberturk.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.634798+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "htkulup.haberturk.com",
-          "source_domain": "htkulup.haberturk.com",
-          "url": "https://htkulup.haberturk.com/guncel/haber/3930753-babamdan-kalan-evi-satmam",
-          "title": "\"Mama gönderiyorlar ama bakamıyorlar\""
-        }
-      ],
-      "publisher_domains": [
-        "htkulup.haberturk.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "200 yıllık mirasından vazgeçmeye niyeti yok! Derin Mermerci’den yalısı için çok net sözler...",
-      "normalized_title": "200 yillik mirasindan vazgecmeye niyeti yok derin mermerci den yalisi icin cok net sozler",
-      "url": "https://www.sabah.com.tr/trend/galeri/magazin/200-yillik-mirasindan-vazgecmeye-niyeti-yok-derin-mermerciden-yalisi-icin-cok-net-sozler",
-      "source": "sabah.com.tr",
-      "source_role": "publisher",
-      "source_domain": "sabah.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.634856+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "sabah.com.tr",
-          "source_domain": "sabah.com.tr",
-          "url": "https://www.sabah.com.tr/trend/galeri/magazin/200-yillik-mirasindan-vazgecmeye-niyeti-yok-derin-mermerciden-yalisi-icin-cok-net-sozler",
-          "title": "200 yıllık mirasından vazgeçmeye niyeti yok! Derin Mermerci’den yalısı için çok net sözler..."
-        }
-      ],
-      "publisher_domains": [
-        "sabah.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
       "title": "Annemle babamın sesi olmaya gayret ediyorum",
       "normalized_title": "annemle babamin sesi olmaya gayret ediyorum",
       "url": "https://www.hurriyet.com.tr/kelebek/hayat/annemle-babamin-sesi-olmaya-gayret-ediyorum-43394804",
@@ -901,7 +1144,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.634938+00:00",
+      "collected_at": "2026-11-30T11:15:01.449909+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -938,7 +1181,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.634986+00:00",
+      "collected_at": "2026-11-30T11:15:01.449961+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -975,7 +1218,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.635029+00:00",
+      "collected_at": "2026-11-30T11:15:01.450015+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1012,7 +1255,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.635083+00:00",
+      "collected_at": "2026-11-30T11:15:01.450077+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1040,80 +1283,6 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "48 yıllık eşine son kez baktı: Helalleşemedim",
-      "normalized_title": "48 yillik esine son kez bakti helallesemedim",
-      "url": "https://www.hurriyet.com.tr/kelebek/hayat/48-yillik-esine-son-kez-bakti-helallesemedim-43394302",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.635121+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/48-yillik-esine-son-kez-bakti-helallesemedim-43394302",
-          "title": "48 yıllık eşine son kez baktı: Helalleşemedim"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Damla Ersubaşı’nın eski eşi Mustafa Can Keser, şarkıcı Mustafa Keser’in eşinin cenazesini paylaştı: Darısı eski eşimin başına",
-      "normalized_title": "damla ersubasi nin eski esi mustafa can keser sarkici mustafa keser in esinin cenazesini paylasti darisi eski esimin basina",
-      "url": "https://t24.com.tr/magazin/damla-ersubasinin-eski-esi-mustafa-can-keser-sarkici-mustafa-keserin-esinin-cenazesini-paylasti-darisi-eski-esimin-basina,1361533",
-      "source": "t24.com.tr",
-      "source_role": "publisher",
-      "source_domain": "t24.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.635294+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "t24.com.tr",
-          "source_domain": "t24.com.tr",
-          "url": "https://t24.com.tr/magazin/damla-ersubasinin-eski-esi-mustafa-can-keser-sarkici-mustafa-keserin-esinin-cenazesini-paylasti-darisi-eski-esimin-basina,1361533",
-          "title": "Damla Ersubaşı’nın eski eşi Mustafa Can Keser, şarkıcı Mustafa Keser’in eşinin cenazesini paylaştı: Darısı eski eşimin başına"
-        }
-      ],
-      "publisher_domains": [
-        "t24.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
       "title": "‘Ben kendim yapabilirim’",
       "normalized_title": "ben kendim yapabilirim",
       "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/ben-kendim-yapabilirim-43394674",
@@ -1123,7 +1292,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.635339+00:00",
+      "collected_at": "2026-11-30T11:15:01.450303+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1160,7 +1329,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.635383+00:00",
+      "collected_at": "2026-11-30T11:15:01.450349+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1174,154 +1343,6 @@
       ],
       "publisher_domains": [
         "onedio.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Madonna Grammy'e Damga Vurdu!",
-      "normalized_title": "madonna grammy e damga vurdu",
-      "url": "https://www.nrgplay.com/haberler/madonna-grammye-damga-vurdu",
-      "source": "nrgplay.com",
-      "source_role": "publisher",
-      "source_domain": "nrgplay.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.635414+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "nrgplay.com",
-          "source_domain": "nrgplay.com",
-          "url": "https://www.nrgplay.com/haberler/madonna-grammye-damga-vurdu",
-          "title": "Madonna Grammy'e Damga Vurdu!"
-        }
-      ],
-      "publisher_domains": [
-        "nrgplay.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "2027 Grammy Ödülleri Hakkında Bilmeniz Gereken Her Şey",
-      "normalized_title": "2027 grammy odulleri hakkinda bilmeniz gereken her sey",
-      "url": "https://vogue.com.tr/muzik/2027-grammy-odulleri-hakkinda-bilmeniz-gereken-her-sey",
-      "source": "vogue.com.tr",
-      "source_role": "publisher",
-      "source_domain": "vogue.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.635454+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "vogue.com.tr",
-          "source_domain": "vogue.com.tr",
-          "url": "https://vogue.com.tr/muzik/2027-grammy-odulleri-hakkinda-bilmeniz-gereken-her-sey",
-          "title": "2027 Grammy Ödülleri Hakkında Bilmeniz Gereken Her Şey"
-        }
-      ],
-      "publisher_domains": [
-        "vogue.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Müge İplikçi yazdı: “Cesur ve Güzel”",
-      "normalized_title": "muge iplikci yazdi cesur ve guzel",
-      "url": "https://medyascope.tv/2026/11/28/muge-iplikci-yazdi-cesur-ve-guzel/",
-      "source": "medyascope.tv",
-      "source_role": "publisher",
-      "source_domain": "medyascope.tv",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.635491+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "medyascope.tv",
-          "source_domain": "medyascope.tv",
-          "url": "https://medyascope.tv/2026/11/28/muge-iplikci-yazdi-cesur-ve-guzel/",
-          "title": "Müge İplikçi yazdı: “Cesur ve Güzel”"
-        }
-      ],
-      "publisher_domains": [
-        "medyascope.tv"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "‘Romantik komedi sahneleri gibi anlar yaşıyorduk’",
-      "normalized_title": "romantik komedi sahneleri gibi anlar yasiyorduk",
-      "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/romantik-komedi-sahneleri-gibi-anlar-yasiyorduk-43393822",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-11-29T20:49:43.635530+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/romantik-komedi-sahneleri-gibi-anlar-yasiyorduk-43393822",
-          "title": "‘Romantik komedi sahneleri gibi anlar yaşıyorduk’"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
