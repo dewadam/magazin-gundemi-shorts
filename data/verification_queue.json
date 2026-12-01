@@ -1,48 +1,55 @@
 {
-  "generated_at": "2026-12-01T02:59:55.036001+00:00",
+  "generated_at": "2026-12-01T18:51:33.631068+00:00",
   "checked_count": 3,
   "publication_approved_count": 0,
   "note": "Başlık ve özet benzerliği geniş bir manuel inceleme aday listesi üretir. Adaylar haber doğrulaması, bağımsız teyit veya yayın onayı değildir.",
   "items": [
     {
-      "title": "Gala Modern’de 11 eserlik destek yarışı",
-      "normalized_title": "gala modern de 11 eserlik destek yarisi",
-      "url": "https://www.hurriyet.com.tr/yazarlar/ihsan-yilmaz/gala-modernde-11-eserlik-destek-yarisi-43395584",
-      "source": "hurriyet.com.tr",
+      "title": "İngiliz oyuncu Michael Caine 93 yaşında hayatını kaybetti",
+      "normalized_title": "ingiliz oyuncu michael caine 93 yasinda hayatini kaybetti",
+      "url": "https://www.aa.com.tr/tr/kultur/ingiliz-oyuncu-michael-caine-93-yasinda-hayatini-kaybetti/4144483",
+      "source": "aa.com.tr",
       "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
+      "source_domain": "aa.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.220993+00:00",
+      "collected_at": "2026-12-01T18:50:52.946675+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/yazarlar/ihsan-yilmaz/gala-modernde-11-eserlik-destek-yarisi-43395584",
-          "title": "Gala Modern’de 11 eserlik destek yarışı"
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/michael-caine-hayatini-kaybetti-p385960",
+          "title": "Ünlü aktör Michael Caine hayatını kaybetti"
         },
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/kultur-sanat/gala-modern-e-destek-yarisi-3931266",
-          "title": "Gala Modern'e 'Destek Yarışı’"
+          "source": "aa.com.tr",
+          "source_domain": "aa.com.tr",
+          "url": "https://www.aa.com.tr/tr/kultur/ingiliz-oyuncu-michael-caine-93-yasinda-hayatini-kaybetti/4144483",
+          "title": "İngiliz oyuncu Michael Caine 93 yaşında hayatını kaybetti"
+        },
+        {
+          "source": "ekonomim.com",
+          "source_domain": "ekonomim.com",
+          "url": "https://www.ekonomim.com/dunya/unlu-oyuncu-michael-caine-hayatini-kaybetti-haberi-934677",
+          "title": "Ünlü oyuncu Michael Caine hayatını kaybetti"
         }
       ],
       "publisher_domains": [
-        "haberturk.com",
-        "hurriyet.com.tr"
+        "aa.com.tr",
+        "ekonomim.com",
+        "sozcu.com.tr"
       ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
+      "publisher_count": 3,
+      "direct_article_count": 3,
+      "event_member_count": 3,
       "discovery_item_count": 0,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 20.0,
+      "popularity_score": 30.0,
       "possible_syndication": false,
       "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
       "publication_approved": false,
@@ -50,24 +57,38 @@
       "source_page_check": {
         "reachable": true,
         "http_status": 200,
-        "page_title": "Gala Modern’de 11 eserlik destek yarışı | İhsan Yılmaz Köşe Yazısı - Hürriyet Haberler",
-        "og_title": "Gala Modern’de 11 eserlik destek yarışı",
-        "description": "İSTANBUL Modern’in gelenekselleşen Gala Modern gecesinin programı ve Destek Yarışı’nda satılacak eseler belli oldu.",
+        "page_title": "İngiliz oyuncu Michael Caine 93 yaşında hayatını kaybetti",
+        "og_title": "İngiliz oyuncu Michael Caine 93 yaşında hayatını kaybetti",
+        "description": "\"Batman\" serisi, \"Yıldızlararası\" ve \"Prestij\" gibi filmlerdeki rolleriyle bilinen Oscar ödüllü İngiliz oyuncu Michael Caine'in 93 yaşında hayatını kaybettiği bildirildi. | Anadolu Ajansı",
         "error": null
       },
       "independent_source_matches": [
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "title": "Gala Modern'e 'Destek Yarışı’",
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "title": "Ünlü aktör Michael Caine hayatını kaybetti",
           "summary": "",
-          "url": "https://www.haberturk.com/kultur-sanat/gala-modern-e-destek-yarisi-3931266",
-          "match_score": 0.8,
+          "url": "https://www.sozcu.com.tr/michael-caine-hayatini-kaybetti-p385960",
+          "match_score": 0.6,
           "shared_keywords": [
-            "destek",
-            "gala",
-            "modern",
-            "yar"
+            "caine",
+            "kaybetti",
+            "michael"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        },
+        {
+          "source": "ekonomim.com",
+          "source_domain": "ekonomim.com",
+          "title": "Ünlü oyuncu Michael Caine hayatını kaybetti",
+          "summary": "",
+          "url": "https://www.ekonomim.com/dunya/unlu-oyuncu-michael-caine-hayatini-kaybetti-haberi-934677",
+          "match_score": 0.72,
+          "shared_keywords": [
+            "caine",
+            "kaybetti",
+            "michael"
           ],
           "match_basis": "title_and_context",
           "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
@@ -76,112 +97,113 @@
       "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
     },
     {
-      "title": "💬 Ceren Ayruk: Annemle babamın sesi olmaya gayret ediyorum",
-      "normalized_title": "ceren ayruk annemle babamin sesi olmaya gayret ediyorum",
-      "url": "https://www.youtube.com/shorts/KTNSLxh0SJU",
-      "source": "youtube.com",
+      "title": "Danla Bilic'in evine izinsiz girmeye çalıştılar: Sosyal medyadan sert tepki",
+      "normalized_title": "danla bilic in evine izinsiz girmeye calistilar sosyal medyadan sert tepki",
+      "url": "https://www.cumhuriyet.com.tr/magazin/danla-bilic-in-evine-izinsiz-girmeye-calistilar-sosyal-medyadan-sert-tepki-2560923",
+      "source": "cumhuriyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "youtube.com",
+      "source_domain": "cumhuriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.221246+00:00",
+      "collected_at": "2026-12-01T18:50:52.950044+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "youtube.com",
-          "source_domain": "youtube.com",
-          "url": "https://www.youtube.com/shorts/KTNSLxh0SJU",
-          "title": "💬 Ceren Ayruk: Annemle babamın sesi olmaya gayret ediyorum"
-        },
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/annemle-babamin-sesi-olmaya-gayret-ediyorum-43394804",
-          "title": "Annemle babamın sesi olmaya gayret ediyorum"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr",
-        "youtube.com"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher",
-      "source_page_check": {
-        "reachable": true,
-        "http_status": 200,
-        "page_title": "💬 Ceren Ayruk: Annemle babamın sesi olmaya gayret ediyorum - YouTube",
-        "og_title": "💬 Ceren Ayruk: Annemle babamın sesi olmaya gayret ediyorum",
-        "description": "💬 Ceren Ayruk: Annemle babamın sesi olmaya gayret ediyorum🗣️ Oyuncu Ceren Ayruk, 3 Aralık Dünya Engelliler Günü vesilesiyle ilk kez işitme engelli anne bab...",
-        "error": null
-      },
-      "independent_source_matches": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "title": "Annemle babamın sesi olmaya gayret ediyorum",
-          "summary": "",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/annemle-babamin-sesi-olmaya-gayret-ediyorum-43394804",
-          "match_score": 0.77,
-          "shared_keywords": [
-            "annemle",
-            "babam",
-            "ediyorum",
-            "gayret",
-            "olmaya",
-            "sesi"
-          ],
-          "match_basis": "title_and_context",
-          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
-        }
-      ],
-      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
-    },
-    {
-      "title": "Ressam İvi Stangali'nin hayatını konu alan 'Sanatçısı Belirsiz* İvi Buradaydı' oyunu sahnede",
-      "normalized_title": "ressam ivi stangali nin hayatini konu alan sanatcisi belirsiz ivi buradaydi oyunu sahnede",
-      "url": "https://www.evrensel.net/haber/6011709/ressam-ivi-stangali-nin-hayatini-konu-alan-sanatcisi-belirsiz-ivi-buradaydi-oyunu-sahnede",
-      "source": "evrensel.net",
-      "source_role": "publisher",
-      "source_domain": "evrensel.net",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.221904+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "evrensel.net",
-          "source_domain": "evrensel.net",
-          "url": "https://www.evrensel.net/haber/6011709/ressam-ivi-stangali-nin-hayatini-konu-alan-sanatcisi-belirsiz-ivi-buradaydi-oyunu-sahnede",
-          "title": "Ressam İvi Stangali'nin hayatını konu alan 'Sanatçısı Belirsiz* İvi Buradaydı' oyunu sahnede"
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/magazin/danla-bilic-in-evine-izinsiz-girmeye-calistilar-sosyal-medyadan-sert-tepki-2560923",
+          "title": "Danla Bilic'in evine izinsiz girmeye çalıştılar: Sosyal medyadan sert tepki"
         },
         {
           "source": "haberturk.com",
           "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/kultur-sanat/sanatcisi-belirsiz-ivi-buradaydi-enka-sanat-ta-3931064",
-          "title": "'Sanatçısı Belirsiz* İvi Buradaydı' ENKA Sanat'ta"
+          "url": "https://www.haberturk.com/magazin/danla-bilic-in-evine-izinsiz-girmeye-calistilar-3931326",
+          "title": "Danla Bilic'in evine izinsiz girmeye çalıştılar"
         }
       ],
       "publisher_domains": [
-        "evrensel.net",
+        "cumhuriyet.com.tr",
         "haberturk.com"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
+      "event_member_count": 3,
+      "discovery_item_count": 1,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.5,
+      "possible_syndication": false,
+      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher",
+      "source_page_check": {
+        "reachable": true,
+        "http_status": 200,
+        "page_title": "Danla Bilic'in evine izinsiz girmeye çalıştılar: Sosyal medyadan sert tepki - Son Dakika Magazin Haberleri | Cumhuriyet",
+        "og_title": "Danla Bilic'in evine izinsiz girmeye çalıştılar: Sosyal medyadan sert tepki",
+        "description": "Sosyal medya fenomeni Danla Bilic, evine izinsiz girilmeye çalışıldığını ve kendisine rahatsız edici notlar bırakıldığını açıkladı. Daha önce eski sevgilisinin şiddetine maruz kalan Bilic, yaşananlara sosyal medya hesabından tepki gösterdi.",
+        "error": null
+      },
+      "independent_source_matches": [
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "title": "Danla Bilic'in evine izinsiz girmeye çalıştılar",
+          "summary": "",
+          "url": "https://www.haberturk.com/magazin/danla-bilic-in-evine-izinsiz-girmeye-calistilar-3931326",
+          "match_score": 0.78,
+          "shared_keywords": [
+            "bilic",
+            "cal",
+            "danla",
+            "evine",
+            "girmeye",
+            "izinsiz",
+            "lar"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        }
+      ],
+      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
+    },
+    {
+      "title": "SUSUZ YAZ NEREDE ÇEKİLİYOR? Kanal D Susuz Yaz Dizisi Uyarlama Mı, Gerçek Mi? İşte Mert Ramazan Demir ve Lizge Cömert'li Susuz Yaz Çekim Yeri",
+      "normalized_title": "susuz yaz nerede cekiliyor kanal d susuz yaz dizisi uyarlama mi gercek mi iste mert ramazan demir ve lizge comert li susuz yaz cekim yeri",
+      "url": "https://www.cnnturk.com/magazin/susuz-yaz-nerede-cekiliyor-kanal-d-susuz-yaz-dizisi-uyarlama-mi-gercek-mi-iste-mert-ramazan-demir-ve-lizge-comertli-susuz-yaz-cekim-yeri-3500129",
+      "source": "cnnturk.com",
+      "source_role": "publisher",
+      "source_domain": "cnnturk.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-01T18:50:52.947051+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cnnturk.com",
+          "source_domain": "cnnturk.com",
+          "url": "https://www.cnnturk.com/magazin/susuz-yaz-nerede-cekiliyor-kanal-d-susuz-yaz-dizisi-uyarlama-mi-gercek-mi-iste-mert-ramazan-demir-ve-lizge-comertli-susuz-yaz-cekim-yeri-3500129",
+          "title": "SUSUZ YAZ NEREDE ÇEKİLİYOR? Kanal D Susuz Yaz Dizisi Uyarlama Mı, Gerçek Mi? İşte Mert Ramazan Demir ve Lizge Cömert'li Susuz Yaz Çekim Yeri"
+        },
+        {
+          "source": "dha.com.tr",
+          "source_domain": "dha.com.tr",
+          "url": "https://www.dha.com.tr/kultur-sanat/kanal-dnin-yeni-dizisi-susuz-yaz-basliyor-2992145",
+          "title": "Kanal D’nin yeni dizisi Susuz Yaz başlıyor"
+        }
+      ],
+      "publisher_domains": [
+        "cnnturk.com",
+        "dha.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
       "event_member_count": 2,
       "discovery_item_count": 0,
       "latest_published_at": null,
@@ -194,24 +216,24 @@
       "source_page_check": {
         "reachable": true,
         "http_status": 200,
-        "page_title": "Ressam İvi Stangali'nin hayatını konu alan 'Sanatçısı Belirsiz* İvi Buradaydı' oyunu sahnede - Evrensel Ressam İvi Stangali'nin hayatını konu alan 'Sanatçısı Belirsiz* İvi Buradaydı' oyunu sahnede - Evrensel",
-        "og_title": "Ressam İvi Stangali'nin hayatını konu alan 'Sanatçısı Belirsiz* İvi Buradaydı' oyunu sahnede - Evrensel",
-        "description": "Prömiyerini 30. İstanbul Tiyatro Festivali'nde gerçekleştiren \"Sanatçısı Belirsiz* İvi Buradaydı\" adlı tiyatro oyunu, 8 Aralık Salı akşamı ENKA Oditoryumu'nda izleyicilerle buluşacak.",
+        "page_title": "SUSUZ YAZ NEREDE ÇEKİLİYOR? Kanal D Susuz Yaz Dizisi Uyarlama Mı, Gerçek Mi? İşte Mert Ramazan Demir ve Lizge Cömert'li Susuz Yaz Çekim Yeri",
+        "og_title": "SUSUZ YAZ NEREDE ÇEKİLİYOR? Kanal D Susuz Yaz Dizisi Uyarlama Mı, Gerçek Mi? İşte Mert Ramazan Demir ve Lizge Cömert'li Susuz Yaz Çekim Yeri",
+        "description": "Susuz Yaz dizisi nerede çekiliyor, Susuz Yaz uyarlama mı, Susuz Yaz gerçek hikâye mi, Çarlak Köyü gerçek mi ve Susuz Yaz konusu soruları dizinin ilk...",
         "error": null
       },
       "independent_source_matches": [
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "title": "'Sanatçısı Belirsiz* İvi Buradaydı' ENKA Sanat'ta",
+          "source": "dha.com.tr",
+          "source_domain": "dha.com.tr",
+          "title": "Kanal D’nin yeni dizisi Susuz Yaz başlıyor",
           "summary": "",
-          "url": "https://www.haberturk.com/kultur-sanat/sanatcisi-belirsiz-ivi-buradaydi-enka-sanat-ta-3931064",
-          "match_score": 0.5,
+          "url": "https://www.dha.com.tr/kultur-sanat/kanal-dnin-yeni-dizisi-susuz-yaz-basliyor-2992145",
+          "match_score": 0.42,
           "shared_keywords": [
-            "belirsiz",
-            "buradayd",
-            "ivi",
-            "sanatc"
+            "dizisi",
+            "kanal",
+            "susuz",
+            "yaz"
           ],
           "match_basis": "title_and_context",
           "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"

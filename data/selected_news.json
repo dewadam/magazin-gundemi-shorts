@@ -1,131 +1,138 @@
 {
-  "generated_at": "2026-12-01T02:59:52.419129+00:00",
-  "candidate_count": 78,
-  "event_group_count": 50,
-  "multi_publisher_event_count": 8,
+  "generated_at": "2026-12-01T18:51:28.625366+00:00",
+  "candidate_count": 100,
+  "event_group_count": 44,
+  "multi_publisher_event_count": 10,
   "selection_count": 3,
   "target_count": 3,
   "note": "Trend score is a heuristic proxy based on distinct publisher coverage, discovery-feed repetition and recency; it is not a measured view/share count. Selected items still require verification and visual-rights review.",
   "items": [
     {
-      "title": "Gala Modern’de 11 eserlik destek yarışı",
-      "normalized_title": "gala modern de 11 eserlik destek yarisi",
-      "url": "https://www.hurriyet.com.tr/yazarlar/ihsan-yilmaz/gala-modernde-11-eserlik-destek-yarisi-43395584",
-      "source": "hurriyet.com.tr",
+      "title": "İngiliz oyuncu Michael Caine 93 yaşında hayatını kaybetti",
+      "normalized_title": "ingiliz oyuncu michael caine 93 yasinda hayatini kaybetti",
+      "url": "https://www.aa.com.tr/tr/kultur/ingiliz-oyuncu-michael-caine-93-yasinda-hayatini-kaybetti/4144483",
+      "source": "aa.com.tr",
       "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
+      "source_domain": "aa.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.220993+00:00",
+      "collected_at": "2026-12-01T18:50:52.946675+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/yazarlar/ihsan-yilmaz/gala-modernde-11-eserlik-destek-yarisi-43395584",
-          "title": "Gala Modern’de 11 eserlik destek yarışı"
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/michael-caine-hayatini-kaybetti-p385960",
+          "title": "Ünlü aktör Michael Caine hayatını kaybetti"
         },
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/kultur-sanat/gala-modern-e-destek-yarisi-3931266",
-          "title": "Gala Modern'e 'Destek Yarışı’"
+          "source": "aa.com.tr",
+          "source_domain": "aa.com.tr",
+          "url": "https://www.aa.com.tr/tr/kultur/ingiliz-oyuncu-michael-caine-93-yasinda-hayatini-kaybetti/4144483",
+          "title": "İngiliz oyuncu Michael Caine 93 yaşında hayatını kaybetti"
+        },
+        {
+          "source": "ekonomim.com",
+          "source_domain": "ekonomim.com",
+          "url": "https://www.ekonomim.com/dunya/unlu-oyuncu-michael-caine-hayatini-kaybetti-haberi-934677",
+          "title": "Ünlü oyuncu Michael Caine hayatını kaybetti"
         }
       ],
       "publisher_domains": [
-        "haberturk.com",
-        "hurriyet.com.tr"
+        "aa.com.tr",
+        "ekonomim.com",
+        "sozcu.com.tr"
       ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
+      "publisher_count": 3,
+      "direct_article_count": 3,
+      "event_member_count": 3,
       "discovery_item_count": 0,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 20.0,
+      "popularity_score": 30.0,
       "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "💬 Ceren Ayruk: Annemle babamın sesi olmaya gayret ediyorum",
-      "normalized_title": "ceren ayruk annemle babamin sesi olmaya gayret ediyorum",
-      "url": "https://www.youtube.com/shorts/KTNSLxh0SJU",
-      "source": "youtube.com",
+      "title": "Danla Bilic'in evine izinsiz girmeye çalıştılar: Sosyal medyadan sert tepki",
+      "normalized_title": "danla bilic in evine izinsiz girmeye calistilar sosyal medyadan sert tepki",
+      "url": "https://www.cumhuriyet.com.tr/magazin/danla-bilic-in-evine-izinsiz-girmeye-calistilar-sosyal-medyadan-sert-tepki-2560923",
+      "source": "cumhuriyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "youtube.com",
+      "source_domain": "cumhuriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.221246+00:00",
+      "collected_at": "2026-12-01T18:50:52.950044+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "youtube.com",
-          "source_domain": "youtube.com",
-          "url": "https://www.youtube.com/shorts/KTNSLxh0SJU",
-          "title": "💬 Ceren Ayruk: Annemle babamın sesi olmaya gayret ediyorum"
-        },
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/annemle-babamin-sesi-olmaya-gayret-ediyorum-43394804",
-          "title": "Annemle babamın sesi olmaya gayret ediyorum"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr",
-        "youtube.com"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Ressam İvi Stangali'nin hayatını konu alan 'Sanatçısı Belirsiz* İvi Buradaydı' oyunu sahnede",
-      "normalized_title": "ressam ivi stangali nin hayatini konu alan sanatcisi belirsiz ivi buradaydi oyunu sahnede",
-      "url": "https://www.evrensel.net/haber/6011709/ressam-ivi-stangali-nin-hayatini-konu-alan-sanatcisi-belirsiz-ivi-buradaydi-oyunu-sahnede",
-      "source": "evrensel.net",
-      "source_role": "publisher",
-      "source_domain": "evrensel.net",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.221904+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "evrensel.net",
-          "source_domain": "evrensel.net",
-          "url": "https://www.evrensel.net/haber/6011709/ressam-ivi-stangali-nin-hayatini-konu-alan-sanatcisi-belirsiz-ivi-buradaydi-oyunu-sahnede",
-          "title": "Ressam İvi Stangali'nin hayatını konu alan 'Sanatçısı Belirsiz* İvi Buradaydı' oyunu sahnede"
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/magazin/danla-bilic-in-evine-izinsiz-girmeye-calistilar-sosyal-medyadan-sert-tepki-2560923",
+          "title": "Danla Bilic'in evine izinsiz girmeye çalıştılar: Sosyal medyadan sert tepki"
         },
         {
           "source": "haberturk.com",
           "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/kultur-sanat/sanatcisi-belirsiz-ivi-buradaydi-enka-sanat-ta-3931064",
-          "title": "'Sanatçısı Belirsiz* İvi Buradaydı' ENKA Sanat'ta"
+          "url": "https://www.haberturk.com/magazin/danla-bilic-in-evine-izinsiz-girmeye-calistilar-3931326",
+          "title": "Danla Bilic'in evine izinsiz girmeye çalıştılar"
         }
       ],
       "publisher_domains": [
-        "evrensel.net",
+        "cumhuriyet.com.tr",
         "haberturk.com"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 3,
+      "discovery_item_count": 1,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.5,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "SUSUZ YAZ NEREDE ÇEKİLİYOR? Kanal D Susuz Yaz Dizisi Uyarlama Mı, Gerçek Mi? İşte Mert Ramazan Demir ve Lizge Cömert'li Susuz Yaz Çekim Yeri",
+      "normalized_title": "susuz yaz nerede cekiliyor kanal d susuz yaz dizisi uyarlama mi gercek mi iste mert ramazan demir ve lizge comert li susuz yaz cekim yeri",
+      "url": "https://www.cnnturk.com/magazin/susuz-yaz-nerede-cekiliyor-kanal-d-susuz-yaz-dizisi-uyarlama-mi-gercek-mi-iste-mert-ramazan-demir-ve-lizge-comertli-susuz-yaz-cekim-yeri-3500129",
+      "source": "cnnturk.com",
+      "source_role": "publisher",
+      "source_domain": "cnnturk.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-01T18:50:52.947051+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cnnturk.com",
+          "source_domain": "cnnturk.com",
+          "url": "https://www.cnnturk.com/magazin/susuz-yaz-nerede-cekiliyor-kanal-d-susuz-yaz-dizisi-uyarlama-mi-gercek-mi-iste-mert-ramazan-demir-ve-lizge-comertli-susuz-yaz-cekim-yeri-3500129",
+          "title": "SUSUZ YAZ NEREDE ÇEKİLİYOR? Kanal D Susuz Yaz Dizisi Uyarlama Mı, Gerçek Mi? İşte Mert Ramazan Demir ve Lizge Cömert'li Susuz Yaz Çekim Yeri"
+        },
+        {
+          "source": "dha.com.tr",
+          "source_domain": "dha.com.tr",
+          "url": "https://www.dha.com.tr/kultur-sanat/kanal-dnin-yeni-dizisi-susuz-yaz-basliyor-2992145",
+          "title": "Kanal D’nin yeni dizisi Susuz Yaz başlıyor"
+        }
+      ],
+      "publisher_domains": [
+        "cnnturk.com",
+        "dha.com.tr"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -142,43 +149,43 @@
   ],
   "event_groups_preview": [
     {
-      "title": "Enis Fosforoğlu'nun kızı Seren Fosforoğlu'ndan itiraf! Babası oyunculuğa ne demiş?",
-      "normalized_title": "enis fosforoglu nun kizi seren fosforoglu ndan itiraf babasi oyunculuga ne demis",
-      "url": "https://www.sondakika.com/magazin/haber-enis-fosforoglunun-kizi-seren-fosforoglundan-20476275/",
-      "source": "sondakika.com",
+      "title": "İngiliz oyuncu Michael Caine 93 yaşında hayatını kaybetti",
+      "normalized_title": "ingiliz oyuncu michael caine 93 yasinda hayatini kaybetti",
+      "url": "https://www.aa.com.tr/tr/kultur/ingiliz-oyuncu-michael-caine-93-yasinda-hayatini-kaybetti/4144483",
+      "source": "aa.com.tr",
       "source_role": "publisher",
-      "source_domain": "sondakika.com",
+      "source_domain": "aa.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.222804+00:00",
+      "collected_at": "2026-12-01T18:50:52.946675+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "sondakika.com",
-          "source_domain": "sondakika.com",
-          "url": "https://www.sondakika.com/magazin/haber-enis-fosforoglunun-kizi-seren-fosforoglundan-20476275/",
-          "title": "Enis Fosforoğlu'nun kızı Seren Fosforoğlu'ndan itiraf! Babası oyunculuğa ne demiş?"
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/michael-caine-hayatini-kaybetti-p385960",
+          "title": "Ünlü aktör Michael Caine hayatını kaybetti"
         },
         {
-          "source": "cnnturk.com",
-          "source_domain": "cnnturk.com",
-          "url": "https://www.cnnturk.com/magazin/galeri/seren-fosforoglundan-babasi-enis-fosforoglu-hakkinda-itiraf-oyuncu-olmami-istemedi-3499469",
-          "title": "Seren Fosforoğlu'ndan babası Enis Fosforoğlu hakkında itiraf! “Oyuncu olmamı istemedi”"
+          "source": "aa.com.tr",
+          "source_domain": "aa.com.tr",
+          "url": "https://www.aa.com.tr/tr/kultur/ingiliz-oyuncu-michael-caine-93-yasinda-hayatini-kaybetti/4144483",
+          "title": "İngiliz oyuncu Michael Caine 93 yaşında hayatını kaybetti"
         },
         {
-          "source": "yesilafsin.com",
-          "source_domain": "yesilafsin.com",
-          "url": "https://www.yesilafsin.com/seren-fosforoglundan-babasi-enis-fosforoglu-hakkinda-dikkat-ceken-itiraf",
-          "title": "Seren Fosforoğlu'ndan Babası Enis Fosforoğlu Hakkında Dikkat Çeken İtiraf!"
+          "source": "ekonomim.com",
+          "source_domain": "ekonomim.com",
+          "url": "https://www.ekonomim.com/dunya/unlu-oyuncu-michael-caine-hayatini-kaybetti-haberi-934677",
+          "title": "Ünlü oyuncu Michael Caine hayatını kaybetti"
         }
       ],
       "publisher_domains": [
-        "cnnturk.com",
-        "sondakika.com",
-        "yesilafsin.com"
+        "aa.com.tr",
+        "ekonomim.com",
+        "sozcu.com.tr"
       ],
       "publisher_count": 3,
       "direct_article_count": 3,
@@ -202,7 +209,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.223359+00:00",
+      "collected_at": "2026-12-01T18:50:52.949361+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -244,16 +251,148 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Gala Modern’de 11 eserlik destek yarışı",
-      "normalized_title": "gala modern de 11 eserlik destek yarisi",
-      "url": "https://www.hurriyet.com.tr/yazarlar/ihsan-yilmaz/gala-modernde-11-eserlik-destek-yarisi-43395584",
-      "source": "hurriyet.com.tr",
+      "title": "Danla Bilic'in evine izinsiz girmeye çalıştılar: Sosyal medyadan sert tepki",
+      "normalized_title": "danla bilic in evine izinsiz girmeye calistilar sosyal medyadan sert tepki",
+      "url": "https://www.cumhuriyet.com.tr/magazin/danla-bilic-in-evine-izinsiz-girmeye-calistilar-sosyal-medyadan-sert-tepki-2560923",
+      "source": "cumhuriyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
+      "source_domain": "cumhuriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.220993+00:00",
+      "collected_at": "2026-12-01T18:50:52.950044+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/magazin/danla-bilic-in-evine-izinsiz-girmeye-calistilar-sosyal-medyadan-sert-tepki-2560923",
+          "title": "Danla Bilic'in evine izinsiz girmeye çalıştılar: Sosyal medyadan sert tepki"
+        },
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/danla-bilic-in-evine-izinsiz-girmeye-calistilar-3931326",
+          "title": "Danla Bilic'in evine izinsiz girmeye çalıştılar"
+        }
+      ],
+      "publisher_domains": [
+        "cumhuriyet.com.tr",
+        "haberturk.com"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 3,
+      "discovery_item_count": 1,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.5,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "SUSUZ YAZ NEREDE ÇEKİLİYOR? Kanal D Susuz Yaz Dizisi Uyarlama Mı, Gerçek Mi? İşte Mert Ramazan Demir ve Lizge Cömert'li Susuz Yaz Çekim Yeri",
+      "normalized_title": "susuz yaz nerede cekiliyor kanal d susuz yaz dizisi uyarlama mi gercek mi iste mert ramazan demir ve lizge comert li susuz yaz cekim yeri",
+      "url": "https://www.cnnturk.com/magazin/susuz-yaz-nerede-cekiliyor-kanal-d-susuz-yaz-dizisi-uyarlama-mi-gercek-mi-iste-mert-ramazan-demir-ve-lizge-comertli-susuz-yaz-cekim-yeri-3500129",
+      "source": "cnnturk.com",
+      "source_role": "publisher",
+      "source_domain": "cnnturk.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-01T18:50:52.947051+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cnnturk.com",
+          "source_domain": "cnnturk.com",
+          "url": "https://www.cnnturk.com/magazin/susuz-yaz-nerede-cekiliyor-kanal-d-susuz-yaz-dizisi-uyarlama-mi-gercek-mi-iste-mert-ramazan-demir-ve-lizge-comertli-susuz-yaz-cekim-yeri-3500129",
+          "title": "SUSUZ YAZ NEREDE ÇEKİLİYOR? Kanal D Susuz Yaz Dizisi Uyarlama Mı, Gerçek Mi? İşte Mert Ramazan Demir ve Lizge Cömert'li Susuz Yaz Çekim Yeri"
+        },
+        {
+          "source": "dha.com.tr",
+          "source_domain": "dha.com.tr",
+          "url": "https://www.dha.com.tr/kultur-sanat/kanal-dnin-yeni-dizisi-susuz-yaz-basliyor-2992145",
+          "title": "Kanal D’nin yeni dizisi Susuz Yaz başlıyor"
+        }
+      ],
+      "publisher_domains": [
+        "cnnturk.com",
+        "dha.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Dünyaca Ünlü Piyanist Lang Lang İstanbul'a Geliyor! Konser Ne Zaman, Bilet Fiyatları Ne Kadar?",
+      "normalized_title": "dunyaca unlu piyanist lang lang istanbul a geliyor konser ne zaman bilet fiyatlari ne kadar",
+      "url": "https://www.dogayidinle.com/etkinlikler/dunyaca-unlu-piyanist-lang-lang-istanbula-geliyor-konser-ne-zaman-bilet-fiyatlari-ne-kadar/10513",
+      "source": "dogayidinle.com",
+      "source_role": "publisher",
+      "source_domain": "dogayidinle.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-01T18:50:52.947583+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "htkulup.haberturk.com",
+          "source_domain": "htkulup.haberturk.com",
+          "url": "https://htkulup.haberturk.com/guncel/haber/3931406-lang-lang-istanbul-da",
+          "title": "Lang Lang İstanbul'da..."
+        },
+        {
+          "source": "dogayidinle.com",
+          "source_domain": "dogayidinle.com",
+          "url": "https://www.dogayidinle.com/etkinlikler/dunyaca-unlu-piyanist-lang-lang-istanbula-geliyor-konser-ne-zaman-bilet-fiyatlari-ne-kadar/10513",
+          "title": "Dünyaca Ünlü Piyanist Lang Lang İstanbul'a Geliyor! Konser Ne Zaman, Bilet Fiyatları Ne Kadar?"
+        }
+      ],
+      "publisher_domains": [
+        "dogayidinle.com",
+        "htkulup.haberturk.com"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Fatoş Güney'den 4 isme Yılmaz Güney tepkisi",
+      "normalized_title": "fatos guney den 4 isme yilmaz guney tepkisi",
+      "url": "https://www.birgun.net/haber/fatos-guney-den-4-isme-yilmaz-guney-tepkisi-749192",
+      "source": "birgun.net",
+      "source_role": "publisher",
+      "source_domain": "birgun.net",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-01T18:50:52.947921+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -261,19 +400,63 @@
         {
           "source": "hurriyet.com.tr",
           "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/yazarlar/ihsan-yilmaz/gala-modernde-11-eserlik-destek-yarisi-43395584",
-          "title": "Gala Modern’de 11 eserlik destek yarışı"
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/fatos-guneyden-salvolar-43396825",
+          "title": "Fatoş Güney’den salvolar"
         },
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/kultur-sanat/gala-modern-e-destek-yarisi-3931266",
-          "title": "Gala Modern'e 'Destek Yarışı’"
+          "source": "birgun.net",
+          "source_domain": "birgun.net",
+          "url": "https://www.birgun.net/haber/fatos-guney-den-4-isme-yilmaz-guney-tepkisi-749192",
+          "title": "Fatoş Güney'den 4 isme Yılmaz Güney tepkisi"
         }
       ],
       "publisher_domains": [
-        "haberturk.com",
+        "birgun.net",
         "hurriyet.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "The Beach Boys'un kurucularından, efsane şarkıcı Mike Love hayatını kaybetti",
+      "normalized_title": "the beach boys un kurucularindan efsane sarkici mike love hayatini kaybetti",
+      "url": "https://www.ntv.com.tr/dunya/the-beach-boysun-kurucularindan-efsane-sarkici-mike-love-hayatini-kaybetti-1753120",
+      "source": "ntv.com.tr",
+      "source_role": "publisher",
+      "source_domain": "ntv.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-01T18:50:52.948189+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/magazin/efsane-muzisyen-85-yasinda-hayatini-kaybetti-43394817",
+          "title": "Efsane müzisyen 85 yaşında hayatını kaybetti"
+        },
+        {
+          "source": "ntv.com.tr",
+          "source_domain": "ntv.com.tr",
+          "url": "https://www.ntv.com.tr/dunya/the-beach-boysun-kurucularindan-efsane-sarkici-mike-love-hayatini-kaybetti-1753120",
+          "title": "The Beach Boys'un kurucularından, efsane şarkıcı Mike Love hayatını kaybetti"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr",
+        "ntv.com.tr"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -297,7 +480,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.221246+00:00",
+      "collected_at": "2026-12-01T18:50:52.948357+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -332,50 +515,6 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "'Avrupa Yakası'nın 'Gaffur'u Peker Açıkalın'dan 'sarı yılan' çıkışı: Bana kapıcı muamelesi yapıyordu",
-      "normalized_title": "avrupa yakasi nin gaffur u peker acikalin dan sari yilan cikisi bana kapici muamelesi yapiyordu",
-      "url": "https://www.haberturk.com/magazin/avrupa-yakasi-nin-gaffur-u-peker-acikalin-dan-sari-yilan-cikisi-bana-kapici-muamelesi-yapiyordu-3931102",
-      "source": "haberturk.com",
-      "source_role": "publisher",
-      "source_domain": "haberturk.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.221715+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "memurlar.net",
-          "source_domain": "memurlar.net",
-          "url": "https://www.memurlar.net/album/28484/sari-yilan-cikisi-gundem-oldu.html",
-          "title": "'Sarı Yılan' Çıkışı Gündem Oldu"
-        },
-        {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/avrupa-yakasi-nin-gaffur-u-peker-acikalin-dan-sari-yilan-cikisi-bana-kapici-muamelesi-yapiyordu-3931102",
-          "title": "'Avrupa Yakası'nın 'Gaffur'u Peker Açıkalın'dan 'sarı yılan' çıkışı: Bana kapıcı muamelesi yapıyordu"
-        }
-      ],
-      "publisher_domains": [
-        "haberturk.com",
-        "memurlar.net"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
       "title": "Ressam İvi Stangali'nin hayatını konu alan 'Sanatçısı Belirsiz* İvi Buradaydı' oyunu sahnede",
       "normalized_title": "ressam ivi stangali nin hayatini konu alan sanatcisi belirsiz ivi buradaydi oyunu sahnede",
       "url": "https://www.evrensel.net/haber/6011709/ressam-ivi-stangali-nin-hayatini-konu-alan-sanatcisi-belirsiz-ivi-buradaydi-oyunu-sahnede",
@@ -385,7 +524,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.221904+00:00",
+      "collected_at": "2026-12-01T18:50:52.948809+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -429,7 +568,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.222196+00:00",
+      "collected_at": "2026-12-01T18:50:52.949889+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -464,73 +603,29 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "The Beach Boys'un kurucularından, efsane şarkıcı Mike Love hayatını kaybetti",
-      "normalized_title": "the beach boys un kurucularindan efsane sarkici mike love hayatini kaybetti",
-      "url": "https://www.ntv.com.tr/dunya/the-beach-boysun-kurucularindan-efsane-sarkici-mike-love-hayatini-kaybetti-1753120",
-      "source": "ntv.com.tr",
+      "title": "Ziynet Sali, “Sevemedim Karagözlüm”ü Türkan Şoray’a ithaf etti",
+      "normalized_title": "ziynet sali sevemedim karagozlum u turkan soray a ithaf etti",
+      "url": "https://haberton.com/ziynet-sali-sevemedim-karagozlumu-turkan-soraya-ithaf-etti/",
+      "source": "haberton.com",
       "source_role": "publisher",
-      "source_domain": "ntv.com.tr",
+      "source_domain": "haberton.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.222425+00:00",
+      "collected_at": "2026-12-01T18:50:52.947826+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/magazin/efsane-muzisyen-85-yasinda-hayatini-kaybetti-43394817",
-          "title": "Efsane müzisyen 85 yaşında hayatını kaybetti"
-        },
-        {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/dunya/the-beach-boysun-kurucularindan-efsane-sarkici-mike-love-hayatini-kaybetti-1753120",
-          "title": "The Beach Boys'un kurucularından, efsane şarkıcı Mike Love hayatını kaybetti"
+          "source": "haberton.com",
+          "source_domain": "haberton.com",
+          "url": "https://haberton.com/ziynet-sali-sevemedim-karagozlumu-turkan-soraya-ithaf-etti/",
+          "title": "Ziynet Sali, “Sevemedim Karagözlüm”ü Türkan Şoray’a ithaf etti"
         }
       ],
       "publisher_domains": [
-        "hurriyet.com.tr",
-        "ntv.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "İstanbul Modern’in geleneksel 'Gala Modern' gecesi 19 Aralık’ta: Salih Bademci sunacak, Bergüzar Korel sahne alacak",
-      "normalized_title": "istanbul modern in geleneksel gala modern gecesi 19 aralik ta salih bademci sunacak berguzar korel sahne alacak",
-      "url": "https://www.cumhuriyet.com.tr/kultur-sanat/istanbul-modern-in-geleneksel-gala-modern-gecesi-19-aralik-ta-salih-bademci-sunacak-berguzar-korel-sahne-alacak-2560841",
-      "source": "cumhuriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.220928+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/kultur-sanat/istanbul-modern-in-geleneksel-gala-modern-gecesi-19-aralik-ta-salih-bademci-sunacak-berguzar-korel-sahne-alacak-2560841",
-          "title": "İstanbul Modern’in geleneksel 'Gala Modern' gecesi 19 Aralık’ta: Salih Bademci sunacak, Bergüzar Korel sahne alacak"
-        }
-      ],
-      "publisher_domains": [
-        "cumhuriyet.com.tr"
+        "haberton.com"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -545,127 +640,16 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Damla Ersubaşı'nın eski eşi Mustafa Can Keser'den tepki çeken paylaşım",
-      "normalized_title": "damla ersubasi nin eski esi mustafa can keser den tepki ceken paylasim",
-      "url": "https://www.cumhuriyet.com.tr/magazin/damla-ersubasi-nin-eski-esi-mustafa-can-keser-den-tepki-ceken-paylasim-2560615",
-      "source": "cumhuriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.220546+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/magazin/damla-ersubasi-nin-eski-esi-mustafa-can-keser-den-tepki-ceken-paylasim-2560615",
-          "title": "Damla Ersubaşı'nın eski eşi Mustafa Can Keser'den tepki çeken paylaşım"
-        }
-      ],
-      "publisher_domains": [
-        "cumhuriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Mustafa Keser’in en acı vedası! 48 yıllık hayat arkadaşı Nilüfer Keser son yolculuğuna uğurlandı!",
-      "normalized_title": "mustafa keser in en aci vedasi 48 yillik hayat arkadasi nilufer keser son yolculuguna ugurlandi",
-      "url": "https://www.sabah.com.tr/trend/galeri/magazin/mustafa-keserin-en-aci-vedasi-48-yillik-hayat-arkadasi-nilufer-keser-son-yolculuguna-ugurlandi",
-      "source": "sabah.com.tr",
-      "source_role": "publisher",
-      "source_domain": "sabah.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.220678+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "sabah.com.tr",
-          "source_domain": "sabah.com.tr",
-          "url": "https://www.sabah.com.tr/trend/galeri/magazin/mustafa-keserin-en-aci-vedasi-48-yillik-hayat-arkadasi-nilufer-keser-son-yolculuguna-ugurlandi",
-          "title": "Mustafa Keser’in en acı vedası! 48 yıllık hayat arkadaşı Nilüfer Keser son yolculuğuna uğurlandı!"
-        }
-      ],
-      "publisher_domains": [
-        "sabah.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "48 yıllık eşine son kez baktı: Helalleşemedim",
-      "normalized_title": "48 yillik esine son kez bakti helallesemedim",
-      "url": "https://www.hurriyet.com.tr/kelebek/hayat/48-yillik-esine-son-kez-bakti-helallesemedim-43394302",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.220750+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/48-yillik-esine-son-kez-bakti-helallesemedim-43394302",
-          "title": "48 yıllık eşine son kez baktı: Helalleşemedim"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Mustafa Keser 48 yıllık eşi Nilüfer Keser'e veda etti! Nilüfer Keser neden öldü, hastalığı neydi?",
-      "normalized_title": "mustafa keser 48 yillik esi nilufer keser e veda etti nilufer keser neden oldu hastaligi neydi",
-      "url": "https://www.haberturk.com/magazin/mustafa-keser-esine-veda-etti-3930798",
+      "title": "Sir Michael Caine'den acı haber",
+      "normalized_title": "sir michael caine den aci haber",
+      "url": "https://www.haberturk.com/magazin/sir-michael-caine-den-aci-haber-3931603",
       "source": "haberturk.com",
       "source_role": "publisher",
       "source_domain": "haberturk.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.220835+00:00",
+      "collected_at": "2026-12-01T18:50:52.946738+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -673,8 +657,8 @@
         {
           "source": "haberturk.com",
           "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/mustafa-keser-esine-veda-etti-3930798",
-          "title": "Mustafa Keser 48 yıllık eşi Nilüfer Keser'e veda etti! Nilüfer Keser neden öldü, hastalığı neydi?"
+          "url": "https://www.haberturk.com/magazin/sir-michael-caine-den-aci-haber-3931603",
+          "title": "Sir Michael Caine'den acı haber"
         }
       ],
       "publisher_domains": [
@@ -693,53 +677,16 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Sanat aşkına 2 bin $ bağışladılar",
-      "normalized_title": "sanat askina 2 bin bagisladilar",
-      "url": "https://www.sabah.com.tr/yazarlar/gunaydin/cankurt/2026/11/28/sanat-askina-2-bin-bagisladilar",
-      "source": "sabah.com.tr",
-      "source_role": "publisher",
-      "source_domain": "sabah.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.221112+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "sabah.com.tr",
-          "source_domain": "sabah.com.tr",
-          "url": "https://www.sabah.com.tr/yazarlar/gunaydin/cankurt/2026/11/28/sanat-askina-2-bin-bagisladilar",
-          "title": "Sanat aşkına 2 bin $ bağışladılar"
-        }
-      ],
-      "publisher_domains": [
-        "sabah.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Mert Ramazan Demir: İlk kez bir dönem hikayesinde yer alıyorum",
-      "normalized_title": "mert ramazan demir ilk kez bir donem hikayesinde yer aliyorum",
-      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/mert-ramazan-demir-ilk-kez-bir-donem-hikayesinde-yer-aliyorum-43396269",
+      "title": "Susuz Yaz Hasan kimdir? Batuhan Bozkurt Yüzügüleç kaç yaşında, nereli, hangi dizi ve filmlerde oynadı?",
+      "normalized_title": "susuz yaz hasan kimdir batuhan bozkurt yuzugulec kac yasinda nereli hangi dizi ve filmlerde oynadi",
+      "url": "https://www.hurriyet.com.tr/galeri-susuz-yaz-hasan-kimdir-batuhan-bozkurt-yuzugulec-kac-yasinda-nereli-hangi-dizi-ve-filmlerde-oynadi-43397697",
       "source": "hurriyet.com.tr",
       "source_role": "publisher",
       "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.221180+00:00",
+      "collected_at": "2026-12-01T18:50:52.946876+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -747,8 +694,8 @@
         {
           "source": "hurriyet.com.tr",
           "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/mert-ramazan-demir-ilk-kez-bir-donem-hikayesinde-yer-aliyorum-43396269",
-          "title": "Mert Ramazan Demir: İlk kez bir dönem hikayesinde yer alıyorum"
+          "url": "https://www.hurriyet.com.tr/galeri-susuz-yaz-hasan-kimdir-batuhan-bozkurt-yuzugulec-kac-yasinda-nereli-hangi-dizi-ve-filmlerde-oynadi-43397697",
+          "title": "Susuz Yaz Hasan kimdir? Batuhan Bozkurt Yüzügüleç kaç yaşında, nereli, hangi dizi ve filmlerde oynadı?"
         }
       ],
       "publisher_domains": [
@@ -767,127 +714,16 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Ceren Ayruk'tan Aşk ve Oyunculuk Açıklamaları: \"Hiç Yaz Aşkım Olmadı\"",
-      "normalized_title": "ceren ayruk tan ask ve oyunculuk aciklamalari hic yaz askim olmadi",
-      "url": "https://www.gecce.com.tr/haber/ceren-ayruktan-ask-ve-oyunculuk-aciklamalari-hic-yaz-askim-olmadi-334130.html",
-      "source": "gecce.com.tr",
-      "source_role": "publisher",
-      "source_domain": "gecce.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.221382+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "gecce.com.tr",
-          "source_domain": "gecce.com.tr",
-          "url": "https://www.gecce.com.tr/haber/ceren-ayruktan-ask-ve-oyunculuk-aciklamalari-hic-yaz-askim-olmadi-334130.html",
-          "title": "Ceren Ayruk'tan Aşk ve Oyunculuk Açıklamaları: \"Hiç Yaz Aşkım Olmadı\""
-        }
-      ],
-      "publisher_domains": [
-        "gecce.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Ceren Ayruk ve Ata Yaşat Setin Perde Arkasını İlk Kez Anlattı! İşte Daha 17 Setinde Yaşananlar...",
-      "normalized_title": "ceren ayruk ve ata yasat setin perde arkasini ilk kez anlatti iste daha 17 setinde yasananlar",
-      "url": "https://haberlerankara.com/ceren-ayruk-ve-ata-yasat-setin-perde-arkasini-ilk-kez-anlatti-iste-daha-17-setinde-yasananlar",
-      "source": "haberlerankara.com",
-      "source_role": "publisher",
-      "source_domain": "haberlerankara.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.221461+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "haberlerankara.com",
-          "source_domain": "haberlerankara.com",
-          "url": "https://haberlerankara.com/ceren-ayruk-ve-ata-yasat-setin-perde-arkasini-ilk-kez-anlatti-iste-daha-17-setinde-yasananlar",
-          "title": "Ceren Ayruk ve Ata Yaşat Setin Perde Arkasını İlk Kez Anlattı! İşte Daha 17 Setinde Yaşananlar..."
-        }
-      ],
-      "publisher_domains": [
-        "haberlerankara.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Eda ve Mustafa Erdem Dünya Evine Girdi",
-      "normalized_title": "eda ve mustafa erdem dunya evine girdi",
-      "url": "https://www.vezirkopruozlem.net/haber-eda-ve-mustafa-erdem-dunya-evine-girdi-9409.html",
-      "source": "vezirkopruozlem.net",
-      "source_role": "publisher",
-      "source_domain": "vezirkopruozlem.net",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.221515+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "vezirkopruozlem.net",
-          "source_domain": "vezirkopruozlem.net",
-          "url": "https://www.vezirkopruozlem.net/haber-eda-ve-mustafa-erdem-dunya-evine-girdi-9409.html",
-          "title": "Eda ve Mustafa Erdem Dünya Evine Girdi"
-        }
-      ],
-      "publisher_domains": [
-        "vezirkopruozlem.net"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Peker Açıkalın’dan Gülse Birsel’e zehir zemberek sözler: O sarı yılan...",
-      "normalized_title": "peker acikalin dan gulse birsel e zehir zemberek sozler o sari yilan",
-      "url": "https://www.sozcu.com.tr/peker-acikalin-dan-gulse-birsel-e-zehir-zemberek-sozler-o-sari-yilan-p385344",
+      "title": "Susuz Yaz kitabı nasıl bitiyor, kitabın sonunda Bahar ve Osman'a ne oluyor?",
+      "normalized_title": "susuz yaz kitabi nasil bitiyor kitabin sonunda bahar ve osman a ne oluyor",
+      "url": "https://www.sozcu.com.tr/susuz-yaz-kitabi-nasil-bitiyor-kitabin-sonunda-bahar-ve-osman-a-ne-oluyor-p385923",
       "source": "sozcu.com.tr",
       "source_role": "publisher",
       "source_domain": "sozcu.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.221636+00:00",
+      "collected_at": "2026-12-01T18:50:52.946946+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -895,8 +731,8 @@
         {
           "source": "sozcu.com.tr",
           "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/peker-acikalin-dan-gulse-birsel-e-zehir-zemberek-sozler-o-sari-yilan-p385344",
-          "title": "Peker Açıkalın’dan Gülse Birsel’e zehir zemberek sözler: O sarı yılan..."
+          "url": "https://www.sozcu.com.tr/susuz-yaz-kitabi-nasil-bitiyor-kitabin-sonunda-bahar-ve-osman-a-ne-oluyor-p385923",
+          "title": "Susuz Yaz kitabı nasıl bitiyor, kitabın sonunda Bahar ve Osman'a ne oluyor?"
         }
       ],
       "publisher_domains": [
@@ -915,16 +751,16 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Peker Açıkalın yıllar sonra patladı: Bana kapıcı muamelesi yaptı",
-      "normalized_title": "peker acikalin yillar sonra patladi bana kapici muamelesi yapti",
-      "url": "https://www.odatv.com/magazin/peker-acikalin-yillar-sonra-patladi-bana-kapici-muamelesi-yapti-120173294",
+      "title": "\"2 Aile Arasında\"ya ünlüler akın etti",
+      "normalized_title": "2 aile arasinda ya unluler akin etti",
+      "url": "https://www.odatv.com/kultur-sanat/2-aile-arasinda-galasi-zorlu-psmde-yapildi-vizyon-tarihi-ve-kadro-120173507",
       "source": "odatv.com",
       "source_role": "publisher",
       "source_domain": "odatv.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.221776+00:00",
+      "collected_at": "2026-12-01T18:50:52.947176+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -932,8 +768,8 @@
         {
           "source": "odatv.com",
           "source_domain": "odatv.com",
-          "url": "https://www.odatv.com/magazin/peker-acikalin-yillar-sonra-patladi-bana-kapici-muamelesi-yapti-120173294",
-          "title": "Peker Açıkalın yıllar sonra patladı: Bana kapıcı muamelesi yaptı"
+          "url": "https://www.odatv.com/kultur-sanat/2-aile-arasinda-galasi-zorlu-psmde-yapildi-vizyon-tarihi-ve-kadro-120173507",
+          "title": "\"2 Aile Arasında\"ya ünlüler akın etti"
         }
       ],
       "publisher_domains": [
@@ -952,29 +788,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Sanatçısı Belirsiz oyunu ENKA Sahnesi’nde",
-      "normalized_title": "sanatcisi belirsiz oyunu enka sahnesi nde",
-      "url": "https://www.cumhuriyet.com.tr/kultur-sanat/sanatcisi-belirsiz-oyunu-enka-sahnesi-nde-2560722",
-      "source": "cumhuriyet.com.tr",
+      "title": "2 Aile Arasında ekibinin gala heyecanı. \"Herkes 9 sene boyunca bu filmi bekledi\"",
+      "normalized_title": "2 aile arasinda ekibinin gala heyecani herkes 9 sene boyunca bu filmi bekledi",
+      "url": "https://www.ntv.com.tr/yasam/galeri-2-aile-arasinda-ekibinin-gala-heyecani-herkes-9-sene-boyunca-bu-filmi-bekledi-1753374",
+      "source": "ntv.com.tr",
       "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
+      "source_domain": "ntv.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.221831+00:00",
+      "collected_at": "2026-12-01T18:50:52.947243+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/kultur-sanat/sanatcisi-belirsiz-oyunu-enka-sahnesi-nde-2560722",
-          "title": "Sanatçısı Belirsiz oyunu ENKA Sahnesi’nde"
+          "source": "ntv.com.tr",
+          "source_domain": "ntv.com.tr",
+          "url": "https://www.ntv.com.tr/yasam/galeri-2-aile-arasinda-ekibinin-gala-heyecani-herkes-9-sene-boyunca-bu-filmi-bekledi-1753374",
+          "title": "2 Aile Arasında ekibinin gala heyecanı. \"Herkes 9 sene boyunca bu filmi bekledi\""
         }
       ],
       "publisher_domains": [
-        "cumhuriyet.com.tr"
+        "ntv.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -989,29 +825,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Rum ressam İvi Stangali’nin unutulan hikâyesi sahneye taşınıyor",
-      "normalized_title": "rum ressam ivi stangali nin unutulan hikayesi sahneye tasiniyor",
-      "url": "https://www.gazetepencere.com/kultur-sanat/rum-ressam-ivi-stangalinin-unutulan-hikayesi-sahneye-tasiniyor-724784h",
-      "source": "gazetepencere.com",
+      "title": "İş ve cemiyet galada buluştu",
+      "normalized_title": "is ve cemiyet galada bulustu",
+      "url": "https://htkulup.haberturk.com/davetler/haber/3931383-is-ve-cemiyet-galada-bulustu",
+      "source": "htkulup.haberturk.com",
       "source_role": "publisher",
-      "source_domain": "gazetepencere.com",
+      "source_domain": "htkulup.haberturk.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.222020+00:00",
+      "collected_at": "2026-12-01T18:50:52.947290+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "gazetepencere.com",
-          "source_domain": "gazetepencere.com",
-          "url": "https://www.gazetepencere.com/kultur-sanat/rum-ressam-ivi-stangalinin-unutulan-hikayesi-sahneye-tasiniyor-724784h",
-          "title": "Rum ressam İvi Stangali’nin unutulan hikâyesi sahneye taşınıyor"
+          "source": "htkulup.haberturk.com",
+          "source_domain": "htkulup.haberturk.com",
+          "url": "https://htkulup.haberturk.com/davetler/haber/3931383-is-ve-cemiyet-galada-bulustu",
+          "title": "İş ve cemiyet galada buluştu"
         }
       ],
       "publisher_domains": [
-        "gazetepencere.com"
+        "htkulup.haberturk.com"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -1026,29 +862,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Rihanna’nın “Power Dressing” Anlayışı Tamamen Kendine Özgü",
-      "normalized_title": "rihanna nin power dressing anlayisi tamamen kendine ozgu",
-      "url": "https://vogue.com.tr/unlu-stili/rihanna-barbados-power-dressing-ferragamo-elbise",
-      "source": "vogue.com.tr",
+      "title": "Yonca Lodi: \"Benim varoluş nedenim şarkı söylemek, sahnede olmak\"",
+      "normalized_title": "yonca lodi benim varolus nedenim sarki soylemek sahnede olmak",
+      "url": "https://www.ntv.com.tr/yasam/yonca-lodi-benim-varolus-nedenim-sarki-soylemek-sahnede-olmak-1753431",
+      "source": "ntv.com.tr",
       "source_role": "publisher",
-      "source_domain": "vogue.com.tr",
+      "source_domain": "ntv.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.222079+00:00",
+      "collected_at": "2026-12-01T18:50:52.947348+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "vogue.com.tr",
-          "source_domain": "vogue.com.tr",
-          "url": "https://vogue.com.tr/unlu-stili/rihanna-barbados-power-dressing-ferragamo-elbise",
-          "title": "Rihanna’nın “Power Dressing” Anlayışı Tamamen Kendine Özgü"
+          "source": "ntv.com.tr",
+          "source_domain": "ntv.com.tr",
+          "url": "https://www.ntv.com.tr/yasam/yonca-lodi-benim-varolus-nedenim-sarki-soylemek-sahnede-olmak-1753431",
+          "title": "Yonca Lodi: \"Benim varoluş nedenim şarkı söylemek, sahnede olmak\""
         }
       ],
       "publisher_domains": [
-        "vogue.com.tr"
+        "ntv.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -1063,16 +899,16 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Selda Bağcan vasiyetini hazırlama kararı aldı",
-      "normalized_title": "selda bagcan vasiyetini hazirlama karari aldi",
-      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/selda-bagcan-vasiyetini-hazirlama-karari-aldi-43395905",
+      "title": "‘Gençlerimizin desteklenmesi toplumsal ve kültürel bir sorumluluk’",
+      "normalized_title": "genclerimizin desteklenmesi toplumsal ve kulturel bir sorumluluk",
+      "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/genclerimizin-desteklenmesi-toplumsal-ve-kulturel-bir-sorumluluk-43394756",
       "source": "hurriyet.com.tr",
       "source_role": "publisher",
       "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.222129+00:00",
+      "collected_at": "2026-12-01T18:50:52.947450+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1080,8 +916,8 @@
         {
           "source": "hurriyet.com.tr",
           "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/selda-bagcan-vasiyetini-hazirlama-karari-aldi-43395905",
-          "title": "Selda Bağcan vasiyetini hazırlama kararı aldı"
+          "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/genclerimizin-desteklenmesi-toplumsal-ve-kulturel-bir-sorumluluk-43394756",
+          "title": "‘Gençlerimizin desteklenmesi toplumsal ve kültürel bir sorumluluk’"
         }
       ],
       "publisher_domains": [
@@ -1100,29 +936,103 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Selda Bağcan: Soyundukça soyunuyorlar",
-      "normalized_title": "selda bagcan soyundukca soyunuyorlar",
-      "url": "https://www.odatv.com/magazin/selda-bagcan-dunun-turkuculeri-bile-soyunmaya-basladi-120173341",
-      "source": "odatv.com",
+      "title": "AKM'DE ARALIK AYINDA SANATSEVERLERİ ZENGİN BİR KONSER VE OPERA-BALE PROGRAMI BEKLİYOR",
+      "normalized_title": "akm de aralik ayinda sanatseverleri zengin bir konser ve opera bale programi bekliyor",
+      "url": "https://www.medyaloji.net/son-haber/akmde-aralik-ayinda-sanatseverleri-zengin-bir-konser-ve-opera-bale-programi-bekliyor_23686665.html",
+      "source": "medyaloji.net",
       "source_role": "publisher",
-      "source_domain": "odatv.com",
+      "source_domain": "medyaloji.net",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.222306+00:00",
+      "collected_at": "2026-12-01T18:50:52.947512+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "odatv.com",
-          "source_domain": "odatv.com",
-          "url": "https://www.odatv.com/magazin/selda-bagcan-dunun-turkuculeri-bile-soyunmaya-basladi-120173341",
-          "title": "Selda Bağcan: Soyundukça soyunuyorlar"
+          "source": "medyaloji.net",
+          "source_domain": "medyaloji.net",
+          "url": "https://www.medyaloji.net/son-haber/akmde-aralik-ayinda-sanatseverleri-zengin-bir-konser-ve-opera-bale-programi-bekliyor_23686665.html",
+          "title": "AKM'DE ARALIK AYINDA SANATSEVERLERİ ZENGİN BİR KONSER VE OPERA-BALE PROGRAMI BEKLİYOR"
         }
       ],
       "publisher_domains": [
-        "odatv.com"
+        "medyaloji.net"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "İkili Dila Hanım Adana'da yan yana",
+      "normalized_title": "ikili dila hanim adana da yan yana",
+      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ikili-dila-hanim-adanada-yan-yana-43396849",
+      "source": "hurriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "hurriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-01T18:50:52.947631+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ikili-dila-hanim-adanada-yan-yana-43396849",
+          "title": "İkili Dila Hanım Adana'da yan yana"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Güney Eğitim Vakfı’nın Gecesi Yapıldı",
+      "normalized_title": "guney egitim vakfi nin gecesi yapildi",
+      "url": "https://www.objektifa.com/haber/guney-egitim-vakfinin-gecesi-yapildi-25286.html",
+      "source": "objektifa.com",
+      "source_role": "publisher",
+      "source_domain": "objektifa.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-01T18:50:52.947768+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "objektifa.com",
+          "source_domain": "objektifa.com",
+          "url": "https://www.objektifa.com/haber/guney-egitim-vakfinin-gecesi-yapildi-25286.html",
+          "title": "Güney Eğitim Vakfı’nın Gecesi Yapıldı"
+        }
+      ],
+      "publisher_domains": [
+        "objektifa.com"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -1146,7 +1056,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.222466+00:00",
+      "collected_at": "2026-12-01T18:50:52.948231+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1183,7 +1093,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.222532+00:00",
+      "collected_at": "2026-12-01T18:50:52.948296+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1211,6 +1121,80 @@
       "coverage_label": "single_publisher"
     },
     {
+      "title": "Ceren Ayruk, Daha 17 setinde kendisini korkutan notun sırrını anlattı",
+      "normalized_title": "ceren ayruk daha 17 setinde kendisini korkutan notun sirrini anlatti",
+      "url": "https://www.alanyapostasi.com.tr/ceren-ayruk-daha-17-setinde-kendisini-korkutan-notun-sirrini-anlatti",
+      "source": "alanyapostasi.com.tr",
+      "source_role": "publisher",
+      "source_domain": "alanyapostasi.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-01T18:50:52.948460+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "alanyapostasi.com.tr",
+          "source_domain": "alanyapostasi.com.tr",
+          "url": "https://www.alanyapostasi.com.tr/ceren-ayruk-daha-17-setinde-kendisini-korkutan-notun-sirrini-anlatti",
+          "title": "Ceren Ayruk, Daha 17 setinde kendisini korkutan notun sırrını anlattı"
+        }
+      ],
+      "publisher_domains": [
+        "alanyapostasi.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Ceren Ayruk ve Ata Yaşat Setin Perde Arkasını İlk Kez Anlattı! İşte Daha 17 Setinde Yaşananlar...",
+      "normalized_title": "ceren ayruk ve ata yasat setin perde arkasini ilk kez anlatti iste daha 17 setinde yasananlar",
+      "url": "https://haberlerankara.com/ceren-ayruk-ve-ata-yasat-setin-perde-arkasini-ilk-kez-anlatti-iste-daha-17-setinde-yasananlar",
+      "source": "haberlerankara.com",
+      "source_role": "publisher",
+      "source_domain": "haberlerankara.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-01T18:50:52.948534+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "haberlerankara.com",
+          "source_domain": "haberlerankara.com",
+          "url": "https://haberlerankara.com/ceren-ayruk-ve-ata-yasat-setin-perde-arkasini-ilk-kez-anlatti-iste-daha-17-setinde-yasananlar",
+          "title": "Ceren Ayruk ve Ata Yaşat Setin Perde Arkasını İlk Kez Anlattı! İşte Daha 17 Setinde Yaşananlar..."
+        }
+      ],
+      "publisher_domains": [
+        "haberlerankara.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
       "title": "Amor Garibović İmzalı Siyah Kadife Elbisesiyle Göz Kamaştırdı: Sibel Can'ın Gecesi",
       "normalized_title": "amor garibovic imzali siyah kadife elbisesiyle goz kamastirdi sibel can in gecesi",
       "url": "https://www.gecce.com.tr/haber/amor-garibovi-imzali-siyah-kadife-elbisesiyle-goz-kamastirdi-sibel-canin-gecesi-334156.html",
@@ -1220,7 +1204,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.222603+00:00",
+      "collected_at": "2026-12-01T18:50:52.948604+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1257,7 +1241,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.222646+00:00",
+      "collected_at": "2026-12-01T18:50:52.948647+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1285,29 +1269,66 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Sibel Can'dan Cahide'de unutulmaz konser",
-      "normalized_title": "sibel can dan cahide de unutulmaz konser",
-      "url": "https://www.alparslandiyari.com/haber/sibel-can-dan-cahide-de-unutulmaz-konser_83717/",
-      "source": "alparslandiyari.com",
+      "title": "Sanatçısı Belirsiz oyunu ENKA Sahnesi’nde",
+      "normalized_title": "sanatcisi belirsiz oyunu enka sahnesi nde",
+      "url": "https://www.cumhuriyet.com.tr/kultur-sanat/sanatcisi-belirsiz-oyunu-enka-sahnesi-nde-2560722",
+      "source": "cumhuriyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "alparslandiyari.com",
+      "source_domain": "cumhuriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-01T02:59:14.222690+00:00",
+      "collected_at": "2026-12-01T18:50:52.948741+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "alparslandiyari.com",
-          "source_domain": "alparslandiyari.com",
-          "url": "https://www.alparslandiyari.com/haber/sibel-can-dan-cahide-de-unutulmaz-konser_83717/",
-          "title": "Sibel Can'dan Cahide'de unutulmaz konser"
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/kultur-sanat/sanatcisi-belirsiz-oyunu-enka-sahnesi-nde-2560722",
+          "title": "Sanatçısı Belirsiz oyunu ENKA Sahnesi’nde"
         }
       ],
       "publisher_domains": [
-        "alparslandiyari.com"
+        "cumhuriyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Rum ressam İvi Stangali’nin unutulan hikâyesi sahneye taşınıyor",
+      "normalized_title": "rum ressam ivi stangali nin unutulan hikayesi sahneye tasiniyor",
+      "url": "https://www.gazetepencere.com/kultur-sanat/rum-ressam-ivi-stangalinin-unutulan-hikayesi-sahneye-tasiniyor-724784h",
+      "source": "gazetepencere.com",
+      "source_role": "publisher",
+      "source_domain": "gazetepencere.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-01T18:50:52.948946+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "gazetepencere.com",
+          "source_domain": "gazetepencere.com",
+          "url": "https://www.gazetepencere.com/kultur-sanat/rum-ressam-ivi-stangalinin-unutulan-hikayesi-sahneye-tasiniyor-724784h",
+          "title": "Rum ressam İvi Stangali’nin unutulan hikâyesi sahneye taşınıyor"
+        }
+      ],
+      "publisher_domains": [
+        "gazetepencere.com"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
