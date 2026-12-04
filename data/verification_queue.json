@@ -1,40 +1,134 @@
 {
-  "generated_at": "2026-12-03T15:17:11.445563+00:00",
+  "generated_at": "2026-12-04T02:57:11.036051+00:00",
   "checked_count": 3,
   "publication_approved_count": 0,
   "note": "Başlık ve özet benzerliği geniş bir manuel inceleme aday listesi üretir. Adaylar haber doğrulaması, bağımsız teyit veya yayın onayı değildir.",
   "items": [
     {
-      "title": "İngiliz oyuncu Michael Caine 93 yaşında hayatını kaybetti",
-      "normalized_title": "ingiliz oyuncu michael caine 93 yasinda hayatini kaybetti",
-      "url": "https://aa.com.tr/tr/kultur/ingiliz-oyuncu-michael-caine-93-yasinda-hayatini-kaybetti/4144483",
-      "source": "aa.com.tr",
+      "title": "Cem Yılmaz otomobil koleksiyonunu paylaştı. Şarkı seçimi dikkat çekti",
+      "normalized_title": "cem yilmaz otomobil koleksiyonunu paylasti sarki secimi dikkat cekti",
+      "url": "https://www.ntv.com.tr/yasam/galeri-cem-yilmaz-otomobil-koleksiyonunu-paylasti-sarki-secimi-dikkat-cekti-1753807",
+      "source": "ntv.com.tr",
       "source_role": "publisher",
-      "source_domain": "aa.com.tr",
+      "source_domain": "ntv.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-03T15:16:34.735315+00:00",
+      "collected_at": "2026-12-04T02:56:33.505713+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "bbc.com",
-          "source_domain": "bbc.com",
-          "url": "https://www.bbc.com/turkce/articles/c6n83exgmxmlo",
-          "title": "Michael Caine 93 yaşında hayatını kaybetti"
+          "source": "ntv.com.tr",
+          "source_domain": "ntv.com.tr",
+          "url": "https://www.ntv.com.tr/yasam/galeri-cem-yilmaz-otomobil-koleksiyonunu-paylasti-sarki-secimi-dikkat-cekti-1753807",
+          "title": "Cem Yılmaz otomobil koleksiyonunu paylaştı. Şarkı seçimi dikkat çekti"
         },
         {
-          "source": "aa.com.tr",
-          "source_domain": "aa.com.tr",
-          "url": "https://aa.com.tr/tr/kultur/ingiliz-oyuncu-michael-caine-93-yasinda-hayatini-kaybetti/4144483",
-          "title": "İngiliz oyuncu Michael Caine 93 yaşında hayatını kaybetti"
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/cem-yilmaz-otomobil-koleksiyonunu-sergiledi-43400038",
+          "title": "Cem Yılmaz otomobil koleksiyonunu sergiledi!"
+        },
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/foto/cem-yilmaz-otomobil-koleksiyonunu-sergiledi-3932132",
+          "title": "Cem Yılmaz otomobil koleksiyonunu sergiledi"
         }
       ],
       "publisher_domains": [
-        "aa.com.tr",
-        "bbc.com"
+        "haberturk.com",
+        "hurriyet.com.tr",
+        "ntv.com.tr"
+      ],
+      "publisher_count": 3,
+      "direct_article_count": 3,
+      "event_member_count": 3,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 30.0,
+      "possible_syndication": false,
+      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher",
+      "source_page_check": {
+        "reachable": true,
+        "http_status": 200,
+        "page_title": "Cem Yılmaz otomobil koleksiyonunu paylaştı. Şarkı seçimi dikkat çekti | NTV Haber",
+        "og_title": "Cem Yılmaz otomobil koleksiyonunu paylaştı. Şarkı seçimi dikkat çekti | NTV Haber",
+        "description": "Yaz aylarında kalp krizi geçiren Cem Yılmaz, garajındaki lüks araçlarını paylaştı. Servet değerindeki koleksiyonunu gözler önüne seren Yılmaz'ın şarkı seçimi gündem oldu.",
+        "error": null
+      },
+      "independent_source_matches": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "title": "Cem Yılmaz otomobil koleksiyonunu sergiledi!",
+          "summary": "",
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/cem-yilmaz-otomobil-koleksiyonunu-sergiledi-43400038",
+          "match_score": 0.61,
+          "shared_keywords": [
+            "cem",
+            "koleksiyonunu",
+            "lmaz",
+            "otomobil"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        },
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "title": "Cem Yılmaz otomobil koleksiyonunu sergiledi",
+          "summary": "",
+          "url": "https://www.haberturk.com/magazin/foto/cem-yilmaz-otomobil-koleksiyonunu-sergiledi-3932132",
+          "match_score": 0.61,
+          "shared_keywords": [
+            "cem",
+            "koleksiyonunu",
+            "lmaz",
+            "otomobil"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        }
+      ],
+      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
+    },
+    {
+      "title": "Oyuncu Ersin Korkut Muğla'da çiftlik kurdu: İstanbul'u neden terk ettiğini açıkladı",
+      "normalized_title": "oyuncu ersin korkut mugla da ciftlik kurdu istanbul u neden terk ettigini acikladi",
+      "url": "https://www.sozcu.com.tr/oyuncu-ersin-korkut-mugla-da-ciftlik-kurdu-istanbul-u-neden-terk-ettigini-acikladi-p386148",
+      "source": "sozcu.com.tr",
+      "source_role": "publisher",
+      "source_domain": "sozcu.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-04T02:56:33.505303+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "memurlar.net",
+          "source_domain": "memurlar.net",
+          "url": "https://www.memurlar.net/album/28507/ersin-korkut-istanbul-u-terk-etti.html",
+          "title": "Ersin Korkut İstanbul'u Terk Etti!"
+        },
+        {
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/oyuncu-ersin-korkut-mugla-da-ciftlik-kurdu-istanbul-u-neden-terk-ettigini-acikladi-p386148",
+          "title": "Oyuncu Ersin Korkut Muğla'da çiftlik kurdu: İstanbul'u neden terk ettiğini açıkladı"
+        }
+      ],
+      "publisher_domains": [
+        "memurlar.net",
+        "sozcu.com.tr"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -50,24 +144,24 @@
       "source_page_check": {
         "reachable": true,
         "http_status": 200,
-        "page_title": "İngiliz oyuncu Michael Caine 93 yaşında hayatını kaybetti",
-        "og_title": "İngiliz oyuncu Michael Caine 93 yaşında hayatını kaybetti",
-        "description": "\"Batman\" serisi, \"Yıldızlararası\" ve \"Prestij\" gibi filmlerdeki rolleriyle bilinen Oscar ödüllü İngiliz oyuncu Michael Caine'in 93 yaşında hayatını kaybettiği bildirildi. | Anadolu Ajansı",
+        "page_title": "Oyuncu Ersin Korkut Muğla'da çiftlik kurdu: İstanbul'u neden terk ettiğini açıkladı - Sözcü",
+        "og_title": "Oyuncu Ersin Korkut Muğla'da çiftlik kurdu: İstanbul'u neden terk ettiğini açıkladı - Sözcü Gazetesi",
+        "description": "Bir süredir ekranlardan uzak olan oyuncu Ersin Korkut, İstanbul'daki yaşamını geride bırakarak Muğla'ya yerleşti. Çiftlik kurup kendine yeni bir düzen oluşturan Korkut, dizi projelerine neden mesafeli durduğunu ve emeklilik planını anlattı.",
         "error": null
       },
       "independent_source_matches": [
         {
-          "source": "bbc.com",
-          "source_domain": "bbc.com",
-          "title": "Michael Caine 93 yaşında hayatını kaybetti",
+          "source": "memurlar.net",
+          "source_domain": "memurlar.net",
+          "title": "Ersin Korkut İstanbul'u Terk Etti!",
           "summary": "",
-          "url": "https://www.bbc.com/turkce/articles/c6n83exgmxmlo",
-          "match_score": 0.8,
+          "url": "https://www.memurlar.net/album/28507/ersin-korkut-istanbul-u-terk-etti.html",
+          "match_score": 0.72,
           "shared_keywords": [
-            "caine",
-            "kaybetti",
-            "michael",
-            "nda"
+            "ersin",
+            "istanbul",
+            "korkut",
+            "terk"
           ],
           "match_basis": "title_and_context",
           "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
@@ -76,35 +170,35 @@
       "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
     },
     {
-      "title": "REYTİNG SONUÇLARI 1 ARALIK SALI 🎬 Susuz Yaz reytinglerde kaçıncı oldu? Susuz Yaz, Tuzlu Kahve, Anne Yarısı, Mehmed: Fetihler Sultanı reyting sıralaması nasıl? Total, AB ve ABC1 reyting sonuçları",
-      "normalized_title": "reyting sonuclari 1 aralik sali susuz yaz reytinglerde kacinci oldu susuz yaz tuzlu kahve anne yarisi mehmed fetihler sultani reyting siralamasi nasil total ab ve abc1 reyting sonuclari",
-      "url": "https://www.milliyet.com.tr/galeri/reyting-sonuclari-1-aralik-sali-susuz-yaz-reytinglerde-kacinci-oldu-susuz-yaz-tuzlu-kahve-anne-yarisi-mehmed-fetihler-7712430",
+      "title": "12 yıllık aşk ilk günkü gibi! Engin Altan Düzyatan'dan eşine romantik kutlama",
+      "normalized_title": "12 yillik ask ilk gunku gibi engin altan duzyatan dan esine romantik kutlama",
+      "url": "https://www.milliyet.com.tr/magazin/galeri/12-yillik-ask-ilk-gunku-gibi-engin-altan-duzyatandan-esine-romantik-kutlama-7712810",
       "source": "milliyet.com.tr",
       "source_role": "publisher",
       "source_domain": "milliyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-03T15:16:34.737261+00:00",
+      "collected_at": "2026-12-04T02:56:33.507797+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "milliyet.com.tr",
-          "source_domain": "milliyet.com.tr",
-          "url": "https://www.milliyet.com.tr/galeri/reyting-sonuclari-1-aralik-sali-susuz-yaz-reytinglerde-kacinci-oldu-susuz-yaz-tuzlu-kahve-anne-yarisi-mehmed-fetihler-7712430",
-          "title": "REYTİNG SONUÇLARI 1 ARALIK SALI 🎬 Susuz Yaz reytinglerde kaçıncı oldu? Susuz Yaz, Tuzlu Kahve, Anne Yarısı, Mehmed: Fetihler Sultanı reyting sıralaması nasıl? Total, AB ve ABC1 reyting sonuçları"
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/foto/engin-altan-duzyatan-dan-esine-romantik-kutlama-3931860",
+          "title": "Engin Altan Düzyatan'dan eşine romantik kutlama"
         },
         {
-          "source": "birgun.net",
-          "source_domain": "birgun.net",
-          "url": "https://www.birgun.net/haber/1-aralik-2026-sali-reyting-sonuclari-aciklandi-susuz-yaz-kac-reyting-aldi-749655",
-          "title": "1 Aralık 2026 Salı Reyting Sonuçları Açıklandı! Susuz Yaz Kaç Reyting Aldı?"
+          "source": "milliyet.com.tr",
+          "source_domain": "milliyet.com.tr",
+          "url": "https://www.milliyet.com.tr/magazin/galeri/12-yillik-ask-ilk-gunku-gibi-engin-altan-duzyatandan-esine-romantik-kutlama-7712810",
+          "title": "12 yıllık aşk ilk günkü gibi! Engin Altan Düzyatan'dan eşine romantik kutlama"
         }
       ],
       "publisher_domains": [
-        "birgun.net",
+        "haberturk.com",
         "milliyet.com.tr"
       ],
       "publisher_count": 2,
@@ -121,77 +215,31 @@
       "source_page_check": {
         "reachable": true,
         "http_status": 200,
-        "page_title": "REYTİNG SONUÇLARI 1 ARALIK SALI 🎬 Susuz Yaz reytinglerde kaçıncı oldu? Susuz Yaz, Tuzlu Kahve, Anne Yarısı, Mehmed: Fetihler Sultanı reyting sıralaması nasıl? Total, AB ve ABC1 reyting sonuçları",
-        "og_title": "REYTİNG SONUÇLARI 1 ARALIK SALI 🎬 Susuz Yaz reytinglerde kaçıncı oldu? Susuz Yaz, Tuzlu Kahve, Anne Yarısı, Mehmed: Fetihler Sultanı reyting sıralaması nasıl? Total, AB ve ABC1 reyting sonuçları",
-        "description": "1 Aralık Salı reyting sonuçları televizyon izleyicilerinin gündeminde yer alıyor. Susuz Yaz dizisi ilk bölümüyle ekranlara gelirken Tuzlu Kahve, Anne Yarısı ve Mehmed: Fetihler Sultanı da izleyiciyle buluştu. Peki, Susuz Yaz reytinglerde kaçıncı oldu, günün en çok izlenen yapımı hangisi seçildi? Total, AB ve ABC1 reyting sıralaması merakla araştırılıyor...",
+        "page_title": "12 yıllık aşk ilk günkü gibi! Engin Altan Düzyatan'dan eşine romantik kutlama - Magazin Haberleri - Milliyet",
+        "og_title": "12 yıllık aşk ilk günkü gibi! Engin Altan Düzyatan'dan eşine romantik kutlama",
+        "description": "2014 yılında dünyaevine giren Engin Altan Düzyatan ile Neslişah Alkoçlar, 12 yıllık mutlu evliliklerini sürdürüyor. Ünlü oyuncunun eşinin doğum günü için yaptığı romantik paylaşım, takipçilerinden ilgi gördü.",
         "error": null
       },
       "independent_source_matches": [
         {
-          "source": "birgun.net",
-          "source_domain": "birgun.net",
-          "title": "1 Aralık 2026 Salı Reyting Sonuçları Açıklandı! Susuz Yaz Kaç Reyting Aldı?",
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "title": "Engin Altan Düzyatan'dan eşine romantik kutlama",
           "summary": "",
-          "url": "https://www.birgun.net/haber/1-aralik-2026-sali-reyting-sonuclari-aciklandi-susuz-yaz-kac-reyting-aldi-749655",
-          "match_score": 0.38,
+          "url": "https://www.haberturk.com/magazin/foto/engin-altan-duzyatan-dan-esine-romantik-kutlama-3931860",
+          "match_score": 0.77,
           "shared_keywords": [
-            "kac",
-            "reyting",
-            "sonuclar",
-            "susuz",
-            "yaz"
+            "altan",
+            "duzyatan",
+            "engin",
+            "esine",
+            "kutlama",
+            "romantik"
           ],
           "match_basis": "title_and_context",
           "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
         }
       ],
-      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
-    },
-    {
-      "title": "Yoksulluktan Hollywood'un zirvesine çıktı, annesinin 52 yıllık sırrını yıllar sonra öğrendi",
-      "normalized_title": "yoksulluktan hollywood un zirvesine cikti annesinin 52 yillik sirrini yillar sonra ogrendi",
-      "url": "https://www.sozcu.com.tr/yoksulluktan-hollywood-un-zirvesine-cikti-annesinin-52-yillik-sirrini-yillar-sonra-ogrendi-p386390",
-      "source": "sozcu.com.tr",
-      "source_role": "publisher",
-      "source_domain": "sozcu.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-03T15:16:34.735375+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/yoksulluktan-hollywood-un-zirvesine-cikti-annesinin-52-yillik-sirrini-yillar-sonra-ogrendi-p386390",
-          "title": "Yoksulluktan Hollywood'un zirvesine çıktı, annesinin 52 yıllık sırrını yıllar sonra öğrendi"
-        }
-      ],
-      "publisher_domains": [
-        "sozcu.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "source_page_reachable_no_second_source_match",
-      "publication_approved": false,
-      "coverage_label": "single_publisher",
-      "source_page_check": {
-        "reachable": true,
-        "http_status": 200,
-        "page_title": "Yoksulluktan Hollywood'un zirvesine çıktı, annesinin 52 yıllık sırrını yıllar sonra öğrendi - Sözcü",
-        "og_title": "Yoksulluktan Hollywood'un zirvesine çıktı, annesinin 52 yıllık sırrını yıllar sonra öğrendi - Sözcü Gazetesi",
-        "description": "İngiltere'nin yoksul mahallelerinden çıkıp Hollywood'un en tanınan yıldızlarından birine dönüşen Michael Caine, 93 yaşında hayatını kaybetti. İki Oscar ödülü kazanan, 100'den fazla filmde rol alan usta oyuncu; yalnızca sinema kariyeriyle değil, çocukluğundan aşk hayatına, annesinin yarım asırdan",
-        "error": null
-      },
-      "independent_source_matches": [],
       "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
     }
   ]
