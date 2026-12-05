@@ -1,87 +1,43 @@
 {
-  "generated_at": "2026-12-05T10:22:01.020214+00:00",
-  "candidate_count": 88,
-  "event_group_count": 51,
-  "multi_publisher_event_count": 8,
+  "generated_at": "2026-12-05T15:51:13.554313+00:00",
+  "candidate_count": 77,
+  "event_group_count": 41,
+  "multi_publisher_event_count": 11,
   "selection_count": 3,
   "target_count": 3,
   "note": "Trend score is a heuristic proxy based on distinct publisher coverage, discovery-feed repetition and recency; it is not a measured view/share count. Selected items still require verification and visual-rights review.",
   "items": [
     {
-      "title": "Ecem Erkek hayatının dönüm noktasını açıkladı: 'Kendime doğum günü hediyesi aldım'",
-      "normalized_title": "ecem erkek hayatinin donum noktasini acikladi kendime dogum gunu hediyesi aldim",
-      "url": "https://www.cumhuriyet.com.tr/magazin/ecem-erkek-hayatinin-donum-noktasini-acikladi-kendime-dogum-gunu-hediyesi-aldim-2562133",
-      "source": "cumhuriyet.com.tr",
+      "title": "Leonardo DiCaprio da Desteklemişti: Dünyanın En Büyük Hayvan Köprüsü Açıldı",
+      "normalized_title": "leonardo dicaprio da desteklemisti dunyanin en buyuk hayvan koprusu acildi",
+      "url": "https://onedio.com/haber/leonardo-dicaprio-da-desteklemisti-dunyanin-en-buyuk-hayvan-koprusu-acildi-1400245",
+      "source": "onedio.com",
       "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
+      "source_domain": "onedio.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.333865+00:00",
+      "collected_at": "2026-12-05T15:50:40.261006+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/magazin/ecem-erkek-hayatinin-donum-noktasini-acikladi-kendime-dogum-gunu-hediyesi-aldim-2562133",
-          "title": "Ecem Erkek hayatının dönüm noktasını açıkladı: 'Kendime doğum günü hediyesi aldım'"
+          "source": "tr.euronews.com",
+          "source_domain": "tr.euronews.com",
+          "url": "https://tr.euronews.com/2026/12/04/leonardo-dicaprio-da-destekledi-dunyanin-en-buyuk-yaban-hayati-koprusu-acildi",
+          "title": "Dünyanın en büyük yaban hayatı köprüsü Kaliforniya’da açıldı"
         },
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/foto/ecem-erkek-asik-olursam-ayarim-bozulur-diye-cok-korkuyorum-3932492",
-          "title": "Ecem Erkek: Kendime doğum günü hediyesi olarak terapi aldım"
+          "source": "onedio.com",
+          "source_domain": "onedio.com",
+          "url": "https://onedio.com/haber/leonardo-dicaprio-da-desteklemisti-dunyanin-en-buyuk-hayvan-koprusu-acildi-1400245",
+          "title": "Leonardo DiCaprio da Desteklemişti: Dünyanın En Büyük Hayvan Köprüsü Açıldı"
         }
       ],
       "publisher_domains": [
-        "cumhuriyet.com.tr",
-        "haberturk.com"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Işın Karaca: İşkadını olmaya karar verdim",
-      "normalized_title": "isin karaca iskadini olmaya karar verdim",
-      "url": "https://www.hurriyet.com.tr/kelebek/stil/isin-karaca-iskadini-olmaya-karar-verdim-43402105",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.334543+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/stil/isin-karaca-iskadini-olmaya-karar-verdim-43402105",
-          "title": "Işın Karaca: İşkadını olmaya karar verdim"
-        },
-        {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/isin-karaca-is-kadini-olmaya-karar-verdim-3932463",
-          "title": "Işın Karaca: İş kadını olmaya karar verdim"
-        }
-      ],
-      "publisher_domains": [
-        "haberturk.com",
-        "hurriyet.com.tr"
+        "onedio.com",
+        "tr.euronews.com"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -105,7 +61,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.335812+00:00",
+      "collected_at": "2026-12-05T15:50:40.262049+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -138,6 +94,50 @@
       "verification_status": "manual_review_required",
       "publication_approved": false,
       "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Emel Sayın'dan Ankara'da Unutulmaz Gece: 3.100 Kişi Tek Yürek Oldu!",
+      "normalized_title": "emel sayin dan ankara da unutulmaz gece 3 100 kisi tek yurek oldu",
+      "url": "https://www.gecce.com.tr/haber/emel-sayindan-ankarada-unutulmaz-gece-3100-kisi-tek-yurek-oldu-334298.html",
+      "source": "gecce.com.tr",
+      "source_role": "publisher",
+      "source_domain": "gecce.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-05T15:50:40.262688+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "gecce.com.tr",
+          "source_domain": "gecce.com.tr",
+          "url": "https://www.gecce.com.tr/haber/emel-sayindan-ankarada-unutulmaz-gece-3100-kisi-tek-yurek-oldu-334298.html",
+          "title": "Emel Sayın'dan Ankara'da Unutulmaz Gece: 3.100 Kişi Tek Yürek Oldu!"
+        },
+        {
+          "source": "baskentgazete.com.tr",
+          "source_domain": "baskentgazete.com.tr",
+          "url": "https://www.baskentgazete.com.tr/emel-sayin-ankarayi-costurdu",
+          "title": "Emel Sayın Ankara’yı coşturdu"
+        }
+      ],
+      "publisher_domains": [
+        "baskentgazete.com.tr",
+        "gecce.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
     }
   ],
   "event_groups_preview": [
@@ -151,7 +151,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.334799+00:00",
+      "collected_at": "2026-12-05T15:50:40.261195+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -193,50 +193,6 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Ecem Erkek hayatının dönüm noktasını açıkladı: 'Kendime doğum günü hediyesi aldım'",
-      "normalized_title": "ecem erkek hayatinin donum noktasini acikladi kendime dogum gunu hediyesi aldim",
-      "url": "https://www.cumhuriyet.com.tr/magazin/ecem-erkek-hayatinin-donum-noktasini-acikladi-kendime-dogum-gunu-hediyesi-aldim-2562133",
-      "source": "cumhuriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.333865+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/magazin/ecem-erkek-hayatinin-donum-noktasini-acikladi-kendime-dogum-gunu-hediyesi-aldim-2562133",
-          "title": "Ecem Erkek hayatının dönüm noktasını açıkladı: 'Kendime doğum günü hediyesi aldım'"
-        },
-        {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/foto/ecem-erkek-asik-olursam-ayarim-bozulur-diye-cok-korkuyorum-3932492",
-          "title": "Ecem Erkek: Kendime doğum günü hediyesi olarak terapi aldım"
-        }
-      ],
-      "publisher_domains": [
-        "cumhuriyet.com.tr",
-        "haberturk.com"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
       "title": "Oyuncu Ersin Korkut Muğla'da çiftlik kurdu: İstanbul'u neden terk ettiğini açıkladı",
       "normalized_title": "oyuncu ersin korkut mugla da ciftlik kurdu istanbul u neden terk ettigini acikladi",
       "url": "https://www.sozcu.com.tr/oyuncu-ersin-korkut-mugla-da-ciftlik-kurdu-istanbul-u-neden-terk-ettigini-acikladi-p386148",
@@ -246,7 +202,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.334122+00:00",
+      "collected_at": "2026-12-05T15:50:40.260581+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -281,36 +237,36 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Işın Karaca: İşkadını olmaya karar verdim",
-      "normalized_title": "isin karaca iskadini olmaya karar verdim",
-      "url": "https://www.hurriyet.com.tr/kelebek/stil/isin-karaca-iskadini-olmaya-karar-verdim-43402105",
-      "source": "hurriyet.com.tr",
+      "title": "Leonardo DiCaprio da Desteklemişti: Dünyanın En Büyük Hayvan Köprüsü Açıldı",
+      "normalized_title": "leonardo dicaprio da desteklemisti dunyanin en buyuk hayvan koprusu acildi",
+      "url": "https://onedio.com/haber/leonardo-dicaprio-da-desteklemisti-dunyanin-en-buyuk-hayvan-koprusu-acildi-1400245",
+      "source": "onedio.com",
       "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
+      "source_domain": "onedio.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.334543+00:00",
+      "collected_at": "2026-12-05T15:50:40.261006+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/stil/isin-karaca-iskadini-olmaya-karar-verdim-43402105",
-          "title": "Işın Karaca: İşkadını olmaya karar verdim"
+          "source": "tr.euronews.com",
+          "source_domain": "tr.euronews.com",
+          "url": "https://tr.euronews.com/2026/12/04/leonardo-dicaprio-da-destekledi-dunyanin-en-buyuk-yaban-hayati-koprusu-acildi",
+          "title": "Dünyanın en büyük yaban hayatı köprüsü Kaliforniya’da açıldı"
         },
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/isin-karaca-is-kadini-olmaya-karar-verdim-3932463",
-          "title": "Işın Karaca: İş kadını olmaya karar verdim"
+          "source": "onedio.com",
+          "source_domain": "onedio.com",
+          "url": "https://onedio.com/haber/leonardo-dicaprio-da-desteklemisti-dunyanin-en-buyuk-hayvan-koprusu-acildi-1400245",
+          "title": "Leonardo DiCaprio da Desteklemişti: Dünyanın En Büyük Hayvan Köprüsü Açıldı"
         }
       ],
       "publisher_domains": [
-        "haberturk.com",
-        "hurriyet.com.tr"
+        "onedio.com",
+        "tr.euronews.com"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -334,7 +290,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.335012+00:00",
+      "collected_at": "2026-12-05T15:50:40.261473+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -378,7 +334,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.335436+00:00",
+      "collected_at": "2026-12-05T15:50:40.261621+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -413,6 +369,50 @@
       "coverage_label": "multi_publisher"
     },
     {
+      "title": "İrem Derici havalimanında fenalaştı, hastaneye kaldırıldı",
+      "normalized_title": "irem derici havalimaninda fenalasti hastaneye kaldirildi",
+      "url": "https://www.ekonomim.com/magazin/sarkici-irem-derici-entube-edildi-haberi-935358",
+      "source": "ekonomim.com",
+      "source_role": "publisher",
+      "source_domain": "ekonomim.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-05T15:50:40.261783+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "ekonomim.com",
+          "source_domain": "ekonomim.com",
+          "url": "https://www.ekonomim.com/magazin/sarkici-irem-derici-entube-edildi-haberi-935358",
+          "title": "İrem Derici havalimanında fenalaştı, hastaneye kaldırıldı"
+        },
+        {
+          "source": "ntv.com.tr",
+          "source_domain": "ntv.com.tr",
+          "url": "https://www.ntv.com.tr/yasam/galeri-sarkici-irem-derici-entube-mi-edildi-1753887",
+          "title": "Hastaneye kaldırılan İrem Derici’den ilk açıklama"
+        }
+      ],
+      "publisher_domains": [
+        "ekonomim.com",
+        "ntv.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
       "title": "İlker Aksum'dan tavsiye: Çocuk için 35’i geçirmeyin",
       "normalized_title": "ilker aksum dan tavsiye cocuk icin 35 i gecirmeyin",
       "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ilker-aksumdan-tavsiye-cocuk-icin-35i-gecirmeyin-43400816",
@@ -422,7 +422,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.335757+00:00",
+      "collected_at": "2026-12-05T15:50:40.261984+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -466,7 +466,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.335812+00:00",
+      "collected_at": "2026-12-05T15:50:40.262049+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -501,78 +501,136 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Güldür Güldür'ün Naime'sinin hayatını değiştiren karar! O günden sonra hayatına kimse girmedi",
-      "normalized_title": "guldur guldur un naime sinin hayatini degistiren karar o gunden sonra hayatina kimse girmedi",
-      "url": "https://www.sondakika.com/haber/haber-guldur-guldurun-naimesi-ecem-erkekten-terapi-20493450/",
-      "source": "sondakika.com",
+      "title": "Ecem Erkek hayatının dönüm noktasını açıkladı: 'Kendime doğum günü hediyesi aldım'",
+      "normalized_title": "ecem erkek hayatinin donum noktasini acikladi kendime dogum gunu hediyesi aldim",
+      "url": "https://www.cumhuriyet.com.tr/magazin/ecem-erkek-hayatinin-donum-noktasini-acikladi-kendime-dogum-gunu-hediyesi-aldim-2562133",
+      "source": "cumhuriyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "sondakika.com",
+      "source_domain": "cumhuriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.333949+00:00",
+      "collected_at": "2026-12-05T15:50:40.262505+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "sondakika.com",
-          "source_domain": "sondakika.com",
-          "url": "https://www.sondakika.com/haber/haber-guldur-guldurun-naimesi-ecem-erkekten-terapi-20493450/",
-          "title": "Güldür Güldür'ün Naime'sinin hayatını değiştiren karar! O günden sonra hayatına kimse girmedi"
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/magazin/ecem-erkek-hayatinin-donum-noktasini-acikladi-kendime-dogum-gunu-hediyesi-aldim-2562133",
+          "title": "Ecem Erkek hayatının dönüm noktasını açıkladı: 'Kendime doğum günü hediyesi aldım'"
+        },
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/foto/ecem-erkek-asik-olursam-ayarim-bozulur-diye-cok-korkuyorum-3932492",
+          "title": "Ecem Erkek: Kendime doğum günü hediyesi olarak terapi aldım"
         }
       ],
       "publisher_domains": [
-        "sondakika.com"
+        "cumhuriyet.com.tr",
+        "haberturk.com"
       ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
       "discovery_item_count": 0,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 10.0,
+      "popularity_score": 20.0,
       "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
-      "coverage_label": "single_publisher"
+      "coverage_label": "multi_publisher"
     },
     {
-      "title": "Ecem Erkek Kendisine Verilen En Kötü Tavsiyeyi Açıkladı!",
-      "normalized_title": "ecem erkek kendisine verilen en kotu tavsiyeyi acikladi",
-      "url": "https://onedio.com/haber/ecem-erkek-kendisine-verilen-en-kotu-tavsiyeyi-acikladi-1400201",
-      "source": "onedio.com",
+      "title": "Emel Sayın'dan Ankara'da Unutulmaz Gece: 3.100 Kişi Tek Yürek Oldu!",
+      "normalized_title": "emel sayin dan ankara da unutulmaz gece 3 100 kisi tek yurek oldu",
+      "url": "https://www.gecce.com.tr/haber/emel-sayindan-ankarada-unutulmaz-gece-3100-kisi-tek-yurek-oldu-334298.html",
+      "source": "gecce.com.tr",
       "source_role": "publisher",
-      "source_domain": "onedio.com",
+      "source_domain": "gecce.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.334037+00:00",
+      "collected_at": "2026-12-05T15:50:40.262688+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "onedio.com",
-          "source_domain": "onedio.com",
-          "url": "https://onedio.com/haber/ecem-erkek-kendisine-verilen-en-kotu-tavsiyeyi-acikladi-1400201",
-          "title": "Ecem Erkek Kendisine Verilen En Kötü Tavsiyeyi Açıkladı!"
+          "source": "gecce.com.tr",
+          "source_domain": "gecce.com.tr",
+          "url": "https://www.gecce.com.tr/haber/emel-sayindan-ankarada-unutulmaz-gece-3100-kisi-tek-yurek-oldu-334298.html",
+          "title": "Emel Sayın'dan Ankara'da Unutulmaz Gece: 3.100 Kişi Tek Yürek Oldu!"
+        },
+        {
+          "source": "baskentgazete.com.tr",
+          "source_domain": "baskentgazete.com.tr",
+          "url": "https://www.baskentgazete.com.tr/emel-sayin-ankarayi-costurdu",
+          "title": "Emel Sayın Ankara’yı coşturdu"
         }
       ],
       "publisher_domains": [
-        "onedio.com"
+        "baskentgazete.com.tr",
+        "gecce.com.tr"
       ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
       "discovery_item_count": 0,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 10.0,
+      "popularity_score": 20.0,
       "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
-      "coverage_label": "single_publisher"
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "62 YAŞINDAKİ MONICA BELLUCCI’DEN YILLAR SONRA GELEN BOND KIZI İTİRAFI",
+      "normalized_title": "62 yasindaki monica bellucci den yillar sonra gelen bond kizi itirafi",
+      "url": "https://www.mhahaber.com/62-yasindaki-monica-bellucciden-yillar-sonra-gelen-bond-kizi-itirafi",
+      "source": "mhahaber.com",
+      "source_role": "publisher",
+      "source_domain": "mhahaber.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-05T15:50:40.263193+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "t24.com.tr",
+          "source_domain": "t24.com.tr",
+          "url": "https://t24.com.tr/magazin/monica-bellucci-50-yasinda-bond-kadini-olmak-hollywooddaki-yas-ayrimciliginin-ustesinden-gelmeme-yardimci-oldu,1362285",
+          "title": "Monica Bellucci'den “Bond kızı” açıklaması"
+        },
+        {
+          "source": "mhahaber.com",
+          "source_domain": "mhahaber.com",
+          "url": "https://www.mhahaber.com/62-yasindaki-monica-bellucciden-yillar-sonra-gelen-bond-kizi-itirafi",
+          "title": "62 YAŞINDAKİ MONICA BELLUCCI’DEN YILLAR SONRA GELEN BOND KIZI İTİRAFI"
+        }
+      ],
+      "publisher_domains": [
+        "mhahaber.com",
+        "t24.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
     },
     {
       "title": "Korkut’tan tek kişilik gösteri",
@@ -584,7 +642,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.334162+00:00",
+      "collected_at": "2026-12-05T15:50:40.260631+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -621,7 +679,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.334212+00:00",
+      "collected_at": "2026-12-05T15:50:40.260687+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -658,7 +716,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.334254+00:00",
+      "collected_at": "2026-12-05T15:50:40.260737+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -695,7 +753,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.334311+00:00",
+      "collected_at": "2026-12-05T15:50:40.260797+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -732,7 +790,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.334352+00:00",
+      "collected_at": "2026-12-05T15:50:40.260853+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -760,164 +818,16 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Bond seçmelerinde Omerta kuralı işledi",
-      "normalized_title": "bond secmelerinde omerta kurali isledi",
-      "url": "https://www.hurriyet.com.tr/dunya/bond-secmelerinde-omerta-kurali-isledi-43402145",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.334384+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/dunya/bond-secmelerinde-omerta-kurali-isledi-43402145",
-          "title": "Bond seçmelerinde Omerta kuralı işledi"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Yeni James Bond oldu. Robert Pattinson ikonik role uzanan gizli seçme sürecini anlattı",
-      "normalized_title": "yeni james bond oldu robert pattinson ikonik role uzanan gizli secme surecini anlatti",
-      "url": "https://www.ntv.com.tr/yasam/galeri-yeni-james-bond-oldu-robert-pattinson-ikonik-role-uzanan-gizli-secme-surecini-anlatti-1753867",
-      "source": "ntv.com.tr",
-      "source_role": "publisher",
-      "source_domain": "ntv.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.334429+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/galeri-yeni-james-bond-oldu-robert-pattinson-ikonik-role-uzanan-gizli-secme-surecini-anlatti-1753867",
-          "title": "Yeni James Bond oldu. Robert Pattinson ikonik role uzanan gizli seçme sürecini anlattı"
-        }
-      ],
-      "publisher_domains": [
-        "ntv.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Yeni James Bond'un seçilmesinde Denis Villeneuve etkisi mi var?",
-      "normalized_title": "yeni james bond un secilmesinde denis villeneuve etkisi mi var",
-      "url": "https://turkish.aawsat.com/ya%C5%9Fam/5349166-yeni-james-bondun-se%C3%A7ilmesinde-denis-villeneuve-etkisi-mi-var",
-      "source": "turkish.aawsat.com",
-      "source_role": "publisher",
-      "source_domain": "turkish.aawsat.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.334466+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "turkish.aawsat.com",
-          "source_domain": "turkish.aawsat.com",
-          "url": "https://turkish.aawsat.com/ya%C5%9Fam/5349166-yeni-james-bondun-se%C3%A7ilmesinde-denis-villeneuve-etkisi-mi-var",
-          "title": "Yeni James Bond'un seçilmesinde Denis Villeneuve etkisi mi var?"
-        }
-      ],
-      "publisher_domains": [
-        "turkish.aawsat.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Markaların yeni Bond telaşı: Milyon dolarlık rekabet... Kim giydirecek, hangi saati takacak",
-      "normalized_title": "markalarin yeni bond telasi milyon dolarlik rekabet kim giydirecek hangi saati takacak",
-      "url": "https://www.odatv.com/ozel/yeni-james-bondu-kim-giydirecek-007-hangi-saati-takacak-120172449",
-      "source": "odatv.com",
-      "source_role": "publisher",
-      "source_domain": "odatv.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.334510+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "odatv.com",
-          "source_domain": "odatv.com",
-          "url": "https://www.odatv.com/ozel/yeni-james-bondu-kim-giydirecek-007-hangi-saati-takacak-120172449",
-          "title": "Markaların yeni Bond telaşı: Milyon dolarlık rekabet... Kim giydirecek, hangi saati takacak"
-        }
-      ],
-      "publisher_domains": [
-        "odatv.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Verdiği kilolarla dikkat çekmişti! Işın Karaca’dan samimi itiraf: Aynada kendimi beğeniyorum!",
-      "normalized_title": "verdigi kilolarla dikkat cekmisti isin karaca dan samimi itiraf aynada kendimi begeniyorum",
-      "url": "https://www.sabah.com.tr/trend/galeri/magazin/verdigi-kilolarla-dikkat-cekmisti-isin-karacadan-samimi-itiraf-aynada-kendimi-begeniyorum",
+      "title": "Otoyolun üzerine toprak ve bitkiler yerleştirdiler! Dünyanın en büyüğü diye duyurdular",
+      "normalized_title": "otoyolun uzerine toprak ve bitkiler yerlestirdiler dunyanin en buyugu diye duyurdular",
+      "url": "https://www.sabah.com.tr/trend/galeri/yasam/otoyolun-uzerine-toprak-ve-bitkiler-yerlestirdiler",
       "source": "sabah.com.tr",
       "source_role": "publisher",
       "source_domain": "sabah.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.334594+00:00",
+      "collected_at": "2026-12-05T15:50:40.260955+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -925,8 +835,8 @@
         {
           "source": "sabah.com.tr",
           "source_domain": "sabah.com.tr",
-          "url": "https://www.sabah.com.tr/trend/galeri/magazin/verdigi-kilolarla-dikkat-cekmisti-isin-karacadan-samimi-itiraf-aynada-kendimi-begeniyorum",
-          "title": "Verdiği kilolarla dikkat çekmişti! Işın Karaca’dan samimi itiraf: Aynada kendimi beğeniyorum!"
+          "url": "https://www.sabah.com.tr/trend/galeri/yasam/otoyolun-uzerine-toprak-ve-bitkiler-yerlestirdiler",
+          "title": "Otoyolun üzerine toprak ve bitkiler yerleştirdiler! Dünyanın en büyüğü diye duyurdular"
         }
       ],
       "publisher_domains": [
@@ -945,29 +855,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Işın Karaca’dan 75 kilo sonrası mutluluk açıklaması! Sahne alışkanlıkları da değişti",
-      "normalized_title": "isin karaca dan 75 kilo sonrasi mutluluk aciklamasi sahne aliskanliklari da degisti",
-      "url": "https://www.takvim.com.tr/magazin/2026/12/03/isin-karaca-75-kilo-verdi-yeni-gorunumu-ve-kiyafet-bedenini-acikladi",
-      "source": "takvim.com.tr",
+      "title": "ABD, vahşi yaşam için dünyanın en büyük üst geçidini hizmete açtı.",
+      "normalized_title": "abd vahsi yasam icin dunyanin en buyuk ust gecidini hizmete acti",
+      "url": "https://www.vietnam.vn/tr/my-khanh-thanh-cau-vuot-lon-nhat-the-gioi-cho-dong-vat-hoang-da",
+      "source": "vietnam.vn",
       "source_role": "publisher",
-      "source_domain": "takvim.com.tr",
+      "source_domain": "vietnam.vn",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.334674+00:00",
+      "collected_at": "2026-12-05T15:50:40.261054+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "takvim.com.tr",
-          "source_domain": "takvim.com.tr",
-          "url": "https://www.takvim.com.tr/magazin/2026/12/03/isin-karaca-75-kilo-verdi-yeni-gorunumu-ve-kiyafet-bedenini-acikladi",
-          "title": "Işın Karaca’dan 75 kilo sonrası mutluluk açıklaması! Sahne alışkanlıkları da değişti"
+          "source": "vietnam.vn",
+          "source_domain": "vietnam.vn",
+          "url": "https://www.vietnam.vn/tr/my-khanh-thanh-cau-vuot-lon-nhat-the-gioi-cho-dong-vat-hoang-da",
+          "title": "ABD, vahşi yaşam için dünyanın en büyük üst geçidini hizmete açtı."
         }
       ],
       "publisher_domains": [
-        "takvim.com.tr"
+        "vietnam.vn"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -991,7 +901,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.334714+00:00",
+      "collected_at": "2026-12-05T15:50:40.261100+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1028,7 +938,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.334973+00:00",
+      "collected_at": "2026-12-05T15:50:40.261422+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1065,7 +975,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.335055+00:00",
+      "collected_at": "2026-12-05T15:50:40.261525+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1093,16 +1003,16 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Bir Michael Caine filmi açın | Ömür GEDİK Köşe Yazısı",
-      "normalized_title": "bir michael caine filmi acin omur gedik kose yazisi",
-      "url": "https://www.hurriyet.com.tr/yazarlar/omur-gedik/bir-michael-caine-filmi-acin-43399309",
+      "title": "İkili Dila Hanım Adana'da yan yana",
+      "normalized_title": "ikili dila hanim adana da yan yana",
+      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ikili-dila-hanim-adanada-yan-yana-43396849",
       "source": "hurriyet.com.tr",
       "source_role": "publisher",
       "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.335091+00:00",
+      "collected_at": "2026-12-05T15:50:40.261561+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1110,8 +1020,8 @@
         {
           "source": "hurriyet.com.tr",
           "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/yazarlar/omur-gedik/bir-michael-caine-filmi-acin-43399309",
-          "title": "Bir Michael Caine filmi açın | Ömür GEDİK Köşe Yazısı"
+          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ikili-dila-hanim-adanada-yan-yana-43396849",
+          "title": "İkili Dila Hanım Adana'da yan yana"
         }
       ],
       "publisher_domains": [
@@ -1130,29 +1040,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "İngiliz oyuncu Michael Caine 93 yaşında hayatını kaybetti",
-      "normalized_title": "ingiliz oyuncu michael caine 93 yasinda hayatini kaybetti",
-      "url": "https://aa.com.tr/tr/kultur/ingiliz-oyuncu-michael-caine-93-yasinda-hayatini-kaybetti/4144483",
-      "source": "aa.com.tr",
+      "title": "EĞİTİME DESTEK İÇİN SANAT VE İŞ DÜNYASI ADANA’DA BULUŞTU!",
+      "normalized_title": "egitime destek icin sanat ve is dunyasi adana da bulustu",
+      "url": "https://www.egemengzt.com/egitime-destek-icin-sanat-ve-is-dunyasi-adanada-bulustu-6613916",
+      "source": "egemengzt.com",
       "source_role": "publisher",
-      "source_domain": "aa.com.tr",
+      "source_domain": "egemengzt.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.335126+00:00",
+      "collected_at": "2026-12-05T15:50:40.261670+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "aa.com.tr",
-          "source_domain": "aa.com.tr",
-          "url": "https://aa.com.tr/tr/kultur/ingiliz-oyuncu-michael-caine-93-yasinda-hayatini-kaybetti/4144483",
-          "title": "İngiliz oyuncu Michael Caine 93 yaşında hayatını kaybetti"
+          "source": "egemengzt.com",
+          "source_domain": "egemengzt.com",
+          "url": "https://www.egemengzt.com/egitime-destek-icin-sanat-ve-is-dunyasi-adanada-bulustu-6613916",
+          "title": "EĞİTİME DESTEK İÇİN SANAT VE İŞ DÜNYASI ADANA’DA BULUŞTU!"
         }
       ],
       "publisher_domains": [
-        "aa.com.tr"
+        "egemengzt.com"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -1167,90 +1077,16 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Yoksulluktan Hollywood'un zirvesine çıktı, annesinin 52 yıllık sırrını yıllar sonra öğrendi",
-      "normalized_title": "yoksulluktan hollywood un zirvesine cikti annesinin 52 yillik sirrini yillar sonra ogrendi",
-      "url": "https://www.sozcu.com.tr/yoksulluktan-hollywood-un-zirvesine-cikti-annesinin-52-yillik-sirrini-yillar-sonra-ogrendi-p386390",
-      "source": "sozcu.com.tr",
-      "source_role": "publisher",
-      "source_domain": "sozcu.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.335172+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/yoksulluktan-hollywood-un-zirvesine-cikti-annesinin-52-yillik-sirrini-yillar-sonra-ogrendi-p386390",
-          "title": "Yoksulluktan Hollywood'un zirvesine çıktı, annesinin 52 yıllık sırrını yıllar sonra öğrendi"
-        }
-      ],
-      "publisher_domains": [
-        "sozcu.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Usta oyuncu Michael Caine 100 yaşına ulaşmayı neden istemedi?",
-      "normalized_title": "usta oyuncu michael caine 100 yasina ulasmayi neden istemedi",
-      "url": "https://turkish.aawsat.com/ya%C5%9Fam/5348870-usta-oyuncu-michael-caine-100-ya%C5%9F%C4%B1na-ula%C5%9Fmay%C4%B1-neden-istemedi",
-      "source": "turkish.aawsat.com",
-      "source_role": "publisher",
-      "source_domain": "turkish.aawsat.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.335210+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "turkish.aawsat.com",
-          "source_domain": "turkish.aawsat.com",
-          "url": "https://turkish.aawsat.com/ya%C5%9Fam/5348870-usta-oyuncu-michael-caine-100-ya%C5%9F%C4%B1na-ula%C5%9Fmay%C4%B1-neden-istemedi",
-          "title": "Usta oyuncu Michael Caine 100 yaşına ulaşmayı neden istemedi?"
-        }
-      ],
-      "publisher_domains": [
-        "turkish.aawsat.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Ünlü piyanist genç yeteneklerle sahnede...",
-      "normalized_title": "unlu piyanist genc yeteneklerle sahnede",
-      "url": "https://htkulup.haberturk.com/davetler/haber/3931985-unlu-piyanist-genc-yeteneklerle-sahnede",
+      "title": "Güzelliğine yatırım yapıyor",
+      "normalized_title": "guzelligine yatirim yapiyor",
+      "url": "https://htkulup.haberturk.com/guncel/haber/3932158-guzelligine-yatirim-yapiyor",
       "source": "htkulup.haberturk.com",
       "source_role": "publisher",
       "source_domain": "htkulup.haberturk.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.335242+00:00",
+      "collected_at": "2026-12-05T15:50:40.261744+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1258,8 +1094,8 @@
         {
           "source": "htkulup.haberturk.com",
           "source_domain": "htkulup.haberturk.com",
-          "url": "https://htkulup.haberturk.com/davetler/haber/3931985-unlu-piyanist-genc-yeteneklerle-sahnede",
-          "title": "Ünlü piyanist genç yeteneklerle sahnede..."
+          "url": "https://htkulup.haberturk.com/guncel/haber/3932158-guzelligine-yatirim-yapiyor",
+          "title": "Güzelliğine yatırım yapıyor"
         }
       ],
       "publisher_domains": [
@@ -1278,16 +1114,16 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Lang Lang’dan genç yeteneklere büyük alkış",
-      "normalized_title": "lang lang dan genc yeteneklere buyuk alkis",
-      "url": "https://www.hurriyet.com.tr/yazarlar/ihsan-yilmaz/lang-langdan-genc-yeteneklere-buyuk-alkis-43400763",
+      "title": "Ünlü şarkıcı hastanelik oldu! Epilepsi nöbeti sırasında bu hataları yapmayın",
+      "normalized_title": "unlu sarkici hastanelik oldu epilepsi nobeti sirasinda bu hatalari yapmayin",
+      "url": "https://www.hurriyet.com.tr/aile/galeri-unlu-sarkici-hastanelik-oldu-epilepsi-nobeti-sirasinda-bu-hatalari-yapmayin-43401353",
       "source": "hurriyet.com.tr",
       "source_role": "publisher",
       "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T10:21:25.335281+00:00",
+      "collected_at": "2026-12-05T15:50:40.261867+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1295,12 +1131,197 @@
         {
           "source": "hurriyet.com.tr",
           "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/yazarlar/ihsan-yilmaz/lang-langdan-genc-yeteneklere-buyuk-alkis-43400763",
-          "title": "Lang Lang’dan genç yeteneklere büyük alkış"
+          "url": "https://www.hurriyet.com.tr/aile/galeri-unlu-sarkici-hastanelik-oldu-epilepsi-nobeti-sirasinda-bu-hatalari-yapmayin-43401353",
+          "title": "Ünlü şarkıcı hastanelik oldu! Epilepsi nöbeti sırasında bu hataları yapmayın"
         }
       ],
       "publisher_domains": [
         "hurriyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Gülben Ergen'den sert eleştiri",
+      "normalized_title": "gulben ergen den sert elestiri",
+      "url": "https://www.gazeteduvar.com.tr/gulben-ergenden-sert-elestiri-haber-1766841",
+      "source": "gazeteduvar.com.tr",
+      "source_role": "publisher",
+      "source_domain": "gazeteduvar.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-05T15:50:40.261900+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "gazeteduvar.com.tr",
+          "source_domain": "gazeteduvar.com.tr",
+          "url": "https://www.gazeteduvar.com.tr/gulben-ergenden-sert-elestiri-haber-1766841",
+          "title": "Gülben Ergen'den sert eleştiri"
+        }
+      ],
+      "publisher_domains": [
+        "gazeteduvar.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Rihanna’nın “Power Dressing” Anlayışı Tamamen Kendine Özgü",
+      "normalized_title": "rihanna nin power dressing anlayisi tamamen kendine ozgu",
+      "url": "https://vogue.com.tr/unlu-stili/rihanna-barbados-power-dressing-ferragamo-elbise",
+      "source": "vogue.com.tr",
+      "source_role": "publisher",
+      "source_domain": "vogue.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-05T15:50:40.261943+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "vogue.com.tr",
+          "source_domain": "vogue.com.tr",
+          "url": "https://vogue.com.tr/unlu-stili/rihanna-barbados-power-dressing-ferragamo-elbise",
+          "title": "Rihanna’nın “Power Dressing” Anlayışı Tamamen Kendine Özgü"
+        }
+      ],
+      "publisher_domains": [
+        "vogue.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Michael Jackson, ölümünden 17 yıl sonra da en çok dinlenenlerde",
+      "normalized_title": "michael jackson olumunden 17 yil sonra da en cok dinlenenlerde",
+      "url": "https://gazeteoksijen.com/o2/michael-jackson-olumunden-17-yil-sonra-da-en-cok-dinlenenlerde-298267",
+      "source": "gazeteoksijen.com",
+      "source_role": "publisher",
+      "source_domain": "gazeteoksijen.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-05T15:50:40.262171+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "gazeteoksijen.com",
+          "source_domain": "gazeteoksijen.com",
+          "url": "https://gazeteoksijen.com/o2/michael-jackson-olumunden-17-yil-sonra-da-en-cok-dinlenenlerde-298267",
+          "title": "Michael Jackson, ölümünden 17 yıl sonra da en çok dinlenenlerde"
+        }
+      ],
+      "publisher_domains": [
+        "gazeteoksijen.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Michael Jackson Tahtını Kaybetti! 2026 Forbes Zirvesini Bakın Kim Aldı!",
+      "normalized_title": "michael jackson tahtini kaybetti 2026 forbes zirvesini bakin kim aldi",
+      "url": "https://haberlerankara.com/michael-jackson-tahtini-kaybetti-2026-forbes-zirvesini-bakin-kim-aldi",
+      "source": "haberlerankara.com",
+      "source_role": "publisher",
+      "source_domain": "haberlerankara.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-05T15:50:40.262214+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "haberlerankara.com",
+          "source_domain": "haberlerankara.com",
+          "url": "https://haberlerankara.com/michael-jackson-tahtini-kaybetti-2026-forbes-zirvesini-bakin-kim-aldi",
+          "title": "Michael Jackson Tahtını Kaybetti! 2026 Forbes Zirvesini Bakın Kim Aldı!"
+        }
+      ],
+      "publisher_domains": [
+        "haberlerankara.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "En çok dinlenen Michael",
+      "normalized_title": "en cok dinlenen michael",
+      "url": "https://www.sabah.com.tr/magazin/en-cok-dinlenen-michael-7715456",
+      "source": "sabah.com.tr",
+      "source_role": "publisher",
+      "source_domain": "sabah.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-05T15:50:40.262245+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "sabah.com.tr",
+          "source_domain": "sabah.com.tr",
+          "url": "https://www.sabah.com.tr/magazin/en-cok-dinlenen-michael-7715456",
+          "title": "En çok dinlenen Michael"
+        }
+      ],
+      "publisher_domains": [
+        "sabah.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
