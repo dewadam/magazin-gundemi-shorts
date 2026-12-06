@@ -1,20 +1,90 @@
 {
-  "generated_at": "2026-12-05T20:50:14.363458+00:00",
+  "generated_at": "2026-12-06T10:02:21.997678+00:00",
   "checked_count": 3,
   "publication_approved_count": 0,
   "note": "Başlık ve özet benzerliği geniş bir manuel inceleme aday listesi üretir. Adaylar haber doğrulaması, bağımsız teyit veya yayın onayı değildir.",
   "items": [
     {
-      "title": "Elon Musk’ın babası Errol Musk yoğun bakımda; gelişme",
-      "normalized_title": "elon musk in babasi errol musk yogun bakimda gelisme",
-      "url": "https://www.habergundemim.com/elon-muskin-babasi-errol-musk-yogun-bakimda-gelisme-1796502776-6694768",
-      "source": "habergundemim.com",
+      "title": "Münir Özkul’un kızı Güner Özkul’dan hukuk zaferi! Usta sanatçının filmleri için beklenen karar çıktı",
+      "normalized_title": "munir ozkul un kizi guner ozkul dan hukuk zaferi usta sanatcinin filmleri icin beklenen karar cikti",
+      "url": "https://www.sabah.com.tr/trend/galeri/magazin/munir-ozkulun-kizi-guner-ozkuldan-hukuk-zaferi-usta-sanatcinin-filmleri-icin-beklenen-karar-cikti",
+      "source": "sabah.com.tr",
       "source_role": "publisher",
-      "source_domain": "habergundemim.com",
+      "source_domain": "sabah.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.574608+00:00",
+      "collected_at": "2026-12-06T10:01:41.602492+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/munir-ozkulun-kizi-guner-ozkul-telif-davasini-kazandi-43403194",
+          "title": "Münir Özkul’un kızı Güner Özkul telif davasını kazandı"
+        },
+        {
+          "source": "sabah.com.tr",
+          "source_domain": "sabah.com.tr",
+          "url": "https://www.sabah.com.tr/trend/galeri/magazin/munir-ozkulun-kizi-guner-ozkuldan-hukuk-zaferi-usta-sanatcinin-filmleri-icin-beklenen-karar-cikti",
+          "title": "Münir Özkul’un kızı Güner Özkul’dan hukuk zaferi! Usta sanatçının filmleri için beklenen karar çıktı"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr",
+        "sabah.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher",
+      "source_page_check": {
+        "reachable": true,
+        "http_status": 200,
+        "page_title": "Münir Özkul’un kızı Güner Özkul’dan hukuk zaferi! Usta sanatçının filmleri için beklenen karar çıktı - Galeri - Trend Magazin",
+        "og_title": "Münir Özkul’un kızı Güner Özkul’dan hukuk zaferi! Usta sanatçının filmleri için beklenen karar çıktı",
+        "description": "Yeşilçam'ın unutulmaz oyuncularından Münir Özkul, rol aldığı sayısız filmle Türk sinemasında iz bırakan isimler arasında yer aldı. Son olarak usta sanatçının filmlerinin izinsiz kullanıldığı iddiası üzerine kızı Güner Özkul, hak sahipliğine ilişkin...",
+        "error": null
+      },
+      "independent_source_matches": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "title": "Münir Özkul’un kızı Güner Özkul telif davasını kazandı",
+          "summary": "",
+          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/munir-ozkulun-kizi-guner-ozkul-telif-davasini-kazandi-43403194",
+          "match_score": 0.45,
+          "shared_keywords": [
+            "guner",
+            "munir",
+            "ozkul"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        }
+      ],
+      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
+    },
+    {
+      "title": "Errol Musk geçici iskemik atak sonrası yoğun bakımda",
+      "normalized_title": "errol musk gecici iskemik atak sonrasi yogun bakimda",
+      "url": "https://www.egealternatif.com/haber/errol-musk-gecici-iskemik-atak-sonrasi-yogun-bakimda_105141/",
+      "source": "egealternatif.com",
+      "source_role": "publisher",
+      "source_domain": "egealternatif.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-06T10:01:41.603193+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -26,14 +96,14 @@
           "title": "Elon Musk’ın babası Errol Musk yoğun bakımda"
         },
         {
-          "source": "habergundemim.com",
-          "source_domain": "habergundemim.com",
-          "url": "https://www.habergundemim.com/elon-muskin-babasi-errol-musk-yogun-bakimda-gelisme-1796502776-6694768",
-          "title": "Elon Musk’ın babası Errol Musk yoğun bakımda; gelişme"
+          "source": "egealternatif.com",
+          "source_domain": "egealternatif.com",
+          "url": "https://www.egealternatif.com/haber/errol-musk-gecici-iskemik-atak-sonrasi-yogun-bakimda_105141/",
+          "title": "Errol Musk geçici iskemik atak sonrası yoğun bakımda"
         }
       ],
       "publisher_domains": [
-        "habergundemim.com",
+        "egealternatif.com",
         "sozcu.com.tr"
       ],
       "publisher_count": 2,
@@ -50,9 +120,9 @@
       "source_page_check": {
         "reachable": true,
         "http_status": 200,
-        "page_title": "Elon Musk’ın babası Errol Musk yoğun bakımda; gelişme - Haber Gündemim",
-        "og_title": "Elon Musk’ın babası Errol Musk yoğun bakımda; gelişme - Haber Gündemim",
-        "description": "Elon Musk’ın babası Errol Musk yoğun bakımda. HABERGÜNDEMİM haber merkezimiz gelişmeyi takip ediyor ve konuyla ilgili yeni bilgiler geldikçe güncelleme yapılacaktır.",
+        "page_title": "Errol Musk geçici iskemik atak sonrası yoğun bakımda",
+        "og_title": "Errol Musk geçici iskemik atak sonrası yoğun bakımda",
+        "description": "Errol Musk, Roma’da geçici iskemik atak geçirmesinin ardından yoğun bakımda tedavi görüyor. Doktorların 48 ila 72 saat gözlem altında tutacağı Musk’ın hastanede kalması planlanıyor.",
         "error": null
       },
       "independent_source_matches": [
@@ -62,11 +132,9 @@
           "title": "Elon Musk’ın babası Errol Musk yoğun bakımda",
           "summary": "",
           "url": "https://www.sozcu.com.tr/elon-musk-in-babasi-errol-musk-yogun-bakimda-p387041",
-          "match_score": 0.88,
+          "match_score": 0.55,
           "shared_keywords": [
-            "babas",
             "bak",
-            "elon",
             "errol",
             "mda",
             "musk",
@@ -79,36 +147,36 @@
       "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
     },
     {
-      "title": "Leonardo DiCaprio da Desteklemişti: Dünyanın En Büyük Hayvan Köprüsü Açıldı",
-      "normalized_title": "leonardo dicaprio da desteklemisti dunyanin en buyuk hayvan koprusu acildi",
-      "url": "https://onedio.com/haber/leonardo-dicaprio-da-desteklemisti-dunyanin-en-buyuk-hayvan-koprusu-acildi-1400245",
-      "source": "onedio.com",
+      "title": "Elon Musk'ın babası Errol Musk, Roma'da yoğun bakıma alındı",
+      "normalized_title": "elon musk in babasi errol musk roma da yogun bakima alindi",
+      "url": "https://www.haberler.com/dunya/elon-muskin-babasi-errol-musk-romada-yogun-bakima-20495162-haberi/",
+      "source": "haberler.com",
       "source_role": "publisher",
-      "source_domain": "onedio.com",
+      "source_domain": "haberler.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.575345+00:00",
+      "collected_at": "2026-12-06T10:01:41.603240+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "tr.euronews.com",
-          "source_domain": "tr.euronews.com",
-          "url": "https://tr.euronews.com/2026/12/04/leonardo-dicaprio-da-destekledi-dunyanin-en-buyuk-yaban-hayati-koprusu-acildi",
-          "title": "Dünyanın en büyük yaban hayatı köprüsü Kaliforniya’da açıldı"
+          "source": "bloomberght.com",
+          "source_domain": "bloomberght.com",
+          "url": "https://www.bloomberght.com/musk-in-babasi-roma-da-hastaneye-kaldirildi-3796708",
+          "title": "Musk'ın babası Roma'da hastaneye kaldırıldı"
         },
         {
-          "source": "onedio.com",
-          "source_domain": "onedio.com",
-          "url": "https://onedio.com/haber/leonardo-dicaprio-da-desteklemisti-dunyanin-en-buyuk-hayvan-koprusu-acildi-1400245",
-          "title": "Leonardo DiCaprio da Desteklemişti: Dünyanın En Büyük Hayvan Köprüsü Açıldı"
+          "source": "haberler.com",
+          "source_domain": "haberler.com",
+          "url": "https://www.haberler.com/dunya/elon-muskin-babasi-errol-musk-romada-yogun-bakima-20495162-haberi/",
+          "title": "Elon Musk'ın babası Errol Musk, Roma'da yoğun bakıma alındı"
         }
       ],
       "publisher_domains": [
-        "onedio.com",
-        "tr.euronews.com"
+        "bloomberght.com",
+        "haberler.com"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -124,96 +192,23 @@
       "source_page_check": {
         "reachable": true,
         "http_status": 200,
-        "page_title": "Dünyanın En Büyük Hayvan Köprüsü Açıldı - Onedio",
-        "og_title": "Leonardo DiCaprio da Desteklemişti: Dünyanın En Büyük Hayvan Köprüsü Açıldı",
-        "description": "Kaliforniya'da 114 milyon dolara yapılan dünyanın en büyük yaban hayatı geçidi açıldı. Hayvanlar açılıştan önce köprüyü kullanmaya başladı. Detaylar Onedio'da!",
+        "page_title": "Elon Musk'ın babası Errol Musk, Roma'da yoğun bakıma alındı - Haberler",
+        "og_title": "Elon Musk'ın babası Errol Musk, Roma'da yoğun bakıma alındı",
+        "description": "Dünyanın en zengin iş insanlarından Elon Musk'ın 80 yaşındaki babası Errol Graham Musk, İtalya'nın başkenti Roma'da fenalaşarak hastaneye kaldırıldı.",
         "error": null
       },
       "independent_source_matches": [
         {
-          "source": "tr.euronews.com",
-          "source_domain": "tr.euronews.com",
-          "title": "Dünyanın en büyük yaban hayatı köprüsü Kaliforniya’da açıldı",
+          "source": "bloomberght.com",
+          "source_domain": "bloomberght.com",
+          "title": "Musk'ın babası Roma'da hastaneye kaldırıldı",
           "summary": "",
-          "url": "https://tr.euronews.com/2026/12/04/leonardo-dicaprio-da-destekledi-dunyanin-en-buyuk-yaban-hayati-koprusu-acildi",
-          "match_score": 0.47,
+          "url": "https://www.bloomberght.com/musk-in-babasi-roma-da-hastaneye-kaldirildi-3796708",
+          "match_score": 0.5,
           "shared_keywords": [
-            "buyuk",
-            "dunyan",
-            "koprusu"
-          ],
-          "match_basis": "title_and_context",
-          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
-        }
-      ],
-      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
-    },
-    {
-      "title": "Adana'da \"2 Aile Arasında\" filminin seyircili galası yapıldı",
-      "normalized_title": "adana da 2 aile arasinda filminin seyircili galasi yapildi",
-      "url": "https://yerel-haberler.haberturk.com/adana-haberleri/adanada-2-aile-arasinda-filminin-seyircili-galasi-yapildi-119541850",
-      "source": "yerel-haberler.haberturk.com",
-      "source_role": "publisher",
-      "source_domain": "yerel-haberler.haberturk.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.576942+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "aa.com.tr",
-          "source_domain": "aa.com.tr",
-          "url": "https://www.aa.com.tr/tr/kultur/2-aile-arasinda-filminin-ankara-galasi-yapildi/4149173",
-          "title": "\"2 Aile Arasında\" filminin Ankara galası yapıldı"
-        },
-        {
-          "source": "yerel-haberler.haberturk.com",
-          "source_domain": "yerel-haberler.haberturk.com",
-          "url": "https://yerel-haberler.haberturk.com/adana-haberleri/adanada-2-aile-arasinda-filminin-seyircili-galasi-yapildi-119541850",
-          "title": "Adana'da \"2 Aile Arasında\" filminin seyircili galası yapıldı"
-        }
-      ],
-      "publisher_domains": [
-        "aa.com.tr",
-        "yerel-haberler.haberturk.com"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher",
-      "source_page_check": {
-        "reachable": false,
-        "http_status": null,
-        "page_title": "",
-        "og_title": "",
-        "description": "",
-        "error": "<urlopen error timed out>"
-      },
-      "independent_source_matches": [
-        {
-          "source": "aa.com.tr",
-          "source_domain": "aa.com.tr",
-          "title": "\"2 Aile Arasında\" filminin Ankara galası yapıldı",
-          "summary": "",
-          "url": "https://www.aa.com.tr/tr/kultur/2-aile-arasinda-filminin-ankara-galasi-yapildi/4149173",
-          "match_score": 0.67,
-          "shared_keywords": [
-            "aile",
-            "aras",
-            "filminin",
-            "galas",
-            "nda",
-            "yap"
+            "babas",
+            "musk",
+            "roma"
           ],
           "match_basis": "title_and_context",
           "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"

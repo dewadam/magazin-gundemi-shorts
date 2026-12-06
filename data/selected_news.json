@@ -1,23 +1,67 @@
 {
-  "generated_at": "2026-12-05T20:49:58.382583+00:00",
-  "candidate_count": 82,
-  "event_group_count": 49,
-  "multi_publisher_event_count": 10,
+  "generated_at": "2026-12-06T10:02:15.748484+00:00",
+  "candidate_count": 90,
+  "event_group_count": 40,
+  "multi_publisher_event_count": 8,
   "selection_count": 3,
   "target_count": 3,
   "note": "Trend score is a heuristic proxy based on distinct publisher coverage, discovery-feed repetition and recency; it is not a measured view/share count. Selected items still require verification and visual-rights review.",
   "items": [
     {
-      "title": "Elon Musk’ın babası Errol Musk yoğun bakımda; gelişme",
-      "normalized_title": "elon musk in babasi errol musk yogun bakimda gelisme",
-      "url": "https://www.habergundemim.com/elon-muskin-babasi-errol-musk-yogun-bakimda-gelisme-1796502776-6694768",
-      "source": "habergundemim.com",
+      "title": "Münir Özkul’un kızı Güner Özkul’dan hukuk zaferi! Usta sanatçının filmleri için beklenen karar çıktı",
+      "normalized_title": "munir ozkul un kizi guner ozkul dan hukuk zaferi usta sanatcinin filmleri icin beklenen karar cikti",
+      "url": "https://www.sabah.com.tr/trend/galeri/magazin/munir-ozkulun-kizi-guner-ozkuldan-hukuk-zaferi-usta-sanatcinin-filmleri-icin-beklenen-karar-cikti",
+      "source": "sabah.com.tr",
       "source_role": "publisher",
-      "source_domain": "habergundemim.com",
+      "source_domain": "sabah.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.574608+00:00",
+      "collected_at": "2026-12-06T10:01:41.602492+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/munir-ozkulun-kizi-guner-ozkul-telif-davasini-kazandi-43403194",
+          "title": "Münir Özkul’un kızı Güner Özkul telif davasını kazandı"
+        },
+        {
+          "source": "sabah.com.tr",
+          "source_domain": "sabah.com.tr",
+          "url": "https://www.sabah.com.tr/trend/galeri/magazin/munir-ozkulun-kizi-guner-ozkuldan-hukuk-zaferi-usta-sanatcinin-filmleri-icin-beklenen-karar-cikti",
+          "title": "Münir Özkul’un kızı Güner Özkul’dan hukuk zaferi! Usta sanatçının filmleri için beklenen karar çıktı"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr",
+        "sabah.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Errol Musk geçici iskemik atak sonrası yoğun bakımda",
+      "normalized_title": "errol musk gecici iskemik atak sonrasi yogun bakimda",
+      "url": "https://www.egealternatif.com/haber/errol-musk-gecici-iskemik-atak-sonrasi-yogun-bakimda_105141/",
+      "source": "egealternatif.com",
+      "source_role": "publisher",
+      "source_domain": "egealternatif.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-06T10:01:41.603193+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -29,14 +73,14 @@
           "title": "Elon Musk’ın babası Errol Musk yoğun bakımda"
         },
         {
-          "source": "habergundemim.com",
-          "source_domain": "habergundemim.com",
-          "url": "https://www.habergundemim.com/elon-muskin-babasi-errol-musk-yogun-bakimda-gelisme-1796502776-6694768",
-          "title": "Elon Musk’ın babası Errol Musk yoğun bakımda; gelişme"
+          "source": "egealternatif.com",
+          "source_domain": "egealternatif.com",
+          "url": "https://www.egealternatif.com/haber/errol-musk-gecici-iskemik-atak-sonrasi-yogun-bakimda_105141/",
+          "title": "Errol Musk geçici iskemik atak sonrası yoğun bakımda"
         }
       ],
       "publisher_domains": [
-        "habergundemim.com",
+        "egealternatif.com",
         "sozcu.com.tr"
       ],
       "publisher_count": 2,
@@ -52,80 +96,36 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Leonardo DiCaprio da Desteklemişti: Dünyanın En Büyük Hayvan Köprüsü Açıldı",
-      "normalized_title": "leonardo dicaprio da desteklemisti dunyanin en buyuk hayvan koprusu acildi",
-      "url": "https://onedio.com/haber/leonardo-dicaprio-da-desteklemisti-dunyanin-en-buyuk-hayvan-koprusu-acildi-1400245",
-      "source": "onedio.com",
+      "title": "Elon Musk'ın babası Errol Musk, Roma'da yoğun bakıma alındı",
+      "normalized_title": "elon musk in babasi errol musk roma da yogun bakima alindi",
+      "url": "https://www.haberler.com/dunya/elon-muskin-babasi-errol-musk-romada-yogun-bakima-20495162-haberi/",
+      "source": "haberler.com",
       "source_role": "publisher",
-      "source_domain": "onedio.com",
+      "source_domain": "haberler.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.575345+00:00",
+      "collected_at": "2026-12-06T10:01:41.603240+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "tr.euronews.com",
-          "source_domain": "tr.euronews.com",
-          "url": "https://tr.euronews.com/2026/12/04/leonardo-dicaprio-da-destekledi-dunyanin-en-buyuk-yaban-hayati-koprusu-acildi",
-          "title": "Dünyanın en büyük yaban hayatı köprüsü Kaliforniya’da açıldı"
+          "source": "bloomberght.com",
+          "source_domain": "bloomberght.com",
+          "url": "https://www.bloomberght.com/musk-in-babasi-roma-da-hastaneye-kaldirildi-3796708",
+          "title": "Musk'ın babası Roma'da hastaneye kaldırıldı"
         },
         {
-          "source": "onedio.com",
-          "source_domain": "onedio.com",
-          "url": "https://onedio.com/haber/leonardo-dicaprio-da-desteklemisti-dunyanin-en-buyuk-hayvan-koprusu-acildi-1400245",
-          "title": "Leonardo DiCaprio da Desteklemişti: Dünyanın En Büyük Hayvan Köprüsü Açıldı"
+          "source": "haberler.com",
+          "source_domain": "haberler.com",
+          "url": "https://www.haberler.com/dunya/elon-muskin-babasi-errol-musk-romada-yogun-bakima-20495162-haberi/",
+          "title": "Elon Musk'ın babası Errol Musk, Roma'da yoğun bakıma alındı"
         }
       ],
       "publisher_domains": [
-        "onedio.com",
-        "tr.euronews.com"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Adana'da \"2 Aile Arasında\" filminin seyircili galası yapıldı",
-      "normalized_title": "adana da 2 aile arasinda filminin seyircili galasi yapildi",
-      "url": "https://yerel-haberler.haberturk.com/adana-haberleri/adanada-2-aile-arasinda-filminin-seyircili-galasi-yapildi-119541850",
-      "source": "yerel-haberler.haberturk.com",
-      "source_role": "publisher",
-      "source_domain": "yerel-haberler.haberturk.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.576942+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "aa.com.tr",
-          "source_domain": "aa.com.tr",
-          "url": "https://www.aa.com.tr/tr/kultur/2-aile-arasinda-filminin-ankara-galasi-yapildi/4149173",
-          "title": "\"2 Aile Arasında\" filminin Ankara galası yapıldı"
-        },
-        {
-          "source": "yerel-haberler.haberturk.com",
-          "source_domain": "yerel-haberler.haberturk.com",
-          "url": "https://yerel-haberler.haberturk.com/adana-haberleri/adanada-2-aile-arasinda-filminin-seyircili-galasi-yapildi-119541850",
-          "title": "Adana'da \"2 Aile Arasında\" filminin seyircili galası yapıldı"
-        }
-      ],
-      "publisher_domains": [
-        "aa.com.tr",
-        "yerel-haberler.haberturk.com"
+        "bloomberght.com",
+        "haberler.com"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -151,7 +151,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.575585+00:00",
+      "collected_at": "2026-12-06T10:01:41.603950+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -167,42 +167,79 @@
           "source_domain": "tr724.com",
           "url": "https://www.tr724.com/ev-hapsindeki-levent-uzumcuden-sanat-dunyasina-sitem-ne-sohretiniz-ne-paraniz-ne-de-sessizliginiz-sizi-kurtaracak/",
           "title": "Ev hapsindeki Levent Üzümcü'den sanat dünyasına sitem: Ne şöhretiniz ne de sessizliğiniz sizi kurtaracak"
-        },
-        {
-          "source": "yenicaggazetesi.com",
-          "source_domain": "yenicaggazetesi.com",
-          "url": "https://www.yenicaggazetesi.com/levent-uzumcuden-sanat-camiasina-sitem-ne-sohretiniz-ne-paraniz-sizi-kurtaracak-1095796h.htm",
-          "title": "Levent Üzümcü’den sanat camiasına sitem: Ne şöhretiniz ne paranız sizi kurtaracak"
         }
       ],
       "publisher_domains": [
         "t24.com.tr",
-        "tr724.com",
-        "yenicaggazetesi.com"
+        "tr724.com"
       ],
-      "publisher_count": 3,
-      "direct_article_count": 3,
+      "publisher_count": 2,
+      "direct_article_count": 2,
       "event_member_count": 3,
-      "discovery_item_count": 0,
+      "discovery_item_count": 1,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 30.0,
+      "popularity_score": 20.5,
       "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Elon Musk’ın babası Errol Musk yoğun bakımda; gelişme",
-      "normalized_title": "elon musk in babasi errol musk yogun bakimda gelisme",
-      "url": "https://www.habergundemim.com/elon-muskin-babasi-errol-musk-yogun-bakimda-gelisme-1796502776-6694768",
-      "source": "habergundemim.com",
+      "title": "Münir Özkul’un kızı Güner Özkul’dan hukuk zaferi! Usta sanatçının filmleri için beklenen karar çıktı",
+      "normalized_title": "munir ozkul un kizi guner ozkul dan hukuk zaferi usta sanatcinin filmleri icin beklenen karar cikti",
+      "url": "https://www.sabah.com.tr/trend/galeri/magazin/munir-ozkulun-kizi-guner-ozkuldan-hukuk-zaferi-usta-sanatcinin-filmleri-icin-beklenen-karar-cikti",
+      "source": "sabah.com.tr",
       "source_role": "publisher",
-      "source_domain": "habergundemim.com",
+      "source_domain": "sabah.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.574608+00:00",
+      "collected_at": "2026-12-06T10:01:41.602492+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/munir-ozkulun-kizi-guner-ozkul-telif-davasini-kazandi-43403194",
+          "title": "Münir Özkul’un kızı Güner Özkul telif davasını kazandı"
+        },
+        {
+          "source": "sabah.com.tr",
+          "source_domain": "sabah.com.tr",
+          "url": "https://www.sabah.com.tr/trend/galeri/magazin/munir-ozkulun-kizi-guner-ozkuldan-hukuk-zaferi-usta-sanatcinin-filmleri-icin-beklenen-karar-cikti",
+          "title": "Münir Özkul’un kızı Güner Özkul’dan hukuk zaferi! Usta sanatçının filmleri için beklenen karar çıktı"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr",
+        "sabah.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Errol Musk geçici iskemik atak sonrası yoğun bakımda",
+      "normalized_title": "errol musk gecici iskemik atak sonrasi yogun bakimda",
+      "url": "https://www.egealternatif.com/haber/errol-musk-gecici-iskemik-atak-sonrasi-yogun-bakimda_105141/",
+      "source": "egealternatif.com",
+      "source_role": "publisher",
+      "source_domain": "egealternatif.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-06T10:01:41.603193+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -214,14 +251,14 @@
           "title": "Elon Musk’ın babası Errol Musk yoğun bakımda"
         },
         {
-          "source": "habergundemim.com",
-          "source_domain": "habergundemim.com",
-          "url": "https://www.habergundemim.com/elon-muskin-babasi-errol-musk-yogun-bakimda-gelisme-1796502776-6694768",
-          "title": "Elon Musk’ın babası Errol Musk yoğun bakımda; gelişme"
+          "source": "egealternatif.com",
+          "source_domain": "egealternatif.com",
+          "url": "https://www.egealternatif.com/haber/errol-musk-gecici-iskemik-atak-sonrasi-yogun-bakimda_105141/",
+          "title": "Errol Musk geçici iskemik atak sonrası yoğun bakımda"
         }
       ],
       "publisher_domains": [
-        "habergundemim.com",
+        "egealternatif.com",
         "sozcu.com.tr"
       ],
       "publisher_count": 2,
@@ -237,16 +274,16 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Elon Musk'ın babası Errol Musk Roma'da yoğun bakıma kaldırıldı! Hastaneden ilk açıklama",
-      "normalized_title": "elon musk in babasi errol musk roma da yogun bakima kaldirildi hastaneden ilk aciklama",
-      "url": "https://www.gazeteburdur.com.tr/haber/elon-musk-in-babasi-errol-musk-roma-da-yogun-bakima-kaldirildi-hastaneden-ilk-aciklama",
-      "source": "gazeteburdur.com.tr",
+      "title": "Elon Musk'ın babası Errol Musk, Roma'da yoğun bakıma alındı",
+      "normalized_title": "elon musk in babasi errol musk roma da yogun bakima alindi",
+      "url": "https://www.haberler.com/dunya/elon-muskin-babasi-errol-musk-romada-yogun-bakima-20495162-haberi/",
+      "source": "haberler.com",
       "source_role": "publisher",
-      "source_domain": "gazeteburdur.com.tr",
+      "source_domain": "haberler.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.574712+00:00",
+      "collected_at": "2026-12-06T10:01:41.603240+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -258,15 +295,15 @@
           "title": "Musk'ın babası Roma'da hastaneye kaldırıldı"
         },
         {
-          "source": "gazeteburdur.com.tr",
-          "source_domain": "gazeteburdur.com.tr",
-          "url": "https://www.gazeteburdur.com.tr/haber/elon-musk-in-babasi-errol-musk-roma-da-yogun-bakima-kaldirildi-hastaneden-ilk-aciklama",
-          "title": "Elon Musk'ın babası Errol Musk Roma'da yoğun bakıma kaldırıldı! Hastaneden ilk açıklama"
+          "source": "haberler.com",
+          "source_domain": "haberler.com",
+          "url": "https://www.haberler.com/dunya/elon-muskin-babasi-errol-musk-romada-yogun-bakima-20495162-haberi/",
+          "title": "Elon Musk'ın babası Errol Musk, Roma'da yoğun bakıma alındı"
         }
       ],
       "publisher_domains": [
         "bloomberght.com",
-        "gazeteburdur.com.tr"
+        "haberler.com"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -290,7 +327,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.575345+00:00",
+      "collected_at": "2026-12-06T10:01:41.603562+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -334,7 +371,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.575912+00:00",
+      "collected_at": "2026-12-06T10:01:41.604353+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -378,7 +415,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.576559+00:00",
+      "collected_at": "2026-12-06T10:01:41.604919+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -422,7 +459,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.576632+00:00",
+      "collected_at": "2026-12-06T10:01:41.605008+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -457,161 +494,29 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Adana'da \"2 Aile Arasında\" filminin seyircili galası yapıldı",
-      "normalized_title": "adana da 2 aile arasinda filminin seyircili galasi yapildi",
-      "url": "https://yerel-haberler.haberturk.com/adana-haberleri/adanada-2-aile-arasinda-filminin-seyircili-galasi-yapildi-119541850",
-      "source": "yerel-haberler.haberturk.com",
+      "title": "İrem Derici taburcu oldu",
+      "normalized_title": "irem derici taburcu oldu",
+      "url": "https://www.haberturk.com/magazin/irem-derici-taburcu-oldu-3932643",
+      "source": "haberturk.com",
       "source_role": "publisher",
-      "source_domain": "yerel-haberler.haberturk.com",
+      "source_domain": "haberturk.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.576942+00:00",
+      "collected_at": "2026-12-06T10:01:41.603320+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
-        {
-          "source": "aa.com.tr",
-          "source_domain": "aa.com.tr",
-          "url": "https://www.aa.com.tr/tr/kultur/2-aile-arasinda-filminin-ankara-galasi-yapildi/4149173",
-          "title": "\"2 Aile Arasında\" filminin Ankara galası yapıldı"
-        },
-        {
-          "source": "yerel-haberler.haberturk.com",
-          "source_domain": "yerel-haberler.haberturk.com",
-          "url": "https://yerel-haberler.haberturk.com/adana-haberleri/adanada-2-aile-arasinda-filminin-seyircili-galasi-yapildi-119541850",
-          "title": "Adana'da \"2 Aile Arasında\" filminin seyircili galası yapıldı"
-        }
-      ],
-      "publisher_domains": [
-        "aa.com.tr",
-        "yerel-haberler.haberturk.com"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Emel Sayın'dan Ankara'da Unutulmaz Gece: 3.100 Kişi Tek Yürek Oldu!",
-      "normalized_title": "emel sayin dan ankara da unutulmaz gece 3 100 kisi tek yurek oldu",
-      "url": "https://www.gecce.com.tr/haber/emel-sayindan-ankarada-unutulmaz-gece-3100-kisi-tek-yurek-oldu-334298.html",
-      "source": "gecce.com.tr",
-      "source_role": "publisher",
-      "source_domain": "gecce.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.577181+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "gecce.com.tr",
-          "source_domain": "gecce.com.tr",
-          "url": "https://www.gecce.com.tr/haber/emel-sayindan-ankarada-unutulmaz-gece-3100-kisi-tek-yurek-oldu-334298.html",
-          "title": "Emel Sayın'dan Ankara'da Unutulmaz Gece: 3.100 Kişi Tek Yürek Oldu!"
-        },
-        {
-          "source": "baskentgazete.com.tr",
-          "source_domain": "baskentgazete.com.tr",
-          "url": "https://www.baskentgazete.com.tr/emel-sayin-ankarayi-costurdu",
-          "title": "Emel Sayın Ankara’yı coşturdu"
-        }
-      ],
-      "publisher_domains": [
-        "baskentgazete.com.tr",
-        "gecce.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Ecem Erkek hayatının dönüm noktasını açıkladı: 'Kendime doğum günü hediyesi aldım'",
-      "normalized_title": "ecem erkek hayatinin donum noktasini acikladi kendime dogum gunu hediyesi aldim",
-      "url": "https://www.cumhuriyet.com.tr/magazin/ecem-erkek-hayatinin-donum-noktasini-acikladi-kendime-dogum-gunu-hediyesi-aldim-2562133",
-      "source": "cumhuriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.577324+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/magazin/ecem-erkek-hayatinin-donum-noktasini-acikladi-kendime-dogum-gunu-hediyesi-aldim-2562133",
-          "title": "Ecem Erkek hayatının dönüm noktasını açıkladı: 'Kendime doğum günü hediyesi aldım'"
-        },
         {
           "source": "haberturk.com",
           "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/foto/ecem-erkek-asik-olursam-ayarim-bozulur-diye-cok-korkuyorum-3932492",
-          "title": "Ecem Erkek: Kendime doğum günü hediyesi olarak terapi aldım"
+          "url": "https://www.haberturk.com/magazin/irem-derici-taburcu-oldu-3932643",
+          "title": "İrem Derici taburcu oldu"
         }
       ],
       "publisher_domains": [
-        "cumhuriyet.com.tr",
         "haberturk.com"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Monica Bellucci'den “Bond kızı” açıklaması",
-      "normalized_title": "monica bellucci den bond kizi aciklamasi",
-      "url": "https://t24.com.tr/magazin/monica-bellucci-50-yasinda-bond-kadini-olmak-hollywooddaki-yas-ayrimciliginin-ustesinden-gelmeme-yardimci-oldu,1362285",
-      "source": "t24.com.tr",
-      "source_role": "publisher",
-      "source_domain": "t24.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.577938+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "t24.com.tr",
-          "source_domain": "t24.com.tr",
-          "url": "https://t24.com.tr/magazin/monica-bellucci-50-yasinda-bond-kadini-olmak-hollywooddaki-yas-ayrimciliginin-ustesinden-gelmeme-yardimci-oldu,1362285",
-          "title": "Monica Bellucci'den “Bond kızı” açıklaması"
-        }
-      ],
-      "publisher_domains": [
-        "t24.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -626,16 +531,16 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Ünlü müzik grubundan Aydın'da Keşkekçi Hülya'ya sürpriz ziyaret",
-      "normalized_title": "unlu muzik grubundan aydin da keskekci hulya ya surpriz ziyaret",
-      "url": "https://www.aydindenge.com.tr/efeler/05/12/2026/unlu-muzik-grubundan-aydinda-keskekci-hulyaya-surpriz-ziyaret",
+      "title": "Foto Galeri (2) - Ünlü müzik grubundan Aydın'da Keşkekçi Hülya'ya sürpriz ziyaret",
+      "normalized_title": "foto galeri 2 unlu muzik grubundan aydin da keskekci hulya ya surpriz ziyaret",
+      "url": "https://www.aydindenge.com.tr/efeler/05/12/2026/unlu-muzik-grubundan-aydinda-keskekci-hulyaya-surpriz-ziyaret/galeri/2",
       "source": "aydindenge.com.tr",
       "source_role": "publisher",
       "source_domain": "aydindenge.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.574797+00:00",
+      "collected_at": "2026-12-06T10:01:41.603709+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -651,41 +556,115 @@
         "aydindenge.com.tr"
       ],
       "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
+      "direct_article_count": 2,
+      "event_member_count": 2,
       "discovery_item_count": 0,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 10.0,
+      "popularity_score": 10.5,
       "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Eteğimde birikenler: Gişe çarpışmaları ve sinemanın hâli - Tuğçe Madayanti Şen yazdı",
-      "normalized_title": "etegimde birikenler gise carpismalari ve sinemanin hali tugce madayanti sen yazdi",
-      "url": "https://www.birgun.net/makale/etegimde-birikenler-gise-carpismalari-ve-sinemanin-hali-750188",
-      "source": "birgun.net",
+      "title": "Ünlü rock grubu Aydın'da Keşkekçi Hülya'nın konuğu oldu",
+      "normalized_title": "unlu rock grubu aydin da keskekci hulya nin konugu oldu",
+      "url": "https://www.sesgazetesi.com.tr/unlu-rock-grubu-aydinda-keskekci-hulyanin-konugu-oldu",
+      "source": "sesgazetesi.com.tr",
       "source_role": "publisher",
-      "source_domain": "birgun.net",
+      "source_domain": "sesgazetesi.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.574887+00:00",
+      "collected_at": "2026-12-06T10:01:41.603786+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "birgun.net",
-          "source_domain": "birgun.net",
-          "url": "https://www.birgun.net/makale/etegimde-birikenler-gise-carpismalari-ve-sinemanin-hali-750188",
-          "title": "Eteğimde birikenler: Gişe çarpışmaları ve sinemanın hâli - Tuğçe Madayanti Şen yazdı"
+          "source": "sesgazetesi.com.tr",
+          "source_domain": "sesgazetesi.com.tr",
+          "url": "https://www.sesgazetesi.com.tr/unlu-rock-grubu-aydinda-keskekci-hulyanin-konugu-oldu",
+          "title": "Ünlü rock grubu Aydın'da Keşkekçi Hülya'nın konuğu oldu"
         }
       ],
       "publisher_domains": [
-        "birgun.net"
+        "sesgazetesi.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 2,
+      "discovery_item_count": 1,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.5,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "\"2 Aile Arasında\" filminin Ankara galası yapıldı",
+      "normalized_title": "2 aile arasinda filminin ankara galasi yapildi",
+      "url": "https://www.aa.com.tr/tr/kultur/2-aile-arasinda-filminin-ankara-galasi-yapildi/4149173",
+      "source": "aa.com.tr",
+      "source_role": "publisher",
+      "source_domain": "aa.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-06T10:01:41.605484+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "aa.com.tr",
+          "source_domain": "aa.com.tr",
+          "url": "https://www.aa.com.tr/tr/kultur/2-aile-arasinda-filminin-ankara-galasi-yapildi/4149173",
+          "title": "\"2 Aile Arasında\" filminin Ankara galası yapıldı"
+        }
+      ],
+      "publisher_domains": [
+        "aa.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 2,
+      "discovery_item_count": 1,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.5,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Münir Özkul'un 3 filmi için mahkemeden kararı! Davayı kızı açmıştı",
+      "normalized_title": "munir ozkul un 3 filmi icin mahkemeden karari davayi kizi acmisti",
+      "url": "https://www.haberler.com/haberler/mahmut-hoca-munir-ozkulun-3-filmi-icin-mahkeme-20495915-haberi/",
+      "source": "haberler.com",
+      "source_role": "publisher",
+      "source_domain": "haberler.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-06T10:01:41.602557+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "haberler.com",
+          "source_domain": "haberler.com",
+          "url": "https://www.haberler.com/haberler/mahmut-hoca-munir-ozkulun-3-filmi-icin-mahkeme-20495915-haberi/",
+          "title": "Münir Özkul'un 3 filmi için mahkemeden kararı! Davayı kızı açmıştı"
+        }
+      ],
+      "publisher_domains": [
+        "haberler.com"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -700,53 +679,16 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Dune: Part Three LA galası: kırmızı halıda en iyi ve en kötü stiller",
-      "normalized_title": "dune part three la galasi kirmizi halida en iyi ve en kotu stiller",
-      "url": "https://tr.euronews.com/2026/12/04/dune-part-three-la-galasi-kirmizi-halida-en-iyi-ve-en-kotu-stiller",
-      "source": "tr.euronews.com",
-      "source_role": "publisher",
-      "source_domain": "tr.euronews.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.574977+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "tr.euronews.com",
-          "source_domain": "tr.euronews.com",
-          "url": "https://tr.euronews.com/2026/12/04/dune-part-three-la-galasi-kirmizi-halida-en-iyi-ve-en-kotu-stiller",
-          "title": "Dune: Part Three LA galası: kırmızı halıda en iyi ve en kötü stiller"
-        }
-      ],
-      "publisher_domains": [
-        "tr.euronews.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Eski eşler galada buluştu… Her şey çocukları için: Bir annesiyle bir babasıyla poz verdi",
-      "normalized_title": "eski esler galada bulustu her sey cocuklari icin bir annesiyle bir babasiyla poz verdi",
-      "url": "https://www.hurriyet.com.tr/kelebek/magazin/eski-esler-galada-bulustu-her-sey-cocuklar-icin-bir-annesiyle-bir-babasiyla-poz-verdi-43400217",
+      "title": "Ünlü şarkıcı düğün videosunu satıp bir milyon dolar kazanacak",
+      "normalized_title": "unlu sarkici dugun videosunu satip bir milyon dolar kazanacak",
+      "url": "https://www.hurriyet.com.tr/kelebek/magazin/unlu-sarkici-dugun-videosunu-satip-bir-milyon-dolar-kazanacak-43403201",
       "source": "hurriyet.com.tr",
       "source_role": "publisher",
       "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.575080+00:00",
+      "collected_at": "2026-12-06T10:01:41.602690+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -754,8 +696,8 @@
         {
           "source": "hurriyet.com.tr",
           "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/magazin/eski-esler-galada-bulustu-her-sey-cocuklar-icin-bir-annesiyle-bir-babasiyla-poz-verdi-43400217",
-          "title": "Eski eşler galada buluştu… Her şey çocukları için: Bir annesiyle bir babasıyla poz verdi"
+          "url": "https://www.hurriyet.com.tr/kelebek/magazin/unlu-sarkici-dugun-videosunu-satip-bir-milyon-dolar-kazanacak-43403201",
+          "title": "Ünlü şarkıcı düğün videosunu satıp bir milyon dolar kazanacak"
         }
       ],
       "publisher_domains": [
@@ -774,29 +716,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Dune: Çöl Gezegeni Bölüm Üç'e ilk tepkiler. \"Unutulmaz bir başyapıt\"",
-      "normalized_title": "dune col gezegeni bolum uc e ilk tepkiler unutulmaz bir basyapit",
-      "url": "https://www.ntv.com.tr/yasam/galeri-dune-col-gezegeni-bolum-uce-ilk-tepkiler-unutulmaz-bir-basyapit-1753787",
-      "source": "ntv.com.tr",
+      "title": "Şarkıcı Tarık Mengüç, Afrika'da su kuyusu açtırdı",
+      "normalized_title": "sarkici tarik menguc afrika da su kuyusu actirdi",
+      "url": "https://www.hurriyet.com.tr/kelebek/hayat/sarkici-tarik-menguc-afrikada-su-kuyusu-actirdi-43403321",
+      "source": "hurriyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "ntv.com.tr",
+      "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.575161+00:00",
+      "collected_at": "2026-12-06T10:01:41.602740+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/galeri-dune-col-gezegeni-bolum-uce-ilk-tepkiler-unutulmaz-bir-basyapit-1753787",
-          "title": "Dune: Çöl Gezegeni Bölüm Üç'e ilk tepkiler. \"Unutulmaz bir başyapıt\""
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/sarkici-tarik-menguc-afrikada-su-kuyusu-actirdi-43403321",
+          "title": "Şarkıcı Tarık Mengüç, Afrika'da su kuyusu açtırdı"
         }
       ],
       "publisher_domains": [
-        "ntv.com.tr"
+        "hurriyet.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -811,29 +753,177 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Otoyolun üzerine toprak ve bitkiler yerleştirdiler! Dünyanın en büyüğü diye duyurdular",
-      "normalized_title": "otoyolun uzerine toprak ve bitkiler yerlestirdiler dunyanin en buyugu diye duyurdular",
-      "url": "https://www.sabah.com.tr/trend/galeri/yasam/otoyolun-uzerine-toprak-ve-bitkiler-yerlestirdiler",
-      "source": "sabah.com.tr",
+      "title": "Daha 17’nin yıldızları Ata Yaşat ve Helin Elveren'den 'Birbirinize ne ödül verirdiniz?' sorusuna yanıt!",
+      "normalized_title": "daha 17 nin yildizlari ata yasat ve helin elveren den birbirinize ne odul verirdiniz sorusuna yanit",
+      "url": "https://www.cnnturk.com/magazin/galeri/daha-17nin-yildizlari-ata-yasat-ve-helin-elverenden-birbirinize-ne-odul-verirdiniz-sorusuna-yanit-3502200",
+      "source": "cnnturk.com",
       "source_role": "publisher",
-      "source_domain": "sabah.com.tr",
+      "source_domain": "cnnturk.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.575293+00:00",
+      "collected_at": "2026-12-06T10:01:41.602856+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "sabah.com.tr",
-          "source_domain": "sabah.com.tr",
-          "url": "https://www.sabah.com.tr/trend/galeri/yasam/otoyolun-uzerine-toprak-ve-bitkiler-yerlestirdiler",
-          "title": "Otoyolun üzerine toprak ve bitkiler yerleştirdiler! Dünyanın en büyüğü diye duyurdular"
+          "source": "cnnturk.com",
+          "source_domain": "cnnturk.com",
+          "url": "https://www.cnnturk.com/magazin/galeri/daha-17nin-yildizlari-ata-yasat-ve-helin-elverenden-birbirinize-ne-odul-verirdiniz-sorusuna-yanit-3502200",
+          "title": "Daha 17’nin yıldızları Ata Yaşat ve Helin Elveren'den 'Birbirinize ne ödül verirdiniz?' sorusuna yanıt!"
         }
       ],
       "publisher_domains": [
-        "sabah.com.tr"
+        "cnnturk.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Daha 17 ile yıldızı parladı! Helin Elveren teklifleri reddetme sebebini açıkladı",
+      "normalized_title": "daha 17 ile yildizi parladi helin elveren teklifleri reddetme sebebini acikladi",
+      "url": "https://egetelgraf.com/daha-17-ile-yildizi-parladi-helin-elveren-teklifleri-reddetme-sebebini-acikladi",
+      "source": "egetelgraf.com",
+      "source_role": "publisher",
+      "source_domain": "egetelgraf.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-06T10:01:41.602974+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "egetelgraf.com",
+          "source_domain": "egetelgraf.com",
+          "url": "https://egetelgraf.com/daha-17-ile-yildizi-parladi-helin-elveren-teklifleri-reddetme-sebebini-acikladi",
+          "title": "Daha 17 ile yıldızı parladı! Helin Elveren teklifleri reddetme sebebini açıkladı"
+        }
+      ],
+      "publisher_domains": [
+        "egetelgraf.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Arda Turan'dan eşi Aslıhan Doğan Turan'a romantik doğum günü mesajı",
+      "normalized_title": "arda turan dan esi aslihan dogan turan a romantik dogum gunu mesaji",
+      "url": "https://www.sozcu.com.tr/arda-turan-dan-esi-aslihan-dogan-turan-a-romantik-dogum-gunu-mesaji-p387090",
+      "source": "sozcu.com.tr",
+      "source_role": "publisher",
+      "source_domain": "sozcu.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-06T10:01:41.603069+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/arda-turan-dan-esi-aslihan-dogan-turan-a-romantik-dogum-gunu-mesaji-p387090",
+          "title": "Arda Turan'dan eşi Aslıhan Doğan Turan'a romantik doğum günü mesajı"
+        }
+      ],
+      "publisher_domains": [
+        "sozcu.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Epilepsi krizi geçirdiği iddia edilmişti! İrem Derici'den sevenlerine güzel haber",
+      "normalized_title": "epilepsi krizi gecirdigi iddia edilmisti irem derici den sevenlerine guzel haber",
+      "url": "https://www.ahaber.com.tr/galeri/magazin/irem-derici-hastaneden-cikti-saglik-durumunu-esprili-sozlerle-anlatti",
+      "source": "ahaber.com.tr",
+      "source_role": "publisher",
+      "source_domain": "ahaber.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-06T10:01:41.603373+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "ahaber.com.tr",
+          "source_domain": "ahaber.com.tr",
+          "url": "https://www.ahaber.com.tr/galeri/magazin/irem-derici-hastaneden-cikti-saglik-durumunu-esprili-sozlerle-anlatti",
+          "title": "Epilepsi krizi geçirdiği iddia edilmişti! İrem Derici'den sevenlerine güzel haber"
+        }
+      ],
+      "publisher_domains": [
+        "ahaber.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Gülben Ergen'den sert eleştiri",
+      "normalized_title": "gulben ergen den sert elestiri",
+      "url": "https://www.gazeteduvar.com.tr/gulben-ergenden-sert-elestiri-haber-1766841",
+      "source": "gazeteduvar.com.tr",
+      "source_role": "publisher",
+      "source_domain": "gazeteduvar.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-06T10:01:41.603409+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "gazeteduvar.com.tr",
+          "source_domain": "gazeteduvar.com.tr",
+          "url": "https://www.gazeteduvar.com.tr/gulben-ergenden-sert-elestiri-haber-1766841",
+          "title": "Gülben Ergen'den sert eleştiri"
+        }
+      ],
+      "publisher_domains": [
+        "gazeteduvar.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -857,7 +947,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.575419+00:00",
+      "collected_at": "2026-12-06T10:01:41.603610+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -894,7 +984,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.575472+00:00",
+      "collected_at": "2026-12-06T10:01:41.603835+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -922,6 +1012,80 @@
       "coverage_label": "single_publisher"
     },
     {
+      "title": "Moda Sahnesi’nin yeni oyunu Örtbas",
+      "normalized_title": "moda sahnesi nin yeni oyunu ortbas",
+      "url": "https://www.cumhuriyet.com.tr/kultur-sanat/moda-sahnesi-nin-yeni-oyunu-ortbas-2562026",
+      "source": "cumhuriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "cumhuriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-06T10:01:41.604106+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/kultur-sanat/moda-sahnesi-nin-yeni-oyunu-ortbas-2562026",
+          "title": "Moda Sahnesi’nin yeni oyunu Örtbas"
+        }
+      ],
+      "publisher_domains": [
+        "cumhuriyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Bir suçlama, iki karakter ve saklanan gerçekler: Örtbas tiyatro sahnesine çıkıyor",
+      "normalized_title": "bir suclama iki karakter ve saklanan gercekler ortbas tiyatro sahnesine cikiyor",
+      "url": "https://www.murekkephaber.com/bir-suclama-iki-karakter-ve-saklanan-gercekler-ortbas-tiyatro-sahnesine-cikiyor/24062",
+      "source": "murekkephaber.com",
+      "source_role": "publisher",
+      "source_domain": "murekkephaber.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-06T10:01:41.604197+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "murekkephaber.com",
+          "source_domain": "murekkephaber.com",
+          "url": "https://www.murekkephaber.com/bir-suclama-iki-karakter-ve-saklanan-gercekler-ortbas-tiyatro-sahnesine-cikiyor/24062",
+          "title": "Bir suçlama, iki karakter ve saklanan gerçekler: Örtbas tiyatro sahnesine çıkıyor"
+        }
+      ],
+      "publisher_domains": [
+        "murekkephaber.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
       "title": "Ses Tiyatrosu'nun restorasyon süreci: Derya Şensoy destek çağrısı yapmıştı, Müjgan Ferhan Şensoy ilk kez konuştu",
       "normalized_title": "ses tiyatrosu nun restorasyon sureci derya sensoy destek cagrisi yapmisti mujgan ferhan sensoy ilk kez konustu",
       "url": "https://t24.com.tr/magazin/ses-tiyatrosunun-restorasyon-sureci-gundemde-mujgan-ferhan-sensoydan-aciklama,1362549",
@@ -931,7 +1095,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.575861+00:00",
+      "collected_at": "2026-12-06T10:01:41.604304+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -968,7 +1132,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.575968+00:00",
+      "collected_at": "2026-12-06T10:01:41.604408+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -996,43 +1160,6 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Ahmet Güneştekin | Bir sanatçının kendisiyle söyleşisi: Sanat ne kadar yüksek, eleştiri ne kadar derin?",
-      "normalized_title": "ahmet gunestekin bir sanatcinin kendisiyle soylesisi sanat ne kadar yuksek elestiri ne kadar derin",
-      "url": "https://t24.com.tr/yazarlar/ahmet-gunestekin/bir-sanatcinin-kendisiyle-soylesisi-sanat-ne-kadar-yuksek-elestiri-ne-kadar-derin,60193",
-      "source": "t24.com.tr",
-      "source_role": "publisher",
-      "source_domain": "t24.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.576029+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "t24.com.tr",
-          "source_domain": "t24.com.tr",
-          "url": "https://t24.com.tr/yazarlar/ahmet-gunestekin/bir-sanatcinin-kendisiyle-soylesisi-sanat-ne-kadar-yuksek-elestiri-ne-kadar-derin,60193",
-          "title": "Ahmet Güneştekin | Bir sanatçının kendisiyle söyleşisi: Sanat ne kadar yüksek, eleştiri ne kadar derin?"
-        }
-      ],
-      "publisher_domains": [
-        "t24.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
       "title": "İkili Dila Hanım Adana'da yan yana",
       "normalized_title": "ikili dila hanim adana da yan yana",
       "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ikili-dila-hanim-adanada-yan-yana-43396849",
@@ -1042,7 +1169,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.576068+00:00",
+      "collected_at": "2026-12-06T10:01:41.604445+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1079,7 +1206,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.576123+00:00",
+      "collected_at": "2026-12-06T10:01:41.604500+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1116,7 +1243,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.576170+00:00",
+      "collected_at": "2026-12-06T10:01:41.604549+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1153,7 +1280,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.576229+00:00",
+      "collected_at": "2026-12-06T10:01:41.604605+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1167,154 +1294,6 @@
       ],
       "publisher_domains": [
         "cnnturk.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Güzelliğine yatırım yapıyor",
-      "normalized_title": "guzelligine yatirim yapiyor",
-      "url": "https://htkulup.haberturk.com/guncel/haber/3932158-guzelligine-yatirim-yapiyor",
-      "source": "htkulup.haberturk.com",
-      "source_role": "publisher",
-      "source_domain": "htkulup.haberturk.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.576263+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "htkulup.haberturk.com",
-          "source_domain": "htkulup.haberturk.com",
-          "url": "https://htkulup.haberturk.com/guncel/haber/3932158-guzelligine-yatirim-yapiyor",
-          "title": "Güzelliğine yatırım yapıyor"
-        }
-      ],
-      "publisher_domains": [
-        "htkulup.haberturk.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "İrem Derici havalimanında fenalaştı, hastaneye kaldırıldı",
-      "normalized_title": "irem derici havalimaninda fenalasti hastaneye kaldirildi",
-      "url": "https://www.ekonomim.com/magazin/sarkici-irem-derici-entube-edildi-haberi-935358",
-      "source": "ekonomim.com",
-      "source_role": "publisher",
-      "source_domain": "ekonomim.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.576325+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "ekonomim.com",
-          "source_domain": "ekonomim.com",
-          "url": "https://www.ekonomim.com/magazin/sarkici-irem-derici-entube-edildi-haberi-935358",
-          "title": "İrem Derici havalimanında fenalaştı, hastaneye kaldırıldı"
-        }
-      ],
-      "publisher_domains": [
-        "ekonomim.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Son Dakika: Hastanelik olan İrem Derici'den ilk paylaşım! 'Utanmasam ölümden döndüğüme sevineceğim'",
-      "normalized_title": "son dakika hastanelik olan irem derici den ilk paylasim utanmasam olumden dondugume sevinecegim",
-      "url": "https://www.milliyet.com.tr/magazin/son-dakika-hastanelik-olan-irem-dericiden-ilk-paylasim-utanmasam-olumden-dondugume-sevinecegim-7714972",
-      "source": "milliyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "milliyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.576425+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "milliyet.com.tr",
-          "source_domain": "milliyet.com.tr",
-          "url": "https://www.milliyet.com.tr/magazin/son-dakika-hastanelik-olan-irem-dericiden-ilk-paylasim-utanmasam-olumden-dondugume-sevinecegim-7714972",
-          "title": "Son Dakika: Hastanelik olan İrem Derici'den ilk paylaşım! 'Utanmasam ölümden döndüğüme sevineceğim'"
-        }
-      ],
-      "publisher_domains": [
-        "milliyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Ünlü şarkıcı hastanelik oldu! Epilepsi nöbeti sırasında bu hataları yapmayın",
-      "normalized_title": "unlu sarkici hastanelik oldu epilepsi nobeti sirasinda bu hatalari yapmayin",
-      "url": "https://www.hurriyet.com.tr/aile/galeri-unlu-sarkici-hastanelik-oldu-epilepsi-nobeti-sirasinda-bu-hatalari-yapmayin-43401353",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-05T20:49:22.576479+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/aile/galeri-unlu-sarkici-hastanelik-oldu-epilepsi-nobeti-sirasinda-bu-hatalari-yapmayin-43401353",
-          "title": "Ünlü şarkıcı hastanelik oldu! Epilepsi nöbeti sırasında bu hataları yapmayın"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
