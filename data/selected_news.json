@@ -1,117 +1,59 @@
 {
-  "generated_at": "2026-12-07T20:00:50.854461+00:00",
-  "candidate_count": 77,
-  "event_group_count": 47,
-  "multi_publisher_event_count": 10,
+  "generated_at": "2026-12-08T02:29:57.085040+00:00",
+  "candidate_count": 85,
+  "event_group_count": 50,
+  "multi_publisher_event_count": 8,
   "selection_count": 3,
   "target_count": 3,
   "note": "Trend score is a heuristic proxy based on distinct publisher coverage, discovery-feed repetition and recency; it is not a measured view/share count. Selected items still require verification and visual-rights review.",
   "items": [
     {
-      "title": "'Oscar'ın habercisi' Altın Küre adayları açıklandı: The Odyssey'e dokuz adaylık",
-      "normalized_title": "oscar in habercisi altin kure adaylari aciklandi the odyssey e dokuz adaylik",
-      "url": "https://www.bbc.com/turkce/articles/c6792jrg718qo",
-      "source": "bbc.com",
+      "title": "İspanyol müziğinin efsane ismi Luz Casal ilk kez İzmir’de sahne alacak",
+      "normalized_title": "ispanyol muziginin efsane ismi luz casal ilk kez izmir de sahne alacak",
+      "url": "https://www.egeyedair.com/ispanyol-muziginin-efsane-ismi-luz-casal-ilk-kez-izmirde-sahne-alacak/53047",
+      "source": "egeyedair.com",
       "source_role": "publisher",
-      "source_domain": "bbc.com",
+      "source_domain": "egeyedair.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.241677+00:00",
+      "collected_at": "2026-12-08T02:29:20.990979+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "bbc.com",
-          "source_domain": "bbc.com",
-          "url": "https://www.bbc.com/turkce/articles/c6792jrg718qo",
-          "title": "'Oscar'ın habercisi' Altın Küre adayları açıklandı: The Odyssey'e dokuz adaylık"
+          "source": "gazeteyenigun.com.tr",
+          "source_domain": "gazeteyenigun.com.tr",
+          "url": "https://www.gazeteyenigun.com.tr/haber/29290021/dunyaca-unlu-ispanyol-sanatci-luz-casal-ilk-kez-izmirde-sahne-alacak",
+          "title": "Dünyaca ünlü İspanyol sanatçı Luz Casal ilk kez İzmir'de sahne alacak!"
         },
         {
-          "source": "diken.com.tr",
-          "source_domain": "diken.com.tr",
-          "url": "https://www.diken.com.tr/2027-altin-kure-adaylari/",
-          "title": "2027 Altın Küre adayları"
-        },
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/altin-kure-adaylari-aciklandi-43405214",
-          "title": "Altın Küre adayları açıklandı"
+          "source": "egeyedair.com",
+          "source_domain": "egeyedair.com",
+          "url": "https://www.egeyedair.com/ispanyol-muziginin-efsane-ismi-luz-casal-ilk-kez-izmirde-sahne-alacak/53047",
+          "title": "İspanyol müziğinin efsane ismi Luz Casal ilk kez İzmir’de sahne alacak"
         }
       ],
       "publisher_domains": [
-        "bbc.com",
-        "diken.com.tr",
-        "hurriyet.com.tr"
+        "egeyedair.com",
+        "gazeteyenigun.com.tr"
       ],
-      "publisher_count": 3,
-      "direct_article_count": 3,
-      "event_member_count": 3,
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
       "discovery_item_count": 0,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 30.0,
+      "popularity_score": 20.0,
       "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Zeki Müren'in de şarkılarına imza atmıştı... Usta besteci Erol Sayan hayatını kaybetti",
-      "normalized_title": "zeki muren in de sarkilarina imza atmisti usta besteci erol sayan hayatini kaybetti",
-      "url": "https://www.sozcu.com.tr/zeki-muren-in-de-sarkilarina-imza-atmisti-usta-besteci-erol-sayan-hayatini-kaybetti-p387537",
-      "source": "sozcu.com.tr",
-      "source_role": "publisher",
-      "source_domain": "sozcu.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.242421+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/turk-muziginin-usta-bestekari-erol-sayan-hayatini-kaybetti-43405193",
-          "title": "Türk müziğinin usta bestekarı Erol Sayan hayatını kaybetti"
-        },
-        {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/zeki-muren-in-de-sarkilarina-imza-atmisti-usta-besteci-erol-sayan-hayatini-kaybetti-p387537",
-          "title": "Zeki Müren'in de şarkılarına imza atmıştı... Usta besteci Erol Sayan hayatını kaybetti"
-        },
-        {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/kultur-sanat/turk-sanat-muziginin-aci-kaybi-erol-sayan-hayatini-kaybetti-2562829",
-          "title": "Türk sanat müziğinin acı kaybı: Erol Sayan hayatını kaybetti"
-        }
-      ],
-      "publisher_domains": [
-        "cumhuriyet.com.tr",
-        "hurriyet.com.tr",
-        "sozcu.com.tr"
-      ],
-      "publisher_count": 3,
-      "direct_article_count": 3,
-      "event_member_count": 3,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 30.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Banksy yeni eserini ünlü aktör Michael Caine'e ithaf etti",
-      "normalized_title": "banksy yeni eserini unlu aktor michael caine e ithaf etti",
+      "title": "Banksy'nin Michael Caine'e ithaf ettiği yeni eseriyle ilgili neler biliniyor?",
+      "normalized_title": "banksy nin michael caine e ithaf ettigi yeni eseriyle ilgili neler biliniyor",
       "url": "https://www.bbc.com/turkce/articles/cm782llv2lpzo",
       "source": "bbc.com",
       "source_role": "publisher",
@@ -119,7 +61,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.241961+00:00",
+      "collected_at": "2026-12-08T02:29:20.991303+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -128,18 +70,62 @@
           "source": "bbc.com",
           "source_domain": "bbc.com",
           "url": "https://www.bbc.com/turkce/articles/cm782llv2lpzo",
-          "title": "Banksy yeni eserini ünlü aktör Michael Caine'e ithaf etti"
+          "title": "Banksy'nin Michael Caine'e ithaf ettiği yeni eseriyle ilgili neler biliniyor?"
         },
         {
-          "source": "diken.com.tr",
-          "source_domain": "diken.com.tr",
-          "url": "https://www.diken.com.tr/banksy-guvenlik-kamerasini-michael-cainee-cevirdi-r-i-p/",
-          "title": "Banksy güvenlik kamerasını Michael Caine'e çevirdi: 'R.I.P.'"
+          "source": "ntv.com.tr",
+          "source_domain": "ntv.com.tr",
+          "url": "https://www.ntv.com.tr/dunya/banksyden-michael-caine-eseri-1754417",
+          "title": "Banksy'den Michael Caine eseri"
         }
       ],
       "publisher_domains": [
         "bbc.com",
-        "diken.com.tr"
+        "ntv.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Özcan Deniz’den Kıbrıs sahnesinde 35 yıllık yolculuğa teşekkür",
+      "normalized_title": "ozcan deniz den kibris sahnesinde 35 yillik yolculuga tesekkur",
+      "url": "https://www.medyaege.com.tr/ozcan-denizden-kibris-sahnesinde-35-yillik-yolculuga-tesekkur-286907h.htm",
+      "source": "medyaege.com.tr",
+      "source_role": "publisher",
+      "source_domain": "medyaege.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-08T02:29:20.992079+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "tireboluhaber.net",
+          "source_domain": "tireboluhaber.net",
+          "url": "https://www.tireboluhaber.net/ozcan-deniz-kibrista-sahnelere-dondu-66737/",
+          "title": "Özcan Deniz, Kıbrıs’ta Sahnelere Döndü"
+        },
+        {
+          "source": "medyaege.com.tr",
+          "source_domain": "medyaege.com.tr",
+          "url": "https://www.medyaege.com.tr/ozcan-denizden-kibris-sahnesinde-35-yillik-yolculuga-tesekkur-286907h.htm",
+          "title": "Özcan Deniz’den Kıbrıs sahnesinde 35 yıllık yolculuğa teşekkür"
+        }
+      ],
+      "publisher_domains": [
+        "medyaege.com.tr",
+        "tireboluhaber.net"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -165,7 +151,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.241677+00:00",
+      "collected_at": "2026-12-08T02:29:20.989627+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -177,73 +163,22 @@
           "title": "'Oscar'ın habercisi' Altın Küre adayları açıklandı: The Odyssey'e dokuz adaylık"
         },
         {
-          "source": "diken.com.tr",
-          "source_domain": "diken.com.tr",
-          "url": "https://www.diken.com.tr/2027-altin-kure-adaylari/",
-          "title": "2027 Altın Küre adayları"
-        },
-        {
           "source": "hurriyet.com.tr",
           "source_domain": "hurriyet.com.tr",
           "url": "https://www.hurriyet.com.tr/kelebek/hayat/altin-kure-adaylari-aciklandi-43405214",
           "title": "Altın Küre adayları açıklandı"
+        },
+        {
+          "source": "diken.com.tr",
+          "source_domain": "diken.com.tr",
+          "url": "https://www.diken.com.tr/2027-altin-kure-adaylari/",
+          "title": "2027 Altın Küre adayları"
         }
       ],
       "publisher_domains": [
         "bbc.com",
         "diken.com.tr",
         "hurriyet.com.tr"
-      ],
-      "publisher_count": 3,
-      "direct_article_count": 3,
-      "event_member_count": 3,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 30.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Zeki Müren'in de şarkılarına imza atmıştı... Usta besteci Erol Sayan hayatını kaybetti",
-      "normalized_title": "zeki muren in de sarkilarina imza atmisti usta besteci erol sayan hayatini kaybetti",
-      "url": "https://www.sozcu.com.tr/zeki-muren-in-de-sarkilarina-imza-atmisti-usta-besteci-erol-sayan-hayatini-kaybetti-p387537",
-      "source": "sozcu.com.tr",
-      "source_role": "publisher",
-      "source_domain": "sozcu.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.242421+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/turk-muziginin-usta-bestekari-erol-sayan-hayatini-kaybetti-43405193",
-          "title": "Türk müziğinin usta bestekarı Erol Sayan hayatını kaybetti"
-        },
-        {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/zeki-muren-in-de-sarkilarina-imza-atmisti-usta-besteci-erol-sayan-hayatini-kaybetti-p387537",
-          "title": "Zeki Müren'in de şarkılarına imza atmıştı... Usta besteci Erol Sayan hayatını kaybetti"
-        },
-        {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/kultur-sanat/turk-sanat-muziginin-aci-kaybi-erol-sayan-hayatini-kaybetti-2562829",
-          "title": "Türk sanat müziğinin acı kaybı: Erol Sayan hayatını kaybetti"
-        }
-      ],
-      "publisher_domains": [
-        "cumhuriyet.com.tr",
-        "hurriyet.com.tr",
-        "sozcu.com.tr"
       ],
       "publisher_count": 3,
       "direct_article_count": 3,
@@ -267,7 +202,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.243163+00:00",
+      "collected_at": "2026-12-08T02:29:20.990357+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -309,36 +244,36 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Banksy yeni eserini ünlü aktör Michael Caine'e ithaf etti",
-      "normalized_title": "banksy yeni eserini unlu aktor michael caine e ithaf etti",
-      "url": "https://www.bbc.com/turkce/articles/cm782llv2lpzo",
-      "source": "bbc.com",
+      "title": "Türk musikisinin usta bestekarı Erol Sayan hayatını kaybetti",
+      "normalized_title": "turk musikisinin usta bestekari erol sayan hayatini kaybetti",
+      "url": "https://www.trthaber.com/haber/yasam/turk-musikisinin-usta-bestekari-erol-sayan-hayatini-kaybetti-965745.html",
+      "source": "trthaber.com",
       "source_role": "publisher",
-      "source_domain": "bbc.com",
+      "source_domain": "trthaber.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.241961+00:00",
+      "collected_at": "2026-12-08T02:29:20.989305+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "bbc.com",
-          "source_domain": "bbc.com",
-          "url": "https://www.bbc.com/turkce/articles/cm782llv2lpzo",
-          "title": "Banksy yeni eserini ünlü aktör Michael Caine'e ithaf etti"
+          "source": "trthaber.com",
+          "source_domain": "trthaber.com",
+          "url": "https://www.trthaber.com/haber/yasam/turk-musikisinin-usta-bestekari-erol-sayan-hayatini-kaybetti-965745.html",
+          "title": "Türk musikisinin usta bestekarı Erol Sayan hayatını kaybetti"
         },
         {
-          "source": "diken.com.tr",
-          "source_domain": "diken.com.tr",
-          "url": "https://www.diken.com.tr/banksy-guvenlik-kamerasini-michael-cainee-cevirdi-r-i-p/",
-          "title": "Banksy güvenlik kamerasını Michael Caine'e çevirdi: 'R.I.P.'"
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/turk-muziginin-usta-bestekari-erol-sayan-hayatini-kaybetti-43405193",
+          "title": "Türk müziğinin usta bestekarı Erol Sayan hayatını kaybetti"
         }
       ],
       "publisher_domains": [
-        "bbc.com",
-        "diken.com.tr"
+        "hurriyet.com.tr",
+        "trthaber.com"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -362,7 +297,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.242978+00:00",
+      "collected_at": "2026-12-08T02:29:20.990864+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -406,7 +341,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.243108+00:00",
+      "collected_at": "2026-12-08T02:29:20.990979+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -441,36 +376,36 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Errol Musk geçici iskemik atak sonrası yoğun bakımda",
-      "normalized_title": "errol musk gecici iskemik atak sonrasi yogun bakimda",
-      "url": "https://www.egealternatif.com/haber/errol-musk-gecici-iskemik-atak-sonrasi-yogun-bakimda_105141/",
-      "source": "egealternatif.com",
+      "title": "Banksy'nin Michael Caine'e ithaf ettiği yeni eseriyle ilgili neler biliniyor?",
+      "normalized_title": "banksy nin michael caine e ithaf ettigi yeni eseriyle ilgili neler biliniyor",
+      "url": "https://www.bbc.com/turkce/articles/cm782llv2lpzo",
+      "source": "bbc.com",
       "source_role": "publisher",
-      "source_domain": "egealternatif.com",
+      "source_domain": "bbc.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.243763+00:00",
+      "collected_at": "2026-12-08T02:29:20.991303+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/elon-musk-in-babasi-errol-musk-yogun-bakimda-p387041",
-          "title": "Elon Musk’ın babası Errol Musk yoğun bakımda"
+          "source": "bbc.com",
+          "source_domain": "bbc.com",
+          "url": "https://www.bbc.com/turkce/articles/cm782llv2lpzo",
+          "title": "Banksy'nin Michael Caine'e ithaf ettiği yeni eseriyle ilgili neler biliniyor?"
         },
         {
-          "source": "egealternatif.com",
-          "source_domain": "egealternatif.com",
-          "url": "https://www.egealternatif.com/haber/errol-musk-gecici-iskemik-atak-sonrasi-yogun-bakimda_105141/",
-          "title": "Errol Musk geçici iskemik atak sonrası yoğun bakımda"
+          "source": "ntv.com.tr",
+          "source_domain": "ntv.com.tr",
+          "url": "https://www.ntv.com.tr/dunya/banksyden-michael-caine-eseri-1754417",
+          "title": "Banksy'den Michael Caine eseri"
         }
       ],
       "publisher_domains": [
-        "egealternatif.com",
-        "sozcu.com.tr"
+        "bbc.com",
+        "ntv.com.tr"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -494,7 +429,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.244246+00:00",
+      "collected_at": "2026-12-08T02:29:20.992079+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -538,7 +473,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.244946+00:00",
+      "collected_at": "2026-12-08T02:29:20.992671+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -573,48 +508,78 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Özcan Deniz, Cumhuriyet Pazar'a anlattı: 'Hayatımın bana verdiği olumlu taraflar gasp edildi'",
-      "normalized_title": "ozcan deniz cumhuriyet pazar a anlatti hayatimin bana verdigi olumlu taraflar gasp edildi",
-      "url": "https://www.cumhuriyet.com.tr/cumhuriyet-pazar/ozcan-deniz-cumhuriyet-pazar-a-anlatti-hayatimin-bana-verdigi-olumlu-taraflar-gasp-edildi-2562302",
-      "source": "cumhuriyet.com.tr",
+      "title": "TBMM BAŞKANI KURTULMUŞ, EROL SAYAN’IN VEFATI SEBEBİYLE TAZİYE MESAJI YAYIMLADI",
+      "normalized_title": "tbmm baskani kurtulmus erol sayan in vefati sebebiyle taziye mesaji yayimladi",
+      "url": "https://www.tbmm.gov.tr/Haber/tbmm-baskani-kurtulmus-erol-sayan-i-20261207234916",
+      "source": "tbmm.gov.tr",
       "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
+      "source_domain": "tbmm.gov.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.245155+00:00",
+      "collected_at": "2026-12-08T02:29:20.989494+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "t24.com.tr",
-          "source_domain": "t24.com.tr",
-          "url": "https://t24.com.tr/magazin/ozcan-deniz-hayatimin-olumlu-taraflari-uzun-yillar-gasp-edildi,1362774",
-          "title": "Özcan Deniz: Hayatımın olumlu tarafları uzun yıllar gasp edildi"
-        },
-        {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/cumhuriyet-pazar/ozcan-deniz-cumhuriyet-pazar-a-anlatti-hayatimin-bana-verdigi-olumlu-taraflar-gasp-edildi-2562302",
-          "title": "Özcan Deniz, Cumhuriyet Pazar'a anlattı: 'Hayatımın bana verdiği olumlu taraflar gasp edildi'"
+          "source": "tbmm.gov.tr",
+          "source_domain": "tbmm.gov.tr",
+          "url": "https://www.tbmm.gov.tr/Haber/tbmm-baskani-kurtulmus-erol-sayan-i-20261207234916",
+          "title": "TBMM BAŞKANI KURTULMUŞ, EROL SAYAN’IN VEFATI SEBEBİYLE TAZİYE MESAJI YAYIMLADI"
         }
       ],
       "publisher_domains": [
-        "cumhuriyet.com.tr",
-        "t24.com.tr"
+        "tbmm.gov.tr"
       ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
       "discovery_item_count": 0,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 20.0,
+      "popularity_score": 10.0,
       "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
-      "coverage_label": "multi_publisher"
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Cumhurbaşkanı Erdoğan'dan bestekar Sayan için başsağlığı mesajı",
+      "normalized_title": "cumhurbaskani erdogan dan bestekar sayan icin bassagligi mesaji",
+      "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-bestekar-sayan-icin-bassagligi-mesaji-965751.html",
+      "source": "trthaber.com",
+      "source_role": "publisher",
+      "source_domain": "trthaber.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-08T02:29:20.989557+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "trthaber.com",
+          "source_domain": "trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-bestekar-sayan-icin-bassagligi-mesaji-965751.html",
+          "title": "Cumhurbaşkanı Erdoğan'dan bestekar Sayan için başsağlığı mesajı"
+        }
+      ],
+      "publisher_domains": [
+        "trthaber.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
     },
     {
       "title": "The Odyssey, 2027 Altın Küre Ödülleri'nde \"en fazla adaylık kazanan film\" oldu",
@@ -626,7 +591,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.241789+00:00",
+      "collected_at": "2026-12-08T02:29:20.989755+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -654,29 +619,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Michael Caine'in ardından... Nolan neden 'uğurlu tılsımım' dedi... Başarı sırrı... TRT 2'ye öneri",
-      "normalized_title": "michael caine in ardindan nolan neden ugurlu tilsimim dedi basari sirri trt 2 ye oneri",
-      "url": "https://www.odatv.com/kultur-sanat/christopher-nolan-michael-caine-icin-neden-ugurlu-tilsimim-dedi-basarisinin-sirri-en-unlu-filmleri-trt-2ye-oneri-120174162",
-      "source": "odatv.com",
+      "title": "BKM'nin kurucu ortağı Necati Akpınar hayatını kaybetti",
+      "normalized_title": "bkm nin kurucu ortagi necati akpinar hayatini kaybetti",
+      "url": "https://www.memurlar.net/haber/1186486/bkm-nin-kurucu-ortagi-necati-akpinar-hayatini-kaybetti.html",
+      "source": "memurlar.net",
       "source_role": "publisher",
-      "source_domain": "odatv.com",
+      "source_domain": "memurlar.net",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.242114+00:00",
+      "collected_at": "2026-12-08T02:29:20.989859+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "odatv.com",
-          "source_domain": "odatv.com",
-          "url": "https://www.odatv.com/kultur-sanat/christopher-nolan-michael-caine-icin-neden-ugurlu-tilsimim-dedi-basarisinin-sirri-en-unlu-filmleri-trt-2ye-oneri-120174162",
-          "title": "Michael Caine'in ardından... Nolan neden 'uğurlu tılsımım' dedi... Başarı sırrı... TRT 2'ye öneri"
+          "source": "memurlar.net",
+          "source_domain": "memurlar.net",
+          "url": "https://www.memurlar.net/haber/1186486/bkm-nin-kurucu-ortagi-necati-akpinar-hayatini-kaybetti.html",
+          "title": "BKM'nin kurucu ortağı Necati Akpınar hayatını kaybetti"
         }
       ],
       "publisher_domains": [
-        "odatv.com"
+        "memurlar.net"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -691,16 +656,164 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Onu bir televizyon reklamında görüp vurulmuştu… 53 yıl aynı yastığa baş koydular… Son nefesini verirken yanında torunları, elinde büyük aşkının eli vardı…",
-      "normalized_title": "onu bir televizyon reklaminda gorup vurulmustu 53 yil ayni yastiga bas koydular son nefesini verirken yaninda torunlari elinde buyuk askinin eli vardi",
-      "url": "https://www.hurriyet.com.tr/kelebek/magazin/onu-bir-televizyon-reklaminda-gorup-vurulmustu-53-yil-ayni-yastiga-bas-koydular-son-nefesini-verirken-yaninda-torunlari-43398630",
+      "title": "Bruno Mars, Muse ve Harry Styles aynı haftada sahne alıyor: Dünyada öne çıkan kültür sanat etkinlikleri",
+      "normalized_title": "bruno mars muse ve harry styles ayni haftada sahne aliyor dunyada one cikan kultur sanat etkinlikleri",
+      "url": "https://www.cumhuriyet.com.tr/kultur-sanat/bruno-mars-muse-ve-harry-styles-ayni-haftada-sahne-aliyor-dunyada-one-cikan-kultur-sanat-etkinlikleri-2562898",
+      "source": "cumhuriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "cumhuriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-08T02:29:20.989941+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/kultur-sanat/bruno-mars-muse-ve-harry-styles-ayni-haftada-sahne-aliyor-dunyada-one-cikan-kultur-sanat-etkinlikleri-2562898",
+          "title": "Bruno Mars, Muse ve Harry Styles aynı haftada sahne alıyor: Dünyada öne çıkan kültür sanat etkinlikleri"
+        }
+      ],
+      "publisher_domains": [
+        "cumhuriyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "7-13 Aralık haftasında neler var? İşte dolu dolu etkinlik takvimi",
+      "normalized_title": "7 13 aralik haftasinda neler var iste dolu dolu etkinlik takvimi",
+      "url": "https://nirvanahaber.com/haber/7-13-aralik-haftasinda-hangi-etkinlikler-var-iste-etkinlik-takvimi",
+      "source": "nirvanahaber.com",
+      "source_role": "publisher",
+      "source_domain": "nirvanahaber.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-08T02:29:20.990003+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "nirvanahaber.com",
+          "source_domain": "nirvanahaber.com",
+          "url": "https://nirvanahaber.com/haber/7-13-aralik-haftasinda-hangi-etkinlikler-var-iste-etkinlik-takvimi",
+          "title": "7-13 Aralık haftasında neler var? İşte dolu dolu etkinlik takvimi"
+        }
+      ],
+      "publisher_domains": [
+        "nirvanahaber.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Küresel kültür sanat takvimi: Konserler, müzeler ve sahneler",
+      "normalized_title": "kuresel kultur sanat takvimi konserler muzeler ve sahneler",
+      "url": "https://dosyahaber.com/post/kuresel-kultur-sanat-takvimi-konserler-muzeler-ve-sahneler-1796673292",
+      "source": "dosyahaber.com",
+      "source_role": "publisher",
+      "source_domain": "dosyahaber.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-08T02:29:20.990056+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "dosyahaber.com",
+          "source_domain": "dosyahaber.com",
+          "url": "https://dosyahaber.com/post/kuresel-kultur-sanat-takvimi-konserler-muzeler-ve-sahneler-1796673292",
+          "title": "Küresel kültür sanat takvimi: Konserler, müzeler ve sahneler"
+        }
+      ],
+      "publisher_domains": [
+        "dosyahaber.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Dünya genelinde çok sayıda kültür sanat etkinliği düzenlenecek",
+      "normalized_title": "dunya genelinde cok sayida kultur sanat etkinligi duzenlenecek",
+      "url": "https://www.canligaste.com/dunya-genelinde-cok-sayida-kultur-sanat-etkinligi-duzenlenecek/965861/",
+      "source": "canligaste.com",
+      "source_role": "publisher",
+      "source_domain": "canligaste.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-08T02:29:20.990111+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "canligaste.com",
+          "source_domain": "canligaste.com",
+          "url": "https://www.canligaste.com/dunya-genelinde-cok-sayida-kultur-sanat-etkinligi-duzenlenecek/965861/",
+          "title": "Dünya genelinde çok sayıda kültür sanat etkinliği düzenlenecek"
+        }
+      ],
+      "publisher_domains": [
+        "canligaste.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Özgün 'Üzüle Üzüle' Çıktı",
+      "normalized_title": "ozgun uzule uzule cikti",
+      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ozgun-uzule-uzule-cikti-43405520",
       "source": "hurriyet.com.tr",
       "source_role": "publisher",
       "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.242220+00:00",
+      "collected_at": "2026-12-08T02:29:20.990155+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -708,8 +821,8 @@
         {
           "source": "hurriyet.com.tr",
           "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/magazin/onu-bir-televizyon-reklaminda-gorup-vurulmustu-53-yil-ayni-yastiga-bas-koydular-son-nefesini-verirken-yaninda-torunlari-43398630",
-          "title": "Onu bir televizyon reklamında görüp vurulmuştu… 53 yıl aynı yastığa baş koydular… Son nefesini verirken yanında torunları, elinde büyük aşkının eli vardı…"
+          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ozgun-uzule-uzule-cikti-43405520",
+          "title": "Özgün 'Üzüle Üzüle' Çıktı"
         }
       ],
       "publisher_domains": [
@@ -728,29 +841,66 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Müzisyen Erol Sayan hayatını kaybetti! Erol Sayan kimdir, kaç yaşındaydı, neden öldü?",
-      "normalized_title": "muzisyen erol sayan hayatini kaybetti erol sayan kimdir kac yasindaydi neden oldu",
-      "url": "https://www.haberturk.com/magazin/erol-sayan-hayatini-kaybetti-3933014",
-      "source": "haberturk.com",
+      "title": "Özgün'den Yeni Şarkı: \"Üzüle Üzüle\"",
+      "normalized_title": "ozgun den yeni sarki uzule uzule",
+      "url": "https://www.istanbulfm.com.tr/kategori/haberler/muzik-haber/ozgunden-yeni-sarki-uzule-uzule-249118",
+      "source": "istanbulfm.com.tr",
       "source_role": "publisher",
-      "source_domain": "haberturk.com",
+      "source_domain": "istanbulfm.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.242350+00:00",
+      "collected_at": "2026-12-08T02:29:20.990201+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/erol-sayan-hayatini-kaybetti-3933014",
-          "title": "Müzisyen Erol Sayan hayatını kaybetti! Erol Sayan kimdir, kaç yaşındaydı, neden öldü?"
+          "source": "istanbulfm.com.tr",
+          "source_domain": "istanbulfm.com.tr",
+          "url": "https://www.istanbulfm.com.tr/kategori/haberler/muzik-haber/ozgunden-yeni-sarki-uzule-uzule-249118",
+          "title": "Özgün'den Yeni Şarkı: \"Üzüle Üzüle\""
         }
       ],
       "publisher_domains": [
-        "haberturk.com"
+        "istanbulfm.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Çabalar karşılıksız kalıyor",
+      "normalized_title": "cabalar karsiliksiz kaliyor",
+      "url": "https://www.sabah.com.tr/magazin/cabalar-karsiliksiz-kaliyor-7715446",
+      "source": "sabah.com.tr",
+      "source_role": "publisher",
+      "source_domain": "sabah.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-08T02:29:20.990241+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "sabah.com.tr",
+          "source_domain": "sabah.com.tr",
+          "url": "https://www.sabah.com.tr/magazin/cabalar-karsiliksiz-kaliyor-7715446",
+          "title": "Çabalar karşılıksız kalıyor"
+        }
+      ],
+      "publisher_domains": [
+        "sabah.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -774,7 +924,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.242554+00:00",
+      "collected_at": "2026-12-08T02:29:20.990301+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -802,191 +952,6 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Neslihan Atagül'ün başrolünde yer aldığı diziye 7 oyuncu birden katıldı",
-      "normalized_title": "neslihan atagul un basrolunde yer aldigi diziye 7 oyuncu birden katildi",
-      "url": "https://www.sozcu.com.tr/neslihan-atagul-un-basrolunde-yer-aldigi-diziye-7-oyuncu-birden-katildi-p387419",
-      "source": "sozcu.com.tr",
-      "source_role": "publisher",
-      "source_domain": "sozcu.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.242622+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/neslihan-atagul-un-basrolunde-yer-aldigi-diziye-7-oyuncu-birden-katildi-p387419",
-          "title": "Neslihan Atagül'ün başrolünde yer aldığı diziye 7 oyuncu birden katıldı"
-        }
-      ],
-      "publisher_domains": [
-        "sozcu.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Zeyno Eracar Ekrana Dönüyor: Neslihan Atagül'ün Dizisine Katıldı!",
-      "normalized_title": "zeyno eracar ekrana donuyor neslihan atagul un dizisine katildi",
-      "url": "https://onedio.com/haber/zeyno-eracar-ekrana-donuyor-neslihan-atagul-un-dizisi-kaderin-cilvesi-ne-katildi-1400331",
-      "source": "onedio.com",
-      "source_role": "publisher",
-      "source_domain": "onedio.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.242694+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "onedio.com",
-          "source_domain": "onedio.com",
-          "url": "https://onedio.com/haber/zeyno-eracar-ekrana-donuyor-neslihan-atagul-un-dizisi-kaderin-cilvesi-ne-katildi-1400331",
-          "title": "Zeyno Eracar Ekrana Dönüyor: Neslihan Atagül'ün Dizisine Katıldı!"
-        }
-      ],
-      "publisher_domains": [
-        "onedio.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "“Kaderin Cilvesi” dizisine 7 yeni oyuncu",
-      "normalized_title": "kaderin cilvesi dizisine 7 yeni oyuncu",
-      "url": "https://www.birsenaltuntas.com/dizi/kaderin-cilvesi-dizisine-7-yeni-oyuncu/80098/",
-      "source": "birsenaltuntas.com",
-      "source_role": "publisher",
-      "source_domain": "birsenaltuntas.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.242767+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "birsenaltuntas.com",
-          "source_domain": "birsenaltuntas.com",
-          "url": "https://www.birsenaltuntas.com/dizi/kaderin-cilvesi-dizisine-7-yeni-oyuncu/80098/",
-          "title": "“Kaderin Cilvesi” dizisine 7 yeni oyuncu"
-        }
-      ],
-      "publisher_domains": [
-        "birsenaltuntas.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Zeyno Eracar ekrana dönüyor: Kaderin Cilvesi ile anlaşmaya vardı - Magazin Haberleri",
-      "normalized_title": "zeyno eracar ekrana donuyor kaderin cilvesi ile anlasmaya vardi magazin haberleri",
-      "url": "https://www.mynet.com/magazin/zeyno-eracar-ekrana-donuyor-kaderin-cilvesi-ile-anlasmaya-vardi-130100608323",
-      "source": "mynet.com",
-      "source_role": "publisher",
-      "source_domain": "mynet.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.242838+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "mynet.com",
-          "source_domain": "mynet.com",
-          "url": "https://www.mynet.com/magazin/zeyno-eracar-ekrana-donuyor-kaderin-cilvesi-ile-anlasmaya-vardi-130100608323",
-          "title": "Zeyno Eracar ekrana dönüyor: Kaderin Cilvesi ile anlaşmaya vardı - Magazin Haberleri"
-        }
-      ],
-      "publisher_domains": [
-        "mynet.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "\"Hayat dostlarla güzel\"",
-      "normalized_title": "hayat dostlarla guzel",
-      "url": "https://htkulup.haberturk.com/guncel/haber/3932886-hayat-dostlarla-guzel",
-      "source": "htkulup.haberturk.com",
-      "source_role": "publisher",
-      "source_domain": "htkulup.haberturk.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.242884+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "htkulup.haberturk.com",
-          "source_domain": "htkulup.haberturk.com",
-          "url": "https://htkulup.haberturk.com/guncel/haber/3932886-hayat-dostlarla-guzel",
-          "title": "\"Hayat dostlarla güzel\""
-        }
-      ],
-      "publisher_domains": [
-        "htkulup.haberturk.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
       "title": "Merve Dizdar'ın eşi Cihan Ayger kimdir? Aslen nereli, ne iş yapıyor? İşte İlk eşi",
       "normalized_title": "merve dizdar in esi cihan ayger kimdir aslen nereli ne is yapiyor iste ilk esi",
       "url": "https://www.canakkalekalem.com/haber/29288454/merve-dizdarin-esi-cihan-ayger-kimdir-aslen-nereli-ne-is-yapiyor-iste-ilk-esi",
@@ -996,7 +961,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.243331+00:00",
+      "collected_at": "2026-12-08T02:29:20.990536+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1033,7 +998,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.243389+00:00",
+      "collected_at": "2026-12-08T02:29:20.990590+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1070,7 +1035,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.243472+00:00",
+      "collected_at": "2026-12-08T02:29:20.990666+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1107,7 +1072,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.243530+00:00",
+      "collected_at": "2026-12-08T02:29:20.990721+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1144,7 +1109,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.243606+00:00",
+      "collected_at": "2026-12-08T02:29:20.990777+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1172,29 +1137,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Musk'ın babası Roma'da hastaneye kaldırıldı",
-      "normalized_title": "musk in babasi roma da hastaneye kaldirildi",
-      "url": "https://www.bloomberght.com/musk-in-babasi-roma-da-hastaneye-kaldirildi-3796708",
-      "source": "bloomberght.com",
+      "title": "Neslihan Atagül'ün başrolünde yer aldığı diziye 7 oyuncu birden katıldı",
+      "normalized_title": "neslihan atagul un basrolunde yer aldigi diziye 7 oyuncu birden katildi",
+      "url": "https://www.sozcu.com.tr/neslihan-atagul-un-basrolunde-yer-aldigi-diziye-7-oyuncu-birden-katildi-p387419",
+      "source": "sozcu.com.tr",
       "source_role": "publisher",
-      "source_domain": "bloomberght.com",
+      "source_domain": "sozcu.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.243709+00:00",
+      "collected_at": "2026-12-08T02:29:20.991037+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "bloomberght.com",
-          "source_domain": "bloomberght.com",
-          "url": "https://www.bloomberght.com/musk-in-babasi-roma-da-hastaneye-kaldirildi-3796708",
-          "title": "Musk'ın babası Roma'da hastaneye kaldırıldı"
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/neslihan-atagul-un-basrolunde-yer-aldigi-diziye-7-oyuncu-birden-katildi-p387419",
+          "title": "Neslihan Atagül'ün başrolünde yer aldığı diziye 7 oyuncu birden katıldı"
         }
       ],
       "publisher_domains": [
-        "bloomberght.com"
+        "sozcu.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -1209,29 +1174,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Babai ve Elon Musk'un para ödemesi",
-      "normalized_title": "babai ve elon musk un para odemesi",
-      "url": "https://indeksonline.net/tr/babai-ve-elon-musk-perfundon-ne-spital/",
-      "source": "indeksonline.net",
+      "title": "Zeyno Eracar Ekrana Dönüyor: Neslihan Atagül'ün Dizisine Katıldı!",
+      "normalized_title": "zeyno eracar ekrana donuyor neslihan atagul un dizisine katildi",
+      "url": "https://onedio.com/haber/zeyno-eracar-ekrana-donuyor-neslihan-atagul-un-dizisi-kaderin-cilvesi-ne-katildi-1400331",
+      "source": "onedio.com",
       "source_role": "publisher",
-      "source_domain": "indeksonline.net",
+      "source_domain": "onedio.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.243810+00:00",
+      "collected_at": "2026-12-08T02:29:20.991090+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "indeksonline.net",
-          "source_domain": "indeksonline.net",
-          "url": "https://indeksonline.net/tr/babai-ve-elon-musk-perfundon-ne-spital/",
-          "title": "Babai ve Elon Musk'un para ödemesi"
+          "source": "onedio.com",
+          "source_domain": "onedio.com",
+          "url": "https://onedio.com/haber/zeyno-eracar-ekrana-donuyor-neslihan-atagul-un-dizisi-kaderin-cilvesi-ne-katildi-1400331",
+          "title": "Zeyno Eracar Ekrana Dönüyor: Neslihan Atagül'ün Dizisine Katıldı!"
         }
       ],
       "publisher_domains": [
-        "indeksonline.net"
+        "onedio.com"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -1246,29 +1211,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "İkili Dila Hanım Adana'da yan yana",
-      "normalized_title": "ikili dila hanim adana da yan yana",
-      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ikili-dila-hanim-adanada-yan-yana-43396849",
-      "source": "hurriyet.com.tr",
+      "title": "“Kaderin Cilvesi” dizisine 7 yeni oyuncu",
+      "normalized_title": "kaderin cilvesi dizisine 7 yeni oyuncu",
+      "url": "https://www.birsenaltuntas.com/dizi/kaderin-cilvesi-dizisine-7-yeni-oyuncu/80098/",
+      "source": "birsenaltuntas.com",
       "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
+      "source_domain": "birsenaltuntas.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.243858+00:00",
+      "collected_at": "2026-12-08T02:29:20.991136+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ikili-dila-hanim-adanada-yan-yana-43396849",
-          "title": "İkili Dila Hanım Adana'da yan yana"
+          "source": "birsenaltuntas.com",
+          "source_domain": "birsenaltuntas.com",
+          "url": "https://www.birsenaltuntas.com/dizi/kaderin-cilvesi-dizisine-7-yeni-oyuncu/80098/",
+          "title": "“Kaderin Cilvesi” dizisine 7 yeni oyuncu"
         }
       ],
       "publisher_domains": [
-        "hurriyet.com.tr"
+        "birsenaltuntas.com"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -1283,29 +1248,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "EĞİTİME DESTEK İÇİN SANAT VE İŞ DÜNYASI ADANA’DA BULUŞTU!",
-      "normalized_title": "egitime destek icin sanat ve is dunyasi adana da bulustu",
-      "url": "https://www.egemengzt.com/egitime-destek-icin-sanat-ve-is-dunyasi-adanada-bulustu-6613916",
-      "source": "egemengzt.com",
+      "title": "Zeyno Eracar ekrana dönüyor: Kaderin Cilvesi ile anlaşmaya vardı - Magazin Haberleri",
+      "normalized_title": "zeyno eracar ekrana donuyor kaderin cilvesi ile anlasmaya vardi magazin haberleri",
+      "url": "https://www.mynet.com/magazin/zeyno-eracar-ekrana-donuyor-kaderin-cilvesi-ile-anlasmaya-vardi-130100608323",
+      "source": "mynet.com",
       "source_role": "publisher",
-      "source_domain": "egemengzt.com",
+      "source_domain": "mynet.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.243916+00:00",
+      "collected_at": "2026-12-08T02:29:20.991200+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "egemengzt.com",
-          "source_domain": "egemengzt.com",
-          "url": "https://www.egemengzt.com/egitime-destek-icin-sanat-ve-is-dunyasi-adanada-bulustu-6613916",
-          "title": "EĞİTİME DESTEK İÇİN SANAT VE İŞ DÜNYASI ADANA’DA BULUŞTU!"
+          "source": "mynet.com",
+          "source_domain": "mynet.com",
+          "url": "https://www.mynet.com/magazin/zeyno-eracar-ekrana-donuyor-kaderin-cilvesi-ile-anlasmaya-vardi-130100608323",
+          "title": "Zeyno Eracar ekrana dönüyor: Kaderin Cilvesi ile anlaşmaya vardı - Magazin Haberleri"
         }
       ],
       "publisher_domains": [
-        "egemengzt.com"
+        "mynet.com"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -1320,29 +1285,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "İki Dila Hanım yıllar sonra bir arada! Türkan Şoray ile Hatice Şendil Adana'da buluştu",
-      "normalized_title": "iki dila hanim yillar sonra bir arada turkan soray ile hatice sendil adana da bulustu",
-      "url": "https://www.cnnturk.com/magazin/galeri/iki-dila-hanim-yillar-sonra-bir-arada-turkan-soray-ile-hatice-sendil-adanada-bulustu-3499823",
-      "source": "cnnturk.com",
+      "title": "Sir Michael Cain'den ne öğrendik?",
+      "normalized_title": "sir michael cain den ne ogrendik",
+      "url": "https://www.diken.com.tr/sir-michael-cainden-ne-ogrendik/",
+      "source": "diken.com.tr",
       "source_role": "publisher",
-      "source_domain": "cnnturk.com",
+      "source_domain": "diken.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-07T20:00:13.243986+00:00",
+      "collected_at": "2026-12-08T02:29:20.991245+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "cnnturk.com",
-          "source_domain": "cnnturk.com",
-          "url": "https://www.cnnturk.com/magazin/galeri/iki-dila-hanim-yillar-sonra-bir-arada-turkan-soray-ile-hatice-sendil-adanada-bulustu-3499823",
-          "title": "İki Dila Hanım yıllar sonra bir arada! Türkan Şoray ile Hatice Şendil Adana'da buluştu"
+          "source": "diken.com.tr",
+          "source_domain": "diken.com.tr",
+          "url": "https://www.diken.com.tr/sir-michael-cainden-ne-ogrendik/",
+          "title": "Sir Michael Cain'den ne öğrendik?"
         }
       ],
       "publisher_domains": [
-        "cnnturk.com"
+        "diken.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
