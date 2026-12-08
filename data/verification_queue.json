@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-08T02:29:59.696748+00:00",
+  "generated_at": "2026-12-08T12:56:48.562077+00:00",
   "checked_count": 3,
   "publication_approved_count": 0,
   "note": "Başlık ve özet benzerliği geniş bir manuel inceleme aday listesi üretir. Adaylar haber doğrulaması, bağımsız teyit veya yayın onayı değildir.",
   "items": [
     {
-      "title": "İspanyol müziğinin efsane ismi Luz Casal ilk kez İzmir’de sahne alacak",
-      "normalized_title": "ispanyol muziginin efsane ismi luz casal ilk kez izmir de sahne alacak",
-      "url": "https://www.egeyedair.com/ispanyol-muziginin-efsane-ismi-luz-casal-ilk-kez-izmirde-sahne-alacak/53047",
-      "source": "egeyedair.com",
+      "title": "Banksy'den Michael Caine'e sıra dışı veda: Güvenlik kameralarını sanat eserine dönüştürdü",
+      "normalized_title": "banksy den michael caine e sira disi veda guvenlik kameralarini sanat eserine donusturdu",
+      "url": "https://gazeteoksijen.com/o2/banksyden-michael-cainee-sira-disi-veda-guvenlik-kameralarini-sanat-eserine-donusturdu-298611",
+      "source": "gazeteoksijen.com",
       "source_role": "publisher",
-      "source_domain": "egeyedair.com",
+      "source_domain": "gazeteoksijen.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-08T02:29:20.990979+00:00",
+      "collected_at": "2026-12-08T12:56:11.431940+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "gazeteyenigun.com.tr",
-          "source_domain": "gazeteyenigun.com.tr",
-          "url": "https://www.gazeteyenigun.com.tr/haber/29290021/dunyaca-unlu-ispanyol-sanatci-luz-casal-ilk-kez-izmirde-sahne-alacak",
-          "title": "Dünyaca ünlü İspanyol sanatçı Luz Casal ilk kez İzmir'de sahne alacak!"
+          "source": "gazeteoksijen.com",
+          "source_domain": "gazeteoksijen.com",
+          "url": "https://gazeteoksijen.com/o2/banksyden-michael-cainee-sira-disi-veda-guvenlik-kameralarini-sanat-eserine-donusturdu-298611",
+          "title": "Banksy'den Michael Caine'e sıra dışı veda: Güvenlik kameralarını sanat eserine dönüştürdü"
         },
         {
-          "source": "egeyedair.com",
-          "source_domain": "egeyedair.com",
-          "url": "https://www.egeyedair.com/ispanyol-muziginin-efsane-ismi-luz-casal-ilk-kez-izmirde-sahne-alacak/53047",
-          "title": "İspanyol müziğinin efsane ismi Luz Casal ilk kez İzmir’de sahne alacak"
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/dunya/banksyden-ingiliz-oyuncu-michael-cainee-veda-eseri-43406564",
+          "title": "Banksy'den İngiliz oyuncu Michael Caine'e veda eseri"
         }
       ],
       "publisher_domains": [
-        "egeyedair.com",
-        "gazeteyenigun.com.tr"
+        "gazeteoksijen.com",
+        "hurriyet.com.tr"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -48,30 +48,25 @@
       "publication_approved": false,
       "coverage_label": "multi_publisher",
       "source_page_check": {
-        "reachable": true,
-        "http_status": 200,
-        "page_title": "İspanyol müziğinin efsane ismi Luz Casal ilk kez İzmir’de sahne alacak - Ege'ye Dair",
-        "og_title": "İspanyol müziğinin efsane ismi Luz Casal ilk kez İzmir’de sahne alacak",
-        "description": "Pedro Almodóvar imzalı “Yüksek Topuklar” filmiyle hafızalara kazınan dünyaca ünlü İspanyol sanatçı Luz Casal, 28 Aralık’ta İzmirli müzikseverlerle buluşacak.",
-        "error": null
+        "reachable": false,
+        "http_status": 403,
+        "page_title": "",
+        "og_title": "",
+        "description": "",
+        "error": "HTTP 403"
       },
       "independent_source_matches": [
         {
-          "source": "gazeteyenigun.com.tr",
-          "source_domain": "gazeteyenigun.com.tr",
-          "title": "Dünyaca ünlü İspanyol sanatçı Luz Casal ilk kez İzmir'de sahne alacak!",
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "title": "Banksy'den İngiliz oyuncu Michael Caine'e veda eseri",
           "summary": "",
-          "url": "https://www.gazeteyenigun.com.tr/haber/29290021/dunyaca-unlu-ispanyol-sanatci-luz-casal-ilk-kez-izmirde-sahne-alacak",
-          "match_score": 0.65,
+          "url": "https://www.hurriyet.com.tr/dunya/banksyden-ingiliz-oyuncu-michael-cainee-veda-eseri-43406564",
+          "match_score": 0.46,
           "shared_keywords": [
-            "alacak",
-            "casal",
-            "ilk",
-            "ispanyol",
-            "izmir",
-            "kez",
-            "luz",
-            "sahne"
+            "banksy",
+            "caine",
+            "michael"
           ],
           "match_basis": "title_and_context",
           "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
@@ -80,35 +75,35 @@
       "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
     },
     {
-      "title": "Banksy'nin Michael Caine'e ithaf ettiği yeni eseriyle ilgili neler biliniyor?",
-      "normalized_title": "banksy nin michael caine e ithaf ettigi yeni eseriyle ilgili neler biliniyor",
-      "url": "https://www.bbc.com/turkce/articles/cm782llv2lpzo",
-      "source": "bbc.com",
+      "title": "GQ Türkiye Men of the Year 2026 ödülleri dağıtıldı. Esra Dermancıoğlu ve Meryem Uzerli damga vurdu",
+      "normalized_title": "gq turkiye men of the year 2026 odulleri dagitildi esra dermancioglu ve meryem uzerli damga vurdu",
+      "url": "https://www.ntv.com.tr/yasam/galeri-gq-turkiye-men-of-the-year-2026-odulleri-dagitildi-esra-dermancioglu-ve-meryem-uzerli-damga-vurdu-1754454",
+      "source": "ntv.com.tr",
       "source_role": "publisher",
-      "source_domain": "bbc.com",
+      "source_domain": "ntv.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-08T02:29:20.991303+00:00",
+      "collected_at": "2026-12-08T12:56:11.432325+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "bbc.com",
-          "source_domain": "bbc.com",
-          "url": "https://www.bbc.com/turkce/articles/cm782llv2lpzo",
-          "title": "Banksy'nin Michael Caine'e ithaf ettiği yeni eseriyle ilgili neler biliniyor?"
-        },
-        {
           "source": "ntv.com.tr",
           "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/dunya/banksyden-michael-caine-eseri-1754417",
-          "title": "Banksy'den Michael Caine eseri"
+          "url": "https://www.ntv.com.tr/yasam/galeri-gq-turkiye-men-of-the-year-2026-odulleri-dagitildi-esra-dermancioglu-ve-meryem-uzerli-damga-vurdu-1754454",
+          "title": "GQ Türkiye Men of the Year 2026 ödülleri dağıtıldı. Esra Dermancıoğlu ve Meryem Uzerli damga vurdu"
+        },
+        {
+          "source": "gq.com.tr",
+          "source_domain": "gq.com.tr",
+          "url": "https://gq.com.tr/gq-odul-toreni-canli-yayin",
+          "title": "Men of the Year 2026 - İZLE"
         }
       ],
       "publisher_domains": [
-        "bbc.com",
+        "gq.com.tr",
         "ntv.com.tr"
       ],
       "publisher_count": 2,
@@ -125,23 +120,24 @@
       "source_page_check": {
         "reachable": true,
         "http_status": 200,
-        "page_title": "Banksy yeni eserini ünlü aktör Michael Caine'e ithaf etti  - BBC News Türkçe",
-        "og_title": "Banksy yeni eserini ünlü aktör Michael Caine'e ithaf etti  - BBC News Türkçe",
-        "description": "Eser, İngiliz aktörün portresi gibi görünüyor ve Caine'in gözlerinin yerinde iki güvenlik kamerası var. ",
+        "page_title": "GQ Türkiye Men of the Year 2026 ödülleri dağıtıldı. Esra Dermancıoğlu ve Meryem Uzerli damga vurdu | NTV Haber",
+        "og_title": "GQ Türkiye Men of the Year 2026 ödülleri dağıtıldı. Esra Dermancıoğlu ve Meryem Uzerli damga vurdu | NTV Haber",
+        "description": "GQ Türkiye Men of the Year ödülleri, dün akşam sahiplerini buldu. Birçok ünlü ismin ödüle layık görüldüğü gecede Esra Dermancıoğlu'nun gözyaşları ve Meryem Uzerli'nin konuşması dikkat çekti.",
         "error": null
       },
       "independent_source_matches": [
         {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "title": "Banksy'den Michael Caine eseri",
+          "source": "gq.com.tr",
+          "source_domain": "gq.com.tr",
+          "title": "Men of the Year 2026 - İZLE",
           "summary": "",
-          "url": "https://www.ntv.com.tr/dunya/banksyden-michael-caine-eseri-1754417",
-          "match_score": 0.54,
+          "url": "https://gq.com.tr/gq-odul-toreni-canli-yayin",
+          "match_score": 0.58,
           "shared_keywords": [
-            "banksy",
-            "caine",
-            "michael"
+            "2026",
+            "men",
+            "the",
+            "year"
           ],
           "match_basis": "title_and_context",
           "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
@@ -150,36 +146,36 @@
       "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
     },
     {
-      "title": "Özcan Deniz’den Kıbrıs sahnesinde 35 yıllık yolculuğa teşekkür",
-      "normalized_title": "ozcan deniz den kibris sahnesinde 35 yillik yolculuga tesekkur",
-      "url": "https://www.medyaege.com.tr/ozcan-denizden-kibris-sahnesinde-35-yillik-yolculuga-tesekkur-286907h.htm",
-      "source": "medyaege.com.tr",
+      "title": "Pop'un kralı Michael Jackson'ın ceketi rekor fiyata satıldı",
+      "normalized_title": "pop un krali michael jackson in ceketi rekor fiyata satildi",
+      "url": "https://www.hurriyet.com.tr/dunya/popun-krali-michael-jacksonin-ceketi-rekor-fiyata-satildi-43406436",
+      "source": "hurriyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "medyaege.com.tr",
+      "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-08T02:29:20.992079+00:00",
+      "collected_at": "2026-12-08T12:56:11.432516+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "tireboluhaber.net",
-          "source_domain": "tireboluhaber.net",
-          "url": "https://www.tireboluhaber.net/ozcan-deniz-kibrista-sahnelere-dondu-66737/",
-          "title": "Özcan Deniz, Kıbrıs’ta Sahnelere Döndü"
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/dunya/michael-jackson-in-thriller-ceketi-servet-degerinde-satildi-2562986",
+          "title": "Michael Jackson’ın ‘Thriller’ ceketi servet değerinde satıldı"
         },
         {
-          "source": "medyaege.com.tr",
-          "source_domain": "medyaege.com.tr",
-          "url": "https://www.medyaege.com.tr/ozcan-denizden-kibris-sahnesinde-35-yillik-yolculuga-tesekkur-286907h.htm",
-          "title": "Özcan Deniz’den Kıbrıs sahnesinde 35 yıllık yolculuğa teşekkür"
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/dunya/popun-krali-michael-jacksonin-ceketi-rekor-fiyata-satildi-43406436",
+          "title": "Pop'un kralı Michael Jackson'ın ceketi rekor fiyata satıldı"
         }
       ],
       "publisher_domains": [
-        "medyaege.com.tr",
-        "tireboluhaber.net"
+        "cumhuriyet.com.tr",
+        "hurriyet.com.tr"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -195,22 +191,24 @@
       "source_page_check": {
         "reachable": true,
         "http_status": 200,
-        "page_title": "Özcan Deniz’den Kıbrıs sahnesinde 35 yıllık yolculuğa teşekkür",
-        "og_title": "Özcan Deniz’den Kıbrıs sahnesinde 35 yıllık yolculuğa teşekkür",
-        "description": "Kıbrıs’ta Elexus Hotel’de sahne alan Özcan Deniz, 35 yıllık sanat hayatı boyunca kendisini yalnız bırakmayan dinleyicilerine teşekkür etti. Deniz, konserde “Son Yemek” ve “Neredesin Firuze” filmlerinden de söz etti.",
+        "page_title": "Pop'un kralı Michael Jackson'ın ceketi rekor fiyata satıldı - Hürriyet Haberler",
+        "og_title": "Pop'un kralı Michael Jackson'ın ceketi rekor fiyata satıldı",
+        "description": "Güncel Haberler - ABD'li efsane şarkıcı Michael Jackson'ın Thriller klibinde giydiği ceket, yapılan açık artırmada rekor fiyata satıldı.",
         "error": null
       },
       "independent_source_matches": [
         {
-          "source": "tireboluhaber.net",
-          "source_domain": "tireboluhaber.net",
-          "title": "Özcan Deniz, Kıbrıs’ta Sahnelere Döndü",
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "title": "Michael Jackson’ın ‘Thriller’ ceketi servet değerinde satıldı",
           "summary": "",
-          "url": "https://www.tireboluhaber.net/ozcan-deniz-kibrista-sahnelere-dondu-66737/",
-          "match_score": 0.46,
+          "url": "https://www.cumhuriyet.com.tr/dunya/michael-jackson-in-thriller-ceketi-servet-degerinde-satildi-2562986",
+          "match_score": 0.54,
           "shared_keywords": [
-            "deniz",
-            "ozcan"
+            "ceketi",
+            "jackson",
+            "michael",
+            "sat"
           ],
           "match_basis": "title_and_context",
           "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
