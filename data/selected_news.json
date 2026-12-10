@@ -1,125 +1,23 @@
 {
-  "generated_at": "2026-12-10T16:32:54.398598+00:00",
-  "candidate_count": 66,
+  "generated_at": "2026-12-10T23:16:36.789267+00:00",
+  "candidate_count": 60,
   "event_group_count": 48,
-  "multi_publisher_event_count": 9,
+  "multi_publisher_event_count": 7,
   "selection_count": 3,
   "target_count": 3,
   "note": "Trend score is a heuristic proxy based on distinct publisher coverage, discovery-feed repetition and recency; it is not a measured view/share count. Selected items still require verification and visual-rights review.",
   "items": [
     {
-      "title": "Levent Üzümcü hakkında ev hapsi kararı kaldırıldı: Yurt dışına çıkış yasağı sürüyor",
-      "normalized_title": "levent uzumcu hakkinda ev hapsi karari kaldirildi yurt disina cikis yasagi suruyor",
-      "url": "https://www.evrensel.net/haber/6013308/levent-uzumcu-hakkinda-ev-hapsi-karari-kaldirildi-yurt-disina-cikis-yasagi-suruyor",
-      "source": "evrensel.net",
+      "title": "Robert Pattinson'dan James Bond rolü itirafı: 'Hayal gücümün ötesinde'",
+      "normalized_title": "robert pattinson dan james bond rolu itirafi hayal gucumun otesinde",
+      "url": "https://tr.euronews.com/2026/12/10/robert-pattinson-dune-3-ve-james-bondlu-yilina-kendisi-de-saskin",
+      "source": "tr.euronews.com",
       "source_role": "publisher",
-      "source_domain": "evrensel.net",
+      "source_domain": "tr.euronews.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.412564+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "evrensel.net",
-          "source_domain": "evrensel.net",
-          "url": "https://www.evrensel.net/haber/6013308/levent-uzumcu-hakkinda-ev-hapsi-karari-kaldirildi-yurt-disina-cikis-yasagi-suruyor",
-          "title": "Levent Üzümcü hakkında ev hapsi kararı kaldırıldı: Yurt dışına çıkış yasağı sürüyor"
-        },
-        {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/turkiye/levent-uzumcu-nun-ev-hapsi-kaldirildi-yurt-disi-yasagi-suruyor-2563694",
-          "title": "Levent Üzümcü’nün ev hapsi kaldırıldı: Yurtdışı yasağı sürüyor"
-        },
-        {
-          "source": "t24.com.tr",
-          "source_domain": "t24.com.tr",
-          "url": "https://t24.com.tr/gundem/oyuncu-levent-uzumcunun-148-gunluk-ev-hapsi-kaldirildi,1363465",
-          "title": "Oyuncu Levent Üzümcü'nün 148 günlük ev hapsi kaldırıldı!"
-        },
-        {
-          "source": "medyascope.tv",
-          "source_domain": "medyascope.tv",
-          "url": "https://medyascope.tv/2026/12/10/levent-uzumcunun-ev-hapsi-kaldirildi/",
-          "title": "Levent Üzümcü’nün ev hapsi kaldırıldı"
-        }
-      ],
-      "publisher_domains": [
-        "cumhuriyet.com.tr",
-        "evrensel.net",
-        "medyascope.tv",
-        "t24.com.tr"
-      ],
-      "publisher_count": 4,
-      "direct_article_count": 4,
-      "event_member_count": 4,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 40.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Yapımcı Necati Akpınar son yolculuğuna uğurlandı",
-      "normalized_title": "yapimci necati akpinar son yolculuguna ugurlandi",
-      "url": "https://www.aa.com.tr/tr/kultur/yapimci-necati-akpinar-son-yolculuguna-ugurlandi/4153138",
-      "source": "aa.com.tr",
-      "source_role": "publisher",
-      "source_domain": "aa.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.412284+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "aa.com.tr",
-          "source_domain": "aa.com.tr",
-          "url": "https://www.aa.com.tr/tr/kultur/yapimci-necati-akpinar-son-yolculuguna-ugurlandi/4153138",
-          "title": "Yapımcı Necati Akpınar son yolculuğuna uğurlandı"
-        },
-        {
-          "source": "medyascope.tv",
-          "source_domain": "medyascope.tv",
-          "url": "https://medyascope.tv/2026/12/09/necati-akpinar-son-yolculuguna-ugurlandi/",
-          "title": "Necati Akpınar son yolculuğuna uğurlandı"
-        }
-      ],
-      "publisher_domains": [
-        "aa.com.tr",
-        "medyascope.tv"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Robert Pattinson'dan James Bond itirafı: Sadece 20 dakika sakladı",
-      "normalized_title": "robert pattinson dan james bond itirafi sadece 20 dakika sakladi",
-      "url": "https://www.cumhuriyet.com.tr/magazin/robert-pattinson-dan-james-bond-itirafi-sadece-20-dakika-sakladi-2563655",
-      "source": "cumhuriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.413889+00:00",
+      "collected_at": "2026-12-10T23:15:59.735810+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -134,199 +32,7 @@
           "source": "tr.euronews.com",
           "source_domain": "tr.euronews.com",
           "url": "https://tr.euronews.com/2026/12/10/robert-pattinson-dune-3-ve-james-bondlu-yilina-kendisi-de-saskin",
-          "title": "Robert Pattinson: Dune 3 ve James Bond'lu yılına kendisi de şaşkın"
-        }
-      ],
-      "publisher_domains": [
-        "cumhuriyet.com.tr",
-        "tr.euronews.com"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    }
-  ],
-  "event_groups_preview": [
-    {
-      "title": "Levent Üzümcü hakkında ev hapsi kararı kaldırıldı: Yurt dışına çıkış yasağı sürüyor",
-      "normalized_title": "levent uzumcu hakkinda ev hapsi karari kaldirildi yurt disina cikis yasagi suruyor",
-      "url": "https://www.evrensel.net/haber/6013308/levent-uzumcu-hakkinda-ev-hapsi-karari-kaldirildi-yurt-disina-cikis-yasagi-suruyor",
-      "source": "evrensel.net",
-      "source_role": "publisher",
-      "source_domain": "evrensel.net",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.412564+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "evrensel.net",
-          "source_domain": "evrensel.net",
-          "url": "https://www.evrensel.net/haber/6013308/levent-uzumcu-hakkinda-ev-hapsi-karari-kaldirildi-yurt-disina-cikis-yasagi-suruyor",
-          "title": "Levent Üzümcü hakkında ev hapsi kararı kaldırıldı: Yurt dışına çıkış yasağı sürüyor"
-        },
-        {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/turkiye/levent-uzumcu-nun-ev-hapsi-kaldirildi-yurt-disi-yasagi-suruyor-2563694",
-          "title": "Levent Üzümcü’nün ev hapsi kaldırıldı: Yurtdışı yasağı sürüyor"
-        },
-        {
-          "source": "t24.com.tr",
-          "source_domain": "t24.com.tr",
-          "url": "https://t24.com.tr/gundem/oyuncu-levent-uzumcunun-148-gunluk-ev-hapsi-kaldirildi,1363465",
-          "title": "Oyuncu Levent Üzümcü'nün 148 günlük ev hapsi kaldırıldı!"
-        },
-        {
-          "source": "medyascope.tv",
-          "source_domain": "medyascope.tv",
-          "url": "https://medyascope.tv/2026/12/10/levent-uzumcunun-ev-hapsi-kaldirildi/",
-          "title": "Levent Üzümcü’nün ev hapsi kaldırıldı"
-        }
-      ],
-      "publisher_domains": [
-        "cumhuriyet.com.tr",
-        "evrensel.net",
-        "medyascope.tv",
-        "t24.com.tr"
-      ],
-      "publisher_count": 4,
-      "direct_article_count": 4,
-      "event_member_count": 4,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 40.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Yapımcı Necati Akpınar son yolculuğuna uğurlandı",
-      "normalized_title": "yapimci necati akpinar son yolculuguna ugurlandi",
-      "url": "https://www.aa.com.tr/tr/kultur/yapimci-necati-akpinar-son-yolculuguna-ugurlandi/4153138",
-      "source": "aa.com.tr",
-      "source_role": "publisher",
-      "source_domain": "aa.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.412284+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "aa.com.tr",
-          "source_domain": "aa.com.tr",
-          "url": "https://www.aa.com.tr/tr/kultur/yapimci-necati-akpinar-son-yolculuguna-ugurlandi/4153138",
-          "title": "Yapımcı Necati Akpınar son yolculuğuna uğurlandı"
-        },
-        {
-          "source": "medyascope.tv",
-          "source_domain": "medyascope.tv",
-          "url": "https://medyascope.tv/2026/12/09/necati-akpinar-son-yolculuguna-ugurlandi/",
-          "title": "Necati Akpınar son yolculuğuna uğurlandı"
-        }
-      ],
-      "publisher_domains": [
-        "aa.com.tr",
-        "medyascope.tv"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Haberler | İspanyol diva İzmir’e geliyor",
-      "normalized_title": "haberler ispanyol diva izmir e geliyor",
-      "url": "https://www.izmir.bel.tr/tr/Haberler/ispanyol-diva-izmir-e-geliyor/59976/156",
-      "source": "izmir.bel.tr",
-      "source_role": "publisher",
-      "source_domain": "izmir.bel.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.413512+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "egedesonsoz.com",
-          "source_domain": "egedesonsoz.com",
-          "url": "https://www.egedesonsoz.com/ispanyol-diva-izmire-geliyor",
-          "title": "İspanyol diva İzmir’e geliyor"
-        },
-        {
-          "source": "izmir.bel.tr",
-          "source_domain": "izmir.bel.tr",
-          "url": "https://www.izmir.bel.tr/tr/Haberler/ispanyol-diva-izmir-e-geliyor/59976/156",
-          "title": "Haberler | İspanyol diva İzmir’e geliyor"
-        }
-      ],
-      "publisher_domains": [
-        "egedesonsoz.com",
-        "izmir.bel.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Robert Pattinson'dan James Bond itirafı: Sadece 20 dakika sakladı",
-      "normalized_title": "robert pattinson dan james bond itirafi sadece 20 dakika sakladi",
-      "url": "https://www.cumhuriyet.com.tr/magazin/robert-pattinson-dan-james-bond-itirafi-sadece-20-dakika-sakladi-2563655",
-      "source": "cumhuriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.413889+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/magazin/robert-pattinson-dan-james-bond-itirafi-sadece-20-dakika-sakladi-2563655",
-          "title": "Robert Pattinson'dan James Bond itirafı: Sadece 20 dakika sakladı"
-        },
-        {
-          "source": "tr.euronews.com",
-          "source_domain": "tr.euronews.com",
-          "url": "https://tr.euronews.com/2026/12/10/robert-pattinson-dune-3-ve-james-bondlu-yilina-kendisi-de-saskin",
-          "title": "Robert Pattinson: Dune 3 ve James Bond'lu yılına kendisi de şaşkın"
+          "title": "Robert Pattinson'dan James Bond rolü itirafı: 'Hayal gücümün ötesinde'"
         }
       ],
       "publisher_domains": [
@@ -355,7 +61,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.414790+00:00",
+      "collected_at": "2026-12-10T23:15:59.736018+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -390,16 +96,62 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Yılın ikonu Bad Bunny! Porto Rikolu şarkıcı Time dergisi tarafından 2026'nın ikonu seçildi",
-      "normalized_title": "yilin ikonu bad bunny porto rikolu sarkici time dergisi tarafindan 2026 nin ikonu secildi",
-      "url": "https://www.haberturk.com/magazin/foto/yilin-ikonu-bad-bunny-porto-rikolu-sarkici-time-dergisi-tarafindan-2026-nin-ikonu-secildi-3933505",
-      "source": "haberturk.com",
+      "title": "Mabel Matiz’den GQ Türkiye’ye: Çeşitlilik ve cinsiyet eşitliği sözünüz nerede?",
+      "normalized_title": "mabel matiz den gq turkiye ye cesitlilik ve cinsiyet esitligi sozunuz nerede",
+      "url": "https://bianet.org/haber/mabel-matizden-gq-turkiyeye-cesitlilik-ve-cinsiyet-esitligi-sozunuz-nerede-326218",
+      "source": "bianet.org",
       "source_role": "publisher",
-      "source_domain": "haberturk.com",
+      "source_domain": "bianet.org",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.415538+00:00",
+      "collected_at": "2026-12-10T23:15:59.736665+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "diken.com.tr",
+          "source_domain": "diken.com.tr",
+          "url": "https://www.diken.com.tr/mabel-matiz-gq-turkiyeyi-topa-tuttu/",
+          "title": "Mabel Matiz GQ Türkiye'yi topa tuttu"
+        },
+        {
+          "source": "bianet.org",
+          "source_domain": "bianet.org",
+          "url": "https://bianet.org/haber/mabel-matizden-gq-turkiyeye-cesitlilik-ve-cinsiyet-esitligi-sozunuz-nerede-326218",
+          "title": "Mabel Matiz’den GQ Türkiye’ye: Çeşitlilik ve cinsiyet eşitliği sözünüz nerede?"
+        }
+      ],
+      "publisher_domains": [
+        "bianet.org",
+        "diken.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    }
+  ],
+  "event_groups_preview": [
+    {
+      "title": "Robert Pattinson'dan James Bond rolü itirafı: 'Hayal gücümün ötesinde'",
+      "normalized_title": "robert pattinson dan james bond rolu itirafi hayal gucumun otesinde",
+      "url": "https://tr.euronews.com/2026/12/10/robert-pattinson-dune-3-ve-james-bondlu-yilina-kendisi-de-saskin",
+      "source": "tr.euronews.com",
+      "source_role": "publisher",
+      "source_domain": "tr.euronews.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-10T23:15:59.735810+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -407,14 +159,58 @@
         {
           "source": "cumhuriyet.com.tr",
           "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/magazin/bad-bunny-time-dergisi-tarafindan-2026-nin-ikonu-secildi-2563427",
-          "title": "Bad Bunny, Time dergisi tarafından 2026'nın ikonu seçildi"
+          "url": "https://www.cumhuriyet.com.tr/magazin/robert-pattinson-dan-james-bond-itirafi-sadece-20-dakika-sakladi-2563655",
+          "title": "Robert Pattinson'dan James Bond itirafı: Sadece 20 dakika sakladı"
+        },
+        {
+          "source": "tr.euronews.com",
+          "source_domain": "tr.euronews.com",
+          "url": "https://tr.euronews.com/2026/12/10/robert-pattinson-dune-3-ve-james-bondlu-yilina-kendisi-de-saskin",
+          "title": "Robert Pattinson'dan James Bond rolü itirafı: 'Hayal gücümün ötesinde'"
+        }
+      ],
+      "publisher_domains": [
+        "cumhuriyet.com.tr",
+        "tr.euronews.com"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Ahu Yağtu'dan sevgilisi Bora Cengiz'e romantik doğum günü kutlaması",
+      "normalized_title": "ahu yagtu dan sevgilisi bora cengiz e romantik dogum gunu kutlamasi",
+      "url": "https://www.cumhuriyet.com.tr/magazin/ahu-yagtu-dan-sevgilisi-bora-cengiz-e-romantik-dogum-gunu-kutlamasi-2563637",
+      "source": "cumhuriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "cumhuriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-10T23:15:59.736018+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/magazin/ahu-yagtu-dan-sevgilisi-bora-cengiz-e-romantik-dogum-gunu-kutlamasi-2563637",
+          "title": "Ahu Yağtu'dan sevgilisi Bora Cengiz'e romantik doğum günü kutlaması"
         },
         {
           "source": "haberturk.com",
           "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/foto/yilin-ikonu-bad-bunny-porto-rikolu-sarkici-time-dergisi-tarafindan-2026-nin-ikonu-secildi-3933505",
-          "title": "Yılın ikonu Bad Bunny! Porto Rikolu şarkıcı Time dergisi tarafından 2026'nın ikonu seçildi"
+          "url": "https://www.haberturk.com/magazin/foto/ahu-yagtu-dan-sevgilisine-mutlu-yaslarin-olsun-bir-tanecigim-3933771",
+          "title": "Ahu Yağtu'dan sevgilisi Bora Cengiz'e: Bana ilki yaşattın"
         }
       ],
       "publisher_domains": [
@@ -443,7 +239,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.416000+00:00",
+      "collected_at": "2026-12-10T23:15:59.736357+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -487,7 +283,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.415915+00:00",
+      "collected_at": "2026-12-10T23:15:59.736298+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -522,6 +318,50 @@
       "coverage_label": "multi_publisher"
     },
     {
+      "title": "Yılın ikonu Bad Bunny! Porto Rikolu şarkıcı Time dergisi tarafından 2026'nın ikonu seçildi",
+      "normalized_title": "yilin ikonu bad bunny porto rikolu sarkici time dergisi tarafindan 2026 nin ikonu secildi",
+      "url": "https://www.haberturk.com/magazin/foto/yilin-ikonu-bad-bunny-porto-rikolu-sarkici-time-dergisi-tarafindan-2026-nin-ikonu-secildi-3933505",
+      "source": "haberturk.com",
+      "source_role": "publisher",
+      "source_domain": "haberturk.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-10T23:15:59.736465+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/magazin/bad-bunny-time-dergisi-tarafindan-2026-nin-ikonu-secildi-2563427",
+          "title": "Bad Bunny, Time dergisi tarafından 2026'nın ikonu seçildi"
+        },
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/foto/yilin-ikonu-bad-bunny-porto-rikolu-sarkici-time-dergisi-tarafindan-2026-nin-ikonu-secildi-3933505",
+          "title": "Yılın ikonu Bad Bunny! Porto Rikolu şarkıcı Time dergisi tarafından 2026'nın ikonu seçildi"
+        }
+      ],
+      "publisher_domains": [
+        "cumhuriyet.com.tr",
+        "haberturk.com"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
       "title": "Mabel Matiz’den GQ Türkiye’ye: Çeşitlilik ve cinsiyet eşitliği sözünüz nerede?",
       "normalized_title": "mabel matiz den gq turkiye ye cesitlilik ve cinsiyet esitligi sozunuz nerede",
       "url": "https://bianet.org/haber/mabel-matizden-gq-turkiyeye-cesitlilik-ve-cinsiyet-esitligi-sozunuz-nerede-326218",
@@ -531,7 +371,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.416157+00:00",
+      "collected_at": "2026-12-10T23:15:59.736665+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -566,6 +406,87 @@
       "coverage_label": "multi_publisher"
     },
     {
+      "title": "Altın 61 Ödülleri’nde Çaykaralı Oyunculara Büyük Gurur",
+      "normalized_title": "altin 61 odulleri nde caykarali oyunculara buyuk gurur",
+      "url": "https://www.caykaragazetesi.com/caykara-haberleri/altin-61-odullerinde-caykarali-oyunculara-buyuk-gurur-89048/",
+      "source": "caykaragazetesi.com",
+      "source_role": "publisher",
+      "source_domain": "caykaragazetesi.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-10T23:15:59.737341+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "61saat.com",
+          "source_domain": "61saat.com",
+          "url": "https://www.61saat.com/altin-61-odullerinde-oyunculardan-trabzon-vurgusu",
+          "title": "Altın 61 Ödülleri’nde oyunculardan Trabzon vurgusu"
+        },
+        {
+          "source": "caykaragazetesi.com",
+          "source_domain": "caykaragazetesi.com",
+          "url": "https://www.caykaragazetesi.com/caykara-haberleri/altin-61-odullerinde-caykarali-oyunculara-buyuk-gurur-89048/",
+          "title": "Altın 61 Ödülleri’nde Çaykaralı Oyunculara Büyük Gurur"
+        }
+      ],
+      "publisher_domains": [
+        "61saat.com",
+        "caykaragazetesi.com"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Yeni Kuşak Müzisyenler: Zeki Arkun",
+      "normalized_title": "yeni kusak muzisyenler zeki arkun",
+      "url": "https://vogue.com.tr/muzik/yeni-kusak-muzisyenler-zeki-arkun",
+      "source": "vogue.com.tr",
+      "source_role": "publisher",
+      "source_domain": "vogue.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-10T23:15:59.735970+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "vogue.com.tr",
+          "source_domain": "vogue.com.tr",
+          "url": "https://vogue.com.tr/muzik/yeni-kusak-muzisyenler-tuana",
+          "title": "Yeni Kuşak Müzisyenler: Tuana"
+        }
+      ],
+      "publisher_domains": [
+        "vogue.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.5,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
       "title": "Yılın aşk dolu anları: 2026 yılında evlenen ünlü isimler",
       "normalized_title": "yilin ask dolu anlari 2026 yilinda evlenen unlu isimler",
       "url": "https://www.cumhuriyet.com.tr/yasam/yilin-ask-dolu-anlari-2026-yilinda-evlenen-unlu-isimler-2562778",
@@ -575,7 +496,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.416742+00:00",
+      "collected_at": "2026-12-10T23:15:59.737012+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -603,29 +524,140 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Şükran Ovalı Yılmaz Erdoğan’ın kızı Berfin’in yanında ayrılmadı",
-      "normalized_title": "sukran ovali yilmaz erdogan in kizi berfin in yaninda ayrilmadi",
-      "url": "https://www.gazeteduvar.com.tr/sukran-ovali-yilmaz-erdoganin-kizi-berfinin-yaninda-ayrilmadi-haber-1766867",
-      "source": "gazeteduvar.com.tr",
+      "title": "Sanatçı Levent Üzümcü'nün ev hapsi 148 gün sonra kaldırıldı",
+      "normalized_title": "sanatci levent uzumcu nun ev hapsi 148 gun sonra kaldirildi",
+      "url": "https://haber.sol.org.tr/haber/sanatci-levent-uzumcunun-ev-hapsi-148-gun-sonra-kaldirildi-417110",
+      "source": "haber.sol.org.tr",
       "source_role": "publisher",
-      "source_domain": "gazeteduvar.com.tr",
+      "source_domain": "haber.sol.org.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.412473+00:00",
+      "collected_at": "2026-12-10T23:15:59.734318+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "gazeteduvar.com.tr",
-          "source_domain": "gazeteduvar.com.tr",
-          "url": "https://www.gazeteduvar.com.tr/sukran-ovali-yilmaz-erdoganin-kizi-berfinin-yaninda-ayrilmadi-haber-1766867",
-          "title": "Şükran Ovalı Yılmaz Erdoğan’ın kızı Berfin’in yanında ayrılmadı"
+          "source": "haber.sol.org.tr",
+          "source_domain": "haber.sol.org.tr",
+          "url": "https://haber.sol.org.tr/haber/sanatci-levent-uzumcunun-ev-hapsi-148-gun-sonra-kaldirildi-417110",
+          "title": "Sanatçı Levent Üzümcü'nün ev hapsi 148 gün sonra kaldırıldı"
         }
       ],
       "publisher_domains": [
-        "gazeteduvar.com.tr"
+        "haber.sol.org.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Yapımcı Necati Akpınar son yolculuğuna uğurlandı",
+      "normalized_title": "yapimci necati akpinar son yolculuguna ugurlandi",
+      "url": "https://www.aa.com.tr/tr/kultur/yapimci-necati-akpinar-son-yolculuguna-ugurlandi/4153138",
+      "source": "aa.com.tr",
+      "source_role": "publisher",
+      "source_domain": "aa.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-10T23:15:59.734450+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "aa.com.tr",
+          "source_domain": "aa.com.tr",
+          "url": "https://www.aa.com.tr/tr/kultur/yapimci-necati-akpinar-son-yolculuguna-ugurlandi/4153138",
+          "title": "Yapımcı Necati Akpınar son yolculuğuna uğurlandı"
+        }
+      ],
+      "publisher_domains": [
+        "aa.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Bir güzel ‘abi’ye veda… Unutulmaz filmlerin arkasındaki isim: Necati Akpınar | Fulya Soybaş Köşe Yazısı",
+      "normalized_title": "bir guzel abi ye veda unutulmaz filmlerin arkasindaki isim necati akpinar fulya soybas kose yazisi",
+      "url": "https://www.hurriyet.com.tr/yazarlar/fulya-soybas/bir-guzel-abiye-veda-unutulmaz-filmlerin-arkasindaki-isim-necati-akpinar-43409884",
+      "source": "hurriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "hurriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-10T23:15:59.734576+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/yazarlar/fulya-soybas/bir-guzel-abiye-veda-unutulmaz-filmlerin-arkasindaki-isim-necati-akpinar-43409884",
+          "title": "Bir güzel ‘abi’ye veda… Unutulmaz filmlerin arkasındaki isim: Necati Akpınar | Fulya Soybaş Köşe Yazısı"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Akpınar’ın cenaze töreninde Yılmaz Erdoğan gözyaşlarına boğuldu",
+      "normalized_title": "akpinar in cenaze toreninde yilmaz erdogan gozyaslarina boguldu",
+      "url": "https://www.yeniasir.com.tr/yasam/2026/12/10/akpinarin-cenaze-toreninde-yilmaz-erdogan-gozyaslarina-boguldu",
+      "source": "yeniasir.com.tr",
+      "source_role": "publisher",
+      "source_domain": "yeniasir.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-10T23:15:59.734627+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "yeniasir.com.tr",
+          "source_domain": "yeniasir.com.tr",
+          "url": "https://www.yeniasir.com.tr/yasam/2026/12/10/akpinarin-cenaze-toreninde-yilmaz-erdogan-gozyaslarina-boguldu",
+          "title": "Akpınar’ın cenaze töreninde Yılmaz Erdoğan gözyaşlarına boğuldu"
+        }
+      ],
+      "publisher_domains": [
+        "yeniasir.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -649,7 +681,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.412876+00:00",
+      "collected_at": "2026-12-10T23:15:59.734698+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -677,154 +709,6 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Türk sanat müziğinin usta bestekarı Erol Sayan'a veda. \"Müziğin kendisiydi\"",
-      "normalized_title": "turk sanat muziginin usta bestekari erol sayan a veda muzigin kendisiydi",
-      "url": "https://www.ntv.com.tr/yasam/galeri-turk-sanat-muziginin-usta-bestekari-erol-sayana-veda-muzigin-kendisiydi-1754722",
-      "source": "ntv.com.tr",
-      "source_role": "publisher",
-      "source_domain": "ntv.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.412953+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/galeri-turk-sanat-muziginin-usta-bestekari-erol-sayana-veda-muzigin-kendisiydi-1754722",
-          "title": "Türk sanat müziğinin usta bestekarı Erol Sayan'a veda. \"Müziğin kendisiydi\""
-        }
-      ],
-      "publisher_domains": [
-        "ntv.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Erol Sayan'ın ardından... 'Benim kılıcım da bestem'... Müzik duymadan beste... ODTÜ'de musiki korosu",
-      "normalized_title": "erol sayan in ardindan benim kilicim da bestem muzik duymadan beste odtu de musiki korosu",
-      "url": "https://www.odatv.com/kultur-sanat/erol-sayan-kimdir-benim-kilicim-da-bestem-muzik-duymadan-beste-yapti-odtude-musiki-korosu-kurdu-120174639",
-      "source": "odatv.com",
-      "source_role": "publisher",
-      "source_domain": "odatv.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.413041+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "odatv.com",
-          "source_domain": "odatv.com",
-          "url": "https://www.odatv.com/kultur-sanat/erol-sayan-kimdir-benim-kilicim-da-bestem-muzik-duymadan-beste-yapti-odtude-musiki-korosu-kurdu-120174639",
-          "title": "Erol Sayan'ın ardından... 'Benim kılıcım da bestem'... Müzik duymadan beste... ODTÜ'de musiki korosu"
-        }
-      ],
-      "publisher_domains": [
-        "odatv.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Usta bestekar Erol Sayan son yolculuğuna uğurlandı",
-      "normalized_title": "usta bestekar erol sayan son yolculuguna ugurlandi",
-      "url": "https://www.trthaber.com/haber/turkiye/usta-bestekar-erol-sayan-son-yolculuguna-ugurlandi-965982.html",
-      "source": "trthaber.com",
-      "source_role": "publisher",
-      "source_domain": "trthaber.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.413124+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "trthaber.com",
-          "source_domain": "trthaber.com",
-          "url": "https://www.trthaber.com/haber/turkiye/usta-bestekar-erol-sayan-son-yolculuguna-ugurlandi-965982.html",
-          "title": "Usta bestekar Erol Sayan son yolculuğuna uğurlandı"
-        }
-      ],
-      "publisher_domains": [
-        "trthaber.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Cumhurbaşkanımız Erdoğan bestekar Sayan için başsağlığı diledi 07-12-2026 23:25:34",
-      "normalized_title": "cumhurbaskanimiz erdogan bestekar sayan icin bassagligi diledi 07 12 2026 23 25 34",
-      "url": "https://www.akparti.org.tr/haberler/cumhurbaskanimiz-erdogan-bestekar-sayan-icin-bassagligi-diledi-07-12-2026-23-25-34/",
-      "source": "akparti.org.tr",
-      "source_role": "publisher",
-      "source_domain": "akparti.org.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.413204+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "akparti.org.tr",
-          "source_domain": "akparti.org.tr",
-          "url": "https://www.akparti.org.tr/haberler/cumhurbaskanimiz-erdogan-bestekar-sayan-icin-bassagligi-diledi-07-12-2026-23-25-34/",
-          "title": "Cumhurbaşkanımız Erdoğan bestekar Sayan için başsağlığı diledi 07-12-2026 23:25:34"
-        }
-      ],
-      "publisher_domains": [
-        "akparti.org.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
       "title": "Elif Buse Doğan, Smart Sahne'ye çıktı",
       "normalized_title": "elif buse dogan smart sahne ye cikti",
       "url": "https://www.hurriyet.com.tr/kelebek/televizyon/elif-buse-dogan-smart-sahneye-cikti-43408150",
@@ -834,7 +718,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.413266+00:00",
+      "collected_at": "2026-12-10T23:15:59.734744+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -862,6 +746,43 @@
       "coverage_label": "single_publisher"
     },
     {
+      "title": "İspanyol diva İzmir’e geliyor",
+      "normalized_title": "ispanyol diva izmir e geliyor",
+      "url": "https://www.egedesonsoz.com/ispanyol-diva-izmire-geliyor",
+      "source": "egedesonsoz.com",
+      "source_role": "publisher",
+      "source_domain": "egedesonsoz.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-10T23:15:59.734783+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "egedesonsoz.com",
+          "source_domain": "egedesonsoz.com",
+          "url": "https://www.egedesonsoz.com/ispanyol-diva-izmire-geliyor",
+          "title": "İspanyol diva İzmir’e geliyor"
+        }
+      ],
+      "publisher_domains": [
+        "egedesonsoz.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
       "title": "'Yüksek Topuklar'ın unutulmaz sesi Luz Casal ilk kez İzmir’de",
       "normalized_title": "yuksek topuklar in unutulmaz sesi luz casal ilk kez izmir de",
       "url": "https://tr.euronews.com/2026/12/09/almodovar-filmi-yuksek-topuklarin-unutulmaz-sesi-luz-casal-ilk-kez-izmirde",
@@ -871,7 +792,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.413392+00:00",
+      "collected_at": "2026-12-10T23:15:59.734836+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -899,29 +820,177 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Luz Casal, 28 Aralık'ta İzmir'de konser verecek",
-      "normalized_title": "luz casal 28 aralik ta izmir de konser verecek",
-      "url": "https://www.evrensel.net/haber/6013186/luz-casal-28-aralik-ta-izmir-de-konser-verecek",
-      "source": "evrensel.net",
+      "title": "Luz Casal 28 Aralık'ta Ahmed Adnan Saygun Sanat Merkezi'nde",
+      "normalized_title": "luz casal 28 aralik ta ahmed adnan saygun sanat merkezi nde",
+      "url": "https://www.sanatmat.com/etkinlik/luz-casal-28-aralikta-ahmed-adnan-saygun-sanat-merkezinde-5218",
+      "source": "sanatmat.com",
       "source_role": "publisher",
-      "source_domain": "evrensel.net",
+      "source_domain": "sanatmat.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.413454+00:00",
+      "collected_at": "2026-12-10T23:15:59.734952+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "evrensel.net",
-          "source_domain": "evrensel.net",
-          "url": "https://www.evrensel.net/haber/6013186/luz-casal-28-aralik-ta-izmir-de-konser-verecek",
-          "title": "Luz Casal, 28 Aralık'ta İzmir'de konser verecek"
+          "source": "sanatmat.com",
+          "source_domain": "sanatmat.com",
+          "url": "https://www.sanatmat.com/etkinlik/luz-casal-28-aralikta-ahmed-adnan-saygun-sanat-merkezinde-5218",
+          "title": "Luz Casal 28 Aralık'ta Ahmed Adnan Saygun Sanat Merkezi'nde"
         }
       ],
       "publisher_domains": [
-        "evrensel.net"
+        "sanatmat.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Türk sanat müziğinin usta bestekarı Erol Sayan'a veda. \"Müziğin kendisiydi\"",
+      "normalized_title": "turk sanat muziginin usta bestekari erol sayan a veda muzigin kendisiydi",
+      "url": "https://www.ntv.com.tr/yasam/galeri-turk-sanat-muziginin-usta-bestekari-erol-sayana-veda-muzigin-kendisiydi-1754722",
+      "source": "ntv.com.tr",
+      "source_role": "publisher",
+      "source_domain": "ntv.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-10T23:15:59.735007+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "ntv.com.tr",
+          "source_domain": "ntv.com.tr",
+          "url": "https://www.ntv.com.tr/yasam/galeri-turk-sanat-muziginin-usta-bestekari-erol-sayana-veda-muzigin-kendisiydi-1754722",
+          "title": "Türk sanat müziğinin usta bestekarı Erol Sayan'a veda. \"Müziğin kendisiydi\""
+        }
+      ],
+      "publisher_domains": [
+        "ntv.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Sanatın iki büyük kaybı",
+      "normalized_title": "sanatin iki buyuk kaybi",
+      "url": "https://fatihaltayli.com.tr/yazarlar/fatih-altayli/2026-12-10/sanatin-iki-buyuk-kaybi",
+      "source": "fatihaltayli.com.tr",
+      "source_role": "publisher",
+      "source_domain": "fatihaltayli.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-10T23:15:59.735089+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "fatihaltayli.com.tr",
+          "source_domain": "fatihaltayli.com.tr",
+          "url": "https://fatihaltayli.com.tr/yazarlar/fatih-altayli/2026-12-10/sanatin-iki-buyuk-kaybi",
+          "title": "Sanatın iki büyük kaybı"
+        }
+      ],
+      "publisher_domains": [
+        "fatihaltayli.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Usta bestekar Erol Sayan son yolculuğuna uğurlandı",
+      "normalized_title": "usta bestekar erol sayan son yolculuguna ugurlandi",
+      "url": "https://www.trthaber.com/haber/turkiye/usta-bestekar-erol-sayan-son-yolculuguna-ugurlandi-965982.html",
+      "source": "trthaber.com",
+      "source_role": "publisher",
+      "source_domain": "trthaber.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-10T23:15:59.735131+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "trthaber.com",
+          "source_domain": "trthaber.com",
+          "url": "https://www.trthaber.com/haber/turkiye/usta-bestekar-erol-sayan-son-yolculuguna-ugurlandi-965982.html",
+          "title": "Usta bestekar Erol Sayan son yolculuğuna uğurlandı"
+        }
+      ],
+      "publisher_domains": [
+        "trthaber.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "ÖZEL HABER | Sahnede nepotizm: İstanbul Devlet Tiyatrosu Müdürü görevden ayrıldı: Koreograf eşine Devlet Tiyatroları’ndan iş yağdırmış",
+      "normalized_title": "ozel haber sahnede nepotizm istanbul devlet tiyatrosu muduru gorevden ayrildi koreograf esine devlet tiyatrolari ndan is yagdirmis",
+      "url": "https://serbestiyet.com/featured/ozel-haber-sahnede-nepotizm-istanbul-devlet-tiyatrosu-muduru-gorevden-ayrildi-koreograf-esine-devlet-tiyatrolarindan-is-yagdirmis-255312/",
+      "source": "serbestiyet.com",
+      "source_role": "publisher",
+      "source_domain": "serbestiyet.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-10T23:15:59.735204+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "serbestiyet.com",
+          "source_domain": "serbestiyet.com",
+          "url": "https://serbestiyet.com/featured/ozel-haber-sahnede-nepotizm-istanbul-devlet-tiyatrosu-muduru-gorevden-ayrildi-koreograf-esine-devlet-tiyatrolarindan-is-yagdirmis-255312/",
+          "title": "ÖZEL HABER | Sahnede nepotizm: İstanbul Devlet Tiyatrosu Müdürü görevden ayrıldı: Koreograf eşine Devlet Tiyatroları’ndan iş yağdırmış"
+        }
+      ],
+      "publisher_domains": [
+        "serbestiyet.com"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -945,7 +1014,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.413587+00:00",
+      "collected_at": "2026-12-10T23:15:59.735256+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -982,7 +1051,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.413640+00:00",
+      "collected_at": "2026-12-10T23:15:59.735291+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1019,7 +1088,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.413710+00:00",
+      "collected_at": "2026-12-10T23:15:59.735339+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1047,117 +1116,6 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "ÖZEL HABER | Sahnede nepotizm: İstanbul Devlet Tiyatrosu Müdürü görevden ayrıldı: Koreograf eşine Devlet Tiyatroları’ndan iş yağdırmış",
-      "normalized_title": "ozel haber sahnede nepotizm istanbul devlet tiyatrosu muduru gorevden ayrildi koreograf esine devlet tiyatrolari ndan is yagdirmis",
-      "url": "https://serbestiyet.com/featured/ozel-haber-sahnede-nepotizm-istanbul-devlet-tiyatrosu-muduru-gorevden-ayrildi-koreograf-esine-devlet-tiyatrolarindan-is-yagdirmis-255312/",
-      "source": "serbestiyet.com",
-      "source_role": "publisher",
-      "source_domain": "serbestiyet.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.413821+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "serbestiyet.com",
-          "source_domain": "serbestiyet.com",
-          "url": "https://serbestiyet.com/featured/ozel-haber-sahnede-nepotizm-istanbul-devlet-tiyatrosu-muduru-gorevden-ayrildi-koreograf-esine-devlet-tiyatrolarindan-is-yagdirmis-255312/",
-          "title": "ÖZEL HABER | Sahnede nepotizm: İstanbul Devlet Tiyatrosu Müdürü görevden ayrıldı: Koreograf eşine Devlet Tiyatroları’ndan iş yağdırmış"
-        }
-      ],
-      "publisher_domains": [
-        "serbestiyet.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Robert Pattinson'dan James Bond yorumu: \"Batman'in çekimlerindeyim, henüz gerçek gibi gelmiyor\"",
-      "normalized_title": "robert pattinson dan james bond yorumu batman in cekimlerindeyim henuz gercek gibi gelmiyor",
-      "url": "https://gazeteoksijen.com/o2/robert-pattinsondan-james-bond-yorumu-batmanin-cekimlerindeyim-henuz-gercek-gibi-gelmiyor-298929",
-      "source": "gazeteoksijen.com",
-      "source_role": "publisher",
-      "source_domain": "gazeteoksijen.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.414039+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "gazeteoksijen.com",
-          "source_domain": "gazeteoksijen.com",
-          "url": "https://gazeteoksijen.com/o2/robert-pattinsondan-james-bond-yorumu-batmanin-cekimlerindeyim-henuz-gercek-gibi-gelmiyor-298929",
-          "title": "Robert Pattinson'dan James Bond yorumu: \"Batman'in çekimlerindeyim, henüz gerçek gibi gelmiyor\""
-        }
-      ],
-      "publisher_domains": [
-        "gazeteoksijen.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Hollywood'un her filminde o var! Robert Pattinson'dan rol tartışmalarına yanıt | Sinema Haberleri",
-      "normalized_title": "hollywood un her filminde o var robert pattinson dan rol tartismalarina yanit sinema haberleri",
-      "url": "https://www.gzt.com/sinema/hollywoodun-her-filminde-o-var-robert-pattinsondan-rol-tartismalarina-yanit-4287993",
-      "source": "gzt.com",
-      "source_role": "publisher",
-      "source_domain": "gzt.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.414140+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "gzt.com",
-          "source_domain": "gzt.com",
-          "url": "https://www.gzt.com/sinema/hollywoodun-her-filminde-o-var-robert-pattinsondan-rol-tartismalarina-yanit-4287993",
-          "title": "Hollywood'un her filminde o var! Robert Pattinson'dan rol tartışmalarına yanıt | Sinema Haberleri"
-        }
-      ],
-      "publisher_domains": [
-        "gzt.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
       "title": "Reha Beyoğlu kimdir? Reha Beyoğlu hangi dizi ve filmlerde rol aldı?",
       "normalized_title": "reha beyoglu kimdir reha beyoglu hangi dizi ve filmlerde rol aldi",
       "url": "https://www.cumhuriyet.com.tr/yasam/reha-beyoglu-kimdir-reha-beyoglu-hangi-dizi-ve-filmlerde-rol-aldi-2563517",
@@ -1167,7 +1125,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.414219+00:00",
+      "collected_at": "2026-12-10T23:15:59.735393+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1204,7 +1162,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.414295+00:00",
+      "collected_at": "2026-12-10T23:15:59.735445+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1232,43 +1190,6 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Oyuncu Reha Beyoğlu tutuklandı! Reha Beyoğlu neden tutuklandı? Son Dakika Magazin Haberleri",
-      "normalized_title": "oyuncu reha beyoglu tutuklandi reha beyoglu neden tutuklandi son dakika magazin haberleri",
-      "url": "https://www.haberturk.com/magazin/oyuncu-reha-beyoglu-tutuklandi-3933999",
-      "source": "haberturk.com",
-      "source_role": "publisher",
-      "source_domain": "haberturk.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.414412+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/oyuncu-reha-beyoglu-tutuklandi-3933999",
-          "title": "Oyuncu Reha Beyoğlu tutuklandı! Reha Beyoğlu neden tutuklandı? Son Dakika Magazin Haberleri"
-        }
-      ],
-      "publisher_domains": [
-        "haberturk.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
       "title": "Beylikdüzü'nde kar topu nedeniyle çocuğu darbeden zanlı yeniden gözaltına alınarak tutuklandı",
       "normalized_title": "beylikduzu nde kar topu nedeniyle cocugu darbeden zanli yeniden gozaltina alinarak tutuklandi",
       "url": "https://aa.com.tr/tr/gundem/beylikduzunde-kar-topu-nedeniyle-cocugu-darbeden-zanli-yeniden-gozaltina-alinarak-tutuklandi/4154801",
@@ -1278,7 +1199,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.414498+00:00",
+      "collected_at": "2026-12-10T23:15:59.735499+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1306,6 +1227,43 @@
       "coverage_label": "single_publisher"
     },
     {
+      "title": "Kar topu atan çocuğu feci şekilde dövmüştü: Ünlü oyuncu olayı böyle anlattı... Darbedilen çocuk konuştu: Adeta kontrolden çıkmıştı",
+      "normalized_title": "kar topu atan cocugu feci sekilde dovmustu unlu oyuncu olayi boyle anlatti darbedilen cocuk konustu adeta kontrolden cikmisti",
+      "url": "https://www.hurriyet.com.tr/gundem/unlu-oyuncunun-feci-sekilde-dovdugu-cocuk-konustu-adeta-kontrolden-cikmisti-43408573",
+      "source": "hurriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "hurriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-10T23:15:59.735568+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/gundem/unlu-oyuncunun-feci-sekilde-dovdugu-cocuk-konustu-adeta-kontrolden-cikmisti-43408573",
+          "title": "Kar topu atan çocuğu feci şekilde dövmüştü: Ünlü oyuncu olayı böyle anlattı... Darbedilen çocuk konuştu: Adeta kontrolden çıkmıştı"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
       "title": "Damat Tween GQ Men of the Year 2026 gecesinde tasarımlarıyla yer aldı",
       "normalized_title": "damat tween gq men of the year 2026 gecesinde tasarimlariyla yer aldi",
       "url": "https://www.aa.com.tr/tr/isdunyasi/genel/damat-tween-gq-men-of-the-year-2026-gecesinde-tasarimlariyla-yer-aldi/706139",
@@ -1315,7 +1273,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-10T16:32:18.414570+00:00",
+      "collected_at": "2026-12-10T23:15:59.735615+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
