@@ -1,9 +1,128 @@
 {
-  "generated_at": "2026-12-10T03:31:27.590532+00:00",
+  "generated_at": "2026-12-10T16:32:56.747264+00:00",
   "checked_count": 3,
   "publication_approved_count": 0,
   "note": "Başlık ve özet benzerliği geniş bir manuel inceleme aday listesi üretir. Adaylar haber doğrulaması, bağımsız teyit veya yayın onayı değildir.",
   "items": [
+    {
+      "title": "Levent Üzümcü hakkında ev hapsi kararı kaldırıldı: Yurt dışına çıkış yasağı sürüyor",
+      "normalized_title": "levent uzumcu hakkinda ev hapsi karari kaldirildi yurt disina cikis yasagi suruyor",
+      "url": "https://www.evrensel.net/haber/6013308/levent-uzumcu-hakkinda-ev-hapsi-karari-kaldirildi-yurt-disina-cikis-yasagi-suruyor",
+      "source": "evrensel.net",
+      "source_role": "publisher",
+      "source_domain": "evrensel.net",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-10T16:32:18.412564+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "evrensel.net",
+          "source_domain": "evrensel.net",
+          "url": "https://www.evrensel.net/haber/6013308/levent-uzumcu-hakkinda-ev-hapsi-karari-kaldirildi-yurt-disina-cikis-yasagi-suruyor",
+          "title": "Levent Üzümcü hakkında ev hapsi kararı kaldırıldı: Yurt dışına çıkış yasağı sürüyor"
+        },
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/levent-uzumcu-nun-ev-hapsi-kaldirildi-yurt-disi-yasagi-suruyor-2563694",
+          "title": "Levent Üzümcü’nün ev hapsi kaldırıldı: Yurtdışı yasağı sürüyor"
+        },
+        {
+          "source": "t24.com.tr",
+          "source_domain": "t24.com.tr",
+          "url": "https://t24.com.tr/gundem/oyuncu-levent-uzumcunun-148-gunluk-ev-hapsi-kaldirildi,1363465",
+          "title": "Oyuncu Levent Üzümcü'nün 148 günlük ev hapsi kaldırıldı!"
+        },
+        {
+          "source": "medyascope.tv",
+          "source_domain": "medyascope.tv",
+          "url": "https://medyascope.tv/2026/12/10/levent-uzumcunun-ev-hapsi-kaldirildi/",
+          "title": "Levent Üzümcü’nün ev hapsi kaldırıldı"
+        }
+      ],
+      "publisher_domains": [
+        "cumhuriyet.com.tr",
+        "evrensel.net",
+        "medyascope.tv",
+        "t24.com.tr"
+      ],
+      "publisher_count": 4,
+      "direct_article_count": 4,
+      "event_member_count": 4,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 40.0,
+      "possible_syndication": false,
+      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher",
+      "source_page_check": {
+        "reachable": true,
+        "http_status": 200,
+        "page_title": "Levent Üzümcü hakkında ev hapsi kararı kaldırıldı: Yurt dışına çıkış yasağı sürüyor - Evrensel Levent Üzümcü hakkında ev hapsi kararı kaldırıldı: Yurt dışına çıkış yasağı sürüyor - Evrensel",
+        "og_title": "Levent Üzümcü hakkında ev hapsi kararı kaldırıldı: Yurt dışına çıkış yasağı sürüyor - Evrensel",
+        "description": "Sanatçı Levent Üzümcü hakkındaki konutu terk etmeme tedbiri kaldırıldı. Yurt dışına çıkış yasağı devam eden Üzümcü, kararın ardından yaptığı açıklamada \"Tüm masumları serbest bırakın\" çağrısı yaptı.",
+        "error": null
+      },
+      "independent_source_matches": [
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "title": "Levent Üzümcü’nün ev hapsi kaldırıldı: Yurtdışı yasağı sürüyor",
+          "summary": "",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/levent-uzumcu-nun-ev-hapsi-kaldirildi-yurt-disi-yasagi-suruyor-2563694",
+          "match_score": 0.69,
+          "shared_keywords": [
+            "hapsi",
+            "kald",
+            "levent",
+            "suruyor",
+            "uzumcu",
+            "yasag"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        },
+        {
+          "source": "t24.com.tr",
+          "source_domain": "t24.com.tr",
+          "title": "Oyuncu Levent Üzümcü'nün 148 günlük ev hapsi kaldırıldı!",
+          "summary": "",
+          "url": "https://t24.com.tr/gundem/oyuncu-levent-uzumcunun-148-gunluk-ev-hapsi-kaldirildi,1363465",
+          "match_score": 0.44,
+          "shared_keywords": [
+            "hapsi",
+            "kald",
+            "levent",
+            "uzumcu"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        },
+        {
+          "source": "medyascope.tv",
+          "source_domain": "medyascope.tv",
+          "title": "Levent Üzümcü’nün ev hapsi kaldırıldı",
+          "summary": "",
+          "url": "https://medyascope.tv/2026/12/10/levent-uzumcunun-ev-hapsi-kaldirildi/",
+          "match_score": 0.59,
+          "shared_keywords": [
+            "hapsi",
+            "kald",
+            "levent",
+            "uzumcu"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        }
+      ],
+      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
+    },
     {
       "title": "Yapımcı Necati Akpınar son yolculuğuna uğurlandı",
       "normalized_title": "yapimci necati akpinar son yolculuguna ugurlandi",
@@ -14,22 +133,22 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-10T03:30:48.953712+00:00",
+      "collected_at": "2026-12-10T16:32:18.412284+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "medyascope.tv",
-          "source_domain": "medyascope.tv",
-          "url": "https://medyascope.tv/2026/12/09/necati-akpinar-son-yolculuguna-ugurlandi/",
-          "title": "Necati Akpınar son yolculuğuna uğurlandı"
-        },
-        {
           "source": "aa.com.tr",
           "source_domain": "aa.com.tr",
           "url": "https://www.aa.com.tr/tr/kultur/yapimci-necati-akpinar-son-yolculuguna-ugurlandi/4153138",
           "title": "Yapımcı Necati Akpınar son yolculuğuna uğurlandı"
+        },
+        {
+          "source": "medyascope.tv",
+          "source_domain": "medyascope.tv",
+          "url": "https://medyascope.tv/2026/12/09/necati-akpinar-son-yolculuguna-ugurlandi/",
+          "title": "Necati Akpınar son yolculuğuna uğurlandı"
         }
       ],
       "publisher_domains": [
@@ -77,97 +196,74 @@
       "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
     },
     {
-      "title": "Şükran Ovalı Yılmaz Erdoğan’ın kızı Berfin’in yanında ayrılmadı",
-      "normalized_title": "sukran ovali yilmaz erdogan in kizi berfin in yaninda ayrilmadi",
-      "url": "https://www.gazeteduvar.com.tr/sukran-ovali-yilmaz-erdoganin-kizi-berfinin-yaninda-ayrilmadi-haber-1766867",
-      "source": "gazeteduvar.com.tr",
+      "title": "Robert Pattinson'dan James Bond itirafı: Sadece 20 dakika sakladı",
+      "normalized_title": "robert pattinson dan james bond itirafi sadece 20 dakika sakladi",
+      "url": "https://www.cumhuriyet.com.tr/magazin/robert-pattinson-dan-james-bond-itirafi-sadece-20-dakika-sakladi-2563655",
+      "source": "cumhuriyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "gazeteduvar.com.tr",
+      "source_domain": "cumhuriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-10T03:30:48.953768+00:00",
+      "collected_at": "2026-12-10T16:32:18.413889+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "gazeteduvar.com.tr",
-          "source_domain": "gazeteduvar.com.tr",
-          "url": "https://www.gazeteduvar.com.tr/sukran-ovali-yilmaz-erdoganin-kizi-berfinin-yaninda-ayrilmadi-haber-1766867",
-          "title": "Şükran Ovalı Yılmaz Erdoğan’ın kızı Berfin’in yanında ayrılmadı"
-        }
-      ],
-      "publisher_domains": [
-        "gazeteduvar.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "source_page_unavailable_needs_review",
-      "publication_approved": false,
-      "coverage_label": "single_publisher",
-      "source_page_check": {
-        "reachable": false,
-        "http_status": 403,
-        "page_title": "",
-        "og_title": "",
-        "description": "",
-        "error": "HTTP 403"
-      },
-      "independent_source_matches": [],
-      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
-    },
-    {
-      "title": "Türk sanat müziğinin usta bestekarı Erol Sayan'a veda. \"Müziğin kendisiydi\"",
-      "normalized_title": "turk sanat muziginin usta bestekari erol sayan a veda muzigin kendisiydi",
-      "url": "https://www.ntv.com.tr/yasam/galeri-turk-sanat-muziginin-usta-bestekari-erol-sayana-veda-muzigin-kendisiydi-1754722",
-      "source": "ntv.com.tr",
-      "source_role": "publisher",
-      "source_domain": "ntv.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-10T03:30:48.953866+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/magazin/robert-pattinson-dan-james-bond-itirafi-sadece-20-dakika-sakladi-2563655",
+          "title": "Robert Pattinson'dan James Bond itirafı: Sadece 20 dakika sakladı"
+        },
         {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/galeri-turk-sanat-muziginin-usta-bestekari-erol-sayana-veda-muzigin-kendisiydi-1754722",
-          "title": "Türk sanat müziğinin usta bestekarı Erol Sayan'a veda. \"Müziğin kendisiydi\""
+          "source": "tr.euronews.com",
+          "source_domain": "tr.euronews.com",
+          "url": "https://tr.euronews.com/2026/12/10/robert-pattinson-dune-3-ve-james-bondlu-yilina-kendisi-de-saskin",
+          "title": "Robert Pattinson: Dune 3 ve James Bond'lu yılına kendisi de şaşkın"
         }
       ],
       "publisher_domains": [
-        "ntv.com.tr"
+        "cumhuriyet.com.tr",
+        "tr.euronews.com"
       ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
       "discovery_item_count": 0,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 10.0,
+      "popularity_score": 20.0,
       "possible_syndication": false,
-      "verification_status": "source_page_reachable_no_second_source_match",
+      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
       "publication_approved": false,
-      "coverage_label": "single_publisher",
+      "coverage_label": "multi_publisher",
       "source_page_check": {
         "reachable": true,
         "http_status": 200,
-        "page_title": "Türk sanat müziğinin usta bestekarı Erol Sayan'a veda. \"Müziğin kendisiydi\" | NTV Haber",
-        "og_title": "Türk sanat müziğinin usta bestekarı Erol Sayan'a veda. \"Müziğin kendisiydi\" | NTV Haber",
-        "description": "Türk sanat müziğinin önemli bestekarlarından, tanburi ve müzik eğitimcisi Erol Sayan, bugün İstanbul'da son yolculuğuna uğurlandı.",
+        "page_title": "Robert Pattinson'dan James Bond itirafı: Sadece 20 dakika sakladı - Son Dakika Magazin Haberleri | Cumhuriyet",
+        "og_title": "Robert Pattinson'dan James Bond itirafı: Sadece 20 dakika sakladı",
+        "description": "James Bond karakterini canlandıracak yeni oyuncu olarak seçilen Robert Pattinson, rolü aldığını öğrendiği anları anlattı. 40 yaşındaki İngiliz oyuncu, haberi öğrendikten kısa süre sonra Londra'daki bir reklam panosunda kendi fotoğrafıyla karşılaştığını söyledi. Pattinson, kariyerinde yaşadığı iniş çıkışlara da değindi.",
         "error": null
       },
-      "independent_source_matches": [],
+      "independent_source_matches": [
+        {
+          "source": "tr.euronews.com",
+          "source_domain": "tr.euronews.com",
+          "title": "Robert Pattinson: Dune 3 ve James Bond'lu yılına kendisi de şaşkın",
+          "summary": "",
+          "url": "https://tr.euronews.com/2026/12/10/robert-pattinson-dune-3-ve-james-bondlu-yilina-kendisi-de-saskin",
+          "match_score": 0.5,
+          "shared_keywords": [
+            "bond",
+            "james",
+            "pattinson",
+            "robert"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        }
+      ],
       "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
     }
   ]
