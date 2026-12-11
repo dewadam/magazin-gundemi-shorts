@@ -1,23 +1,81 @@
 {
-  "generated_at": "2026-12-11T06:05:36.912814+00:00",
-  "candidate_count": 61,
-  "event_group_count": 47,
-  "multi_publisher_event_count": 8,
+  "generated_at": "2026-12-11T17:47:39.134970+00:00",
+  "candidate_count": 65,
+  "event_group_count": 46,
+  "multi_publisher_event_count": 9,
   "selection_count": 3,
   "target_count": 3,
   "note": "Trend score is a heuristic proxy based on distinct publisher coverage, discovery-feed repetition and recency; it is not a measured view/share count. Selected items still require verification and visual-rights review.",
   "items": [
     {
-      "title": "Şarkılarıyla 1970'lere damga vurmuştu. Don McLean hayatını kaybetti",
-      "normalized_title": "sarkilariyla 1970 lere damga vurmustu don mclean hayatini kaybetti",
-      "url": "https://www.ntv.com.tr/yasam/sarkilariyla-1970lere-damga-vurmustu-don-mclean-hayatini-kaybetti-1754947",
-      "source": "ntv.com.tr",
+      "title": "Michael Jackson'ın efsanevi ceketi servet değerinde satıldı! Rekor fiyat dudak uçuklattı",
+      "normalized_title": "michael jackson in efsanevi ceketi servet degerinde satildi rekor fiyat dudak ucuklatti",
+      "url": "https://www.milliyet.com.tr/dunya/michael-jacksonin-efsanevi-ceketi-servet-degerinde-satildi-rekor-fiyat-dudak-ucuklatti-7716794",
+      "source": "milliyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "ntv.com.tr",
+      "source_domain": "milliyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.064326+00:00",
+      "collected_at": "2026-12-11T17:47:02.463252+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/michael-jackson-in-kirmizi-ceketi-milyonlarca-dolara-satildi-p387722",
+          "title": "Michael Jackson'ın kırmızı ceketi milyonlarca dolara satıldı"
+        },
+        {
+          "source": "cnbce.com",
+          "source_domain": "cnbce.com",
+          "url": "https://www.cnbce.com/haberler/michael-jacksonin-efsane-ceketi-rekor-fiyata-satildi-g43751",
+          "title": "Michael Jackson'ın efsane ceketi rekor fiyata satıldı"
+        },
+        {
+          "source": "medyascope.tv",
+          "source_domain": "medyascope.tv",
+          "url": "https://medyascope.tv/2026/12/09/michael-jacksonin-thriller-ceketi-133-milyon-dolara-satildi/",
+          "title": "Michael Jackson’ın “Thriller” ceketi 13,3 milyon dolara satıldı"
+        },
+        {
+          "source": "milliyet.com.tr",
+          "source_domain": "milliyet.com.tr",
+          "url": "https://www.milliyet.com.tr/dunya/michael-jacksonin-efsanevi-ceketi-servet-degerinde-satildi-rekor-fiyat-dudak-ucuklatti-7716794",
+          "title": "Michael Jackson'ın efsanevi ceketi servet değerinde satıldı! Rekor fiyat dudak uçuklattı"
+        }
+      ],
+      "publisher_domains": [
+        "cnbce.com",
+        "medyascope.tv",
+        "milliyet.com.tr",
+        "sozcu.com.tr"
+      ],
+      "publisher_count": 4,
+      "direct_article_count": 4,
+      "event_member_count": 4,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 40.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Don McLean, 'American Pie'in efsane şarkıcısı 81 yaşında hayatını kaybetti",
+      "normalized_title": "don mclean american pie in efsane sarkicisi 81 yasinda hayatini kaybetti",
+      "url": "https://tr.euronews.com/2026/12/11/don-mclean-american-piein-efsane-sarkicisi-81-yasinda-hayatini-kaybetti",
+      "source": "tr.euronews.com",
+      "source_role": "publisher",
+      "source_domain": "tr.euronews.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-11T17:47:02.461429+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -29,103 +87,66 @@
           "title": "'American Pie'ın sesi Don McLean hayatını kaybetti"
         },
         {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/sarkilariyla-1970lere-damga-vurmustu-don-mclean-hayatini-kaybetti-1754947",
-          "title": "Şarkılarıyla 1970'lere damga vurmuştu. Don McLean hayatını kaybetti"
-        }
-      ],
-      "publisher_domains": [
-        "ntv.com.tr",
-        "sozcu.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Camdan atlayıp öğrenciye kafa attı! Oyuncu Reha Beyoğlu hakkında yeni karar",
-      "normalized_title": "camdan atlayip ogrenciye kafa atti oyuncu reha beyoglu hakkinda yeni karar",
-      "url": "https://www.sozcu.com.tr/camdan-atlayip-ogrenciye-kafa-atti-oyuncu-reha-beyoglu-hakkinda-yeni-karar-p388374",
-      "source": "sozcu.com.tr",
-      "source_role": "publisher",
-      "source_domain": "sozcu.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.065595+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/camdan-atlayip-ogrenciye-kafa-atti-oyuncu-reha-beyoglu-hakkinda-yeni-karar-p388374",
-          "title": "Camdan atlayıp öğrenciye kafa attı! Oyuncu Reha Beyoğlu hakkında yeni karar"
-        },
-        {
-          "source": "m.haber7.com",
-          "source_domain": "m.haber7.com",
-          "url": "https://m.haber7.com/guncel/haber/3683875-14-yasindaki-cocugu-darp-etmisti-oyuncu-reha-beyoglu-hakkinda-karar",
-          "title": "14 yaşındaki çocuğu darp etmişti! Oyuncu Reha Beyoğlu hakkında karar"
-        }
-      ],
-      "publisher_domains": [
-        "m.haber7.com",
-        "sozcu.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Mabel Matiz’den GQ Türkiye’ye: Çeşitlilik ve cinsiyet eşitliği sözünüz nerede?",
-      "normalized_title": "mabel matiz den gq turkiye ye cesitlilik ve cinsiyet esitligi sozunuz nerede",
-      "url": "https://bianet.org/haber/mabel-matizden-gq-turkiyeye-cesitlilik-ve-cinsiyet-esitligi-sozunuz-nerede-326218",
-      "source": "bianet.org",
-      "source_role": "publisher",
-      "source_domain": "bianet.org",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.067011+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
           "source": "diken.com.tr",
           "source_domain": "diken.com.tr",
-          "url": "https://www.diken.com.tr/mabel-matiz-gq-turkiyeyi-topa-tuttu/",
-          "title": "Mabel Matiz GQ Türkiye'yi topa tuttu"
+          "url": "https://www.diken.com.tr/muzigin-oldugu-gun-don-mclean-81-yasinda-hayatini-kaybetti/",
+          "title": "'Müziğin öldüğü gün': Don McLean 81 yaşında hayatını kaybetti"
         },
         {
-          "source": "bianet.org",
-          "source_domain": "bianet.org",
-          "url": "https://bianet.org/haber/mabel-matizden-gq-turkiyeye-cesitlilik-ve-cinsiyet-esitligi-sozunuz-nerede-326218",
-          "title": "Mabel Matiz’den GQ Türkiye’ye: Çeşitlilik ve cinsiyet eşitliği sözünüz nerede?"
+          "source": "tr.euronews.com",
+          "source_domain": "tr.euronews.com",
+          "url": "https://tr.euronews.com/2026/12/11/don-mclean-american-piein-efsane-sarkicisi-81-yasinda-hayatini-kaybetti",
+          "title": "Don McLean, 'American Pie'in efsane şarkıcısı 81 yaşında hayatını kaybetti"
         }
       ],
       "publisher_domains": [
-        "bianet.org",
-        "diken.com.tr"
+        "diken.com.tr",
+        "sozcu.com.tr",
+        "tr.euronews.com"
+      ],
+      "publisher_count": 3,
+      "direct_article_count": 3,
+      "event_member_count": 3,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 30.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "'Yüksek Topuklar'ın ünlü sesi Luz Casal ilk kez izmir’de konser verecek",
+      "normalized_title": "yuksek topuklar in unlu sesi luz casal ilk kez izmir de konser verecek",
+      "url": "https://www.odatv.com/kultur-sanat/yuksek-topuklarin-unlu-sesi-luz-casal-ilk-kez-izmirde-konser-verecek-120174990",
+      "source": "odatv.com",
+      "source_role": "publisher",
+      "source_domain": "odatv.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-11T17:47:02.461575+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "odatv.com",
+          "source_domain": "odatv.com",
+          "url": "https://www.odatv.com/kultur-sanat/yuksek-topuklarin-unlu-sesi-luz-casal-ilk-kez-izmirde-konser-verecek-120174990",
+          "title": "'Yüksek Topuklar'ın ünlü sesi Luz Casal ilk kez izmir’de konser verecek"
+        },
+        {
+          "source": "tr.euronews.com",
+          "source_domain": "tr.euronews.com",
+          "url": "https://tr.euronews.com/2026/12/09/almodovar-filmi-yuksek-topuklarin-unutulmaz-sesi-luz-casal-ilk-kez-izmirde",
+          "title": "'Yüksek Topuklar'ın unutulmaz sesi Luz Casal ilk kez İzmir’de"
+        }
+      ],
+      "publisher_domains": [
+        "odatv.com",
+        "tr.euronews.com"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -142,16 +163,74 @@
   ],
   "event_groups_preview": [
     {
-      "title": "Şarkılarıyla 1970'lere damga vurmuştu. Don McLean hayatını kaybetti",
-      "normalized_title": "sarkilariyla 1970 lere damga vurmustu don mclean hayatini kaybetti",
-      "url": "https://www.ntv.com.tr/yasam/sarkilariyla-1970lere-damga-vurmustu-don-mclean-hayatini-kaybetti-1754947",
-      "source": "ntv.com.tr",
+      "title": "Michael Jackson'ın efsanevi ceketi servet değerinde satıldı! Rekor fiyat dudak uçuklattı",
+      "normalized_title": "michael jackson in efsanevi ceketi servet degerinde satildi rekor fiyat dudak ucuklatti",
+      "url": "https://www.milliyet.com.tr/dunya/michael-jacksonin-efsanevi-ceketi-servet-degerinde-satildi-rekor-fiyat-dudak-ucuklatti-7716794",
+      "source": "milliyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "ntv.com.tr",
+      "source_domain": "milliyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.064326+00:00",
+      "collected_at": "2026-12-11T17:47:02.463252+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/michael-jackson-in-kirmizi-ceketi-milyonlarca-dolara-satildi-p387722",
+          "title": "Michael Jackson'ın kırmızı ceketi milyonlarca dolara satıldı"
+        },
+        {
+          "source": "cnbce.com",
+          "source_domain": "cnbce.com",
+          "url": "https://www.cnbce.com/haberler/michael-jacksonin-efsane-ceketi-rekor-fiyata-satildi-g43751",
+          "title": "Michael Jackson'ın efsane ceketi rekor fiyata satıldı"
+        },
+        {
+          "source": "medyascope.tv",
+          "source_domain": "medyascope.tv",
+          "url": "https://medyascope.tv/2026/12/09/michael-jacksonin-thriller-ceketi-133-milyon-dolara-satildi/",
+          "title": "Michael Jackson’ın “Thriller” ceketi 13,3 milyon dolara satıldı"
+        },
+        {
+          "source": "milliyet.com.tr",
+          "source_domain": "milliyet.com.tr",
+          "url": "https://www.milliyet.com.tr/dunya/michael-jacksonin-efsanevi-ceketi-servet-degerinde-satildi-rekor-fiyat-dudak-ucuklatti-7716794",
+          "title": "Michael Jackson'ın efsanevi ceketi servet değerinde satıldı! Rekor fiyat dudak uçuklattı"
+        }
+      ],
+      "publisher_domains": [
+        "cnbce.com",
+        "medyascope.tv",
+        "milliyet.com.tr",
+        "sozcu.com.tr"
+      ],
+      "publisher_count": 4,
+      "direct_article_count": 4,
+      "event_member_count": 4,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 40.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Don McLean, 'American Pie'in efsane şarkıcısı 81 yaşında hayatını kaybetti",
+      "normalized_title": "don mclean american pie in efsane sarkicisi 81 yasinda hayatini kaybetti",
+      "url": "https://tr.euronews.com/2026/12/11/don-mclean-american-piein-efsane-sarkicisi-81-yasinda-hayatini-kaybetti",
+      "source": "tr.euronews.com",
+      "source_role": "publisher",
+      "source_domain": "tr.euronews.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-11T17:47:02.461429+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -163,102 +242,65 @@
           "title": "'American Pie'ın sesi Don McLean hayatını kaybetti"
         },
         {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/sarkilariyla-1970lere-damga-vurmustu-don-mclean-hayatini-kaybetti-1754947",
-          "title": "Şarkılarıyla 1970'lere damga vurmuştu. Don McLean hayatını kaybetti"
-        }
-      ],
-      "publisher_domains": [
-        "ntv.com.tr",
-        "sozcu.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Camdan atlayıp öğrenciye kafa attı! Oyuncu Reha Beyoğlu hakkında yeni karar",
-      "normalized_title": "camdan atlayip ogrenciye kafa atti oyuncu reha beyoglu hakkinda yeni karar",
-      "url": "https://www.sozcu.com.tr/camdan-atlayip-ogrenciye-kafa-atti-oyuncu-reha-beyoglu-hakkinda-yeni-karar-p388374",
-      "source": "sozcu.com.tr",
-      "source_role": "publisher",
-      "source_domain": "sozcu.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.065595+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/camdan-atlayip-ogrenciye-kafa-atti-oyuncu-reha-beyoglu-hakkinda-yeni-karar-p388374",
-          "title": "Camdan atlayıp öğrenciye kafa attı! Oyuncu Reha Beyoğlu hakkında yeni karar"
-        },
-        {
-          "source": "m.haber7.com",
-          "source_domain": "m.haber7.com",
-          "url": "https://m.haber7.com/guncel/haber/3683875-14-yasindaki-cocugu-darp-etmisti-oyuncu-reha-beyoglu-hakkinda-karar",
-          "title": "14 yaşındaki çocuğu darp etmişti! Oyuncu Reha Beyoğlu hakkında karar"
-        }
-      ],
-      "publisher_domains": [
-        "m.haber7.com",
-        "sozcu.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Robert Pattinson'dan James Bond rolü itirafı: 'Hayal gücümün ötesinde'",
-      "normalized_title": "robert pattinson dan james bond rolu itirafi hayal gucumun otesinde",
-      "url": "https://tr.euronews.com/2026/12/10/robert-pattinson-dune-3-ve-james-bondlu-yilina-kendisi-de-saskin",
-      "source": "tr.euronews.com",
-      "source_role": "publisher",
-      "source_domain": "tr.euronews.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.065906+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/magazin/robert-pattinson-dan-james-bond-itirafi-sadece-20-dakika-sakladi-2563655",
-          "title": "Robert Pattinson'dan James Bond itirafı: Sadece 20 dakika sakladı"
+          "source": "diken.com.tr",
+          "source_domain": "diken.com.tr",
+          "url": "https://www.diken.com.tr/muzigin-oldugu-gun-don-mclean-81-yasinda-hayatini-kaybetti/",
+          "title": "'Müziğin öldüğü gün': Don McLean 81 yaşında hayatını kaybetti"
         },
         {
           "source": "tr.euronews.com",
           "source_domain": "tr.euronews.com",
-          "url": "https://tr.euronews.com/2026/12/10/robert-pattinson-dune-3-ve-james-bondlu-yilina-kendisi-de-saskin",
-          "title": "Robert Pattinson'dan James Bond rolü itirafı: 'Hayal gücümün ötesinde'"
+          "url": "https://tr.euronews.com/2026/12/11/don-mclean-american-piein-efsane-sarkicisi-81-yasinda-hayatini-kaybetti",
+          "title": "Don McLean, 'American Pie'in efsane şarkıcısı 81 yaşında hayatını kaybetti"
         }
       ],
       "publisher_domains": [
-        "cumhuriyet.com.tr",
+        "diken.com.tr",
+        "sozcu.com.tr",
+        "tr.euronews.com"
+      ],
+      "publisher_count": 3,
+      "direct_article_count": 3,
+      "event_member_count": 3,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 30.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "'Yüksek Topuklar'ın ünlü sesi Luz Casal ilk kez izmir’de konser verecek",
+      "normalized_title": "yuksek topuklar in unlu sesi luz casal ilk kez izmir de konser verecek",
+      "url": "https://www.odatv.com/kultur-sanat/yuksek-topuklarin-unlu-sesi-luz-casal-ilk-kez-izmirde-konser-verecek-120174990",
+      "source": "odatv.com",
+      "source_role": "publisher",
+      "source_domain": "odatv.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-11T17:47:02.461575+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "odatv.com",
+          "source_domain": "odatv.com",
+          "url": "https://www.odatv.com/kultur-sanat/yuksek-topuklarin-unlu-sesi-luz-casal-ilk-kez-izmirde-konser-verecek-120174990",
+          "title": "'Yüksek Topuklar'ın ünlü sesi Luz Casal ilk kez izmir’de konser verecek"
+        },
+        {
+          "source": "tr.euronews.com",
+          "source_domain": "tr.euronews.com",
+          "url": "https://tr.euronews.com/2026/12/09/almodovar-filmi-yuksek-topuklarin-unutulmaz-sesi-luz-casal-ilk-kez-izmirde",
+          "title": "'Yüksek Topuklar'ın unutulmaz sesi Luz Casal ilk kez İzmir’de"
+        }
+      ],
+      "publisher_domains": [
+        "odatv.com",
         "tr.euronews.com"
       ],
       "publisher_count": 2,
@@ -274,36 +316,36 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Mehmet Günsür'ün oğlu Ali Günsür babasının izinde: Hobi olarak başladı, şimdi İtalya'da rol alıyor",
-      "normalized_title": "mehmet gunsur un oglu ali gunsur babasinin izinde hobi olarak basladi simdi italya da rol aliyor",
-      "url": "https://www.sozcu.com.tr/mehmet-gunsur-un-oglu-ali-gunsur-babasinin-izinde-hobi-olarak-basladi-simdi-italya-da-rol-aliyor-p387391",
-      "source": "sozcu.com.tr",
+      "title": "Robert Pattinson'dan James Bond yorumu: Sırrı sadece 20 dakika tutmam gerekti",
+      "normalized_title": "robert pattinson dan james bond yorumu sirri sadece 20 dakika tutmam gerekti",
+      "url": "https://www.haberturk.com/magazin/robert-pattinson-dan-james-bond-yorumu-sirri-sadece-20-dakika-tutmam-gerekti-3933809",
+      "source": "haberturk.com",
       "source_role": "publisher",
-      "source_domain": "sozcu.com.tr",
+      "source_domain": "haberturk.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.066385+00:00",
+      "collected_at": "2026-12-11T17:47:02.462407+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/galeri-mehmet-gunsurun-oglu-ali-gunsur-oyunculuga-adim-atti-43405763",
-          "title": "Mehmet Günsür’ün oğlu Ali Günsür oyunculuğa adım attı"
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/magazin/robert-pattinson-dan-james-bond-itirafi-sadece-20-dakika-sakladi-2563655",
+          "title": "Robert Pattinson'dan James Bond itirafı: Sadece 20 dakika sakladı"
         },
         {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/mehmet-gunsur-un-oglu-ali-gunsur-babasinin-izinde-hobi-olarak-basladi-simdi-italya-da-rol-aliyor-p387391",
-          "title": "Mehmet Günsür'ün oğlu Ali Günsür babasının izinde: Hobi olarak başladı, şimdi İtalya'da rol alıyor"
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/robert-pattinson-dan-james-bond-yorumu-sirri-sadece-20-dakika-tutmam-gerekti-3933809",
+          "title": "Robert Pattinson'dan James Bond yorumu: Sırrı sadece 20 dakika tutmam gerekti"
         }
       ],
       "publisher_domains": [
-        "hurriyet.com.tr",
-        "sozcu.com.tr"
+        "cumhuriyet.com.tr",
+        "haberturk.com"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -327,7 +369,51 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.066307+00:00",
+      "collected_at": "2026-12-11T17:47:02.462580+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/galeri-mehmet-gunsurun-oglu-ali-gunsur-oyunculuga-adim-atti-43405763",
+          "title": "Mehmet Günsür’ün oğlu Ali Günsür oyunculuğa adım attı"
+        },
+        {
+          "source": "gazeteduvar.com.tr",
+          "source_domain": "gazeteduvar.com.tr",
+          "url": "https://www.gazeteduvar.com.tr/mehmet-gunsurun-oglu-ali-babasinin-izinden-gidiyor-gorenler-ayni-annesi-dedi-haber-1766857",
+          "title": "Mehmet Günsür'ün oğlu Ali babasının izinden gidiyor: Görenler \"Aynı annesi\" dedi"
+        }
+      ],
+      "publisher_domains": [
+        "gazeteduvar.com.tr",
+        "hurriyet.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Mehmet Günsür'ün oğlu babasının izinden gidiyor: İtalya'da dizide oynuyor",
+      "normalized_title": "mehmet gunsur un oglu babasinin izinden gidiyor italya da dizide oynuyor",
+      "url": "https://www.cumhuriyet.com.tr/magazin/mehmet-gunsur-un-oglu-babasinin-izinden-gidiyor-italya-da-dizide-oynuyor-2562688",
+      "source": "cumhuriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "cumhuriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-11T17:47:02.462620+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -339,15 +425,15 @@
           "title": "Mehmet Günsür'ün oğlu babasının izinden gidiyor: İtalya'da dizide oynuyor"
         },
         {
-          "source": "gazeteduvar.com.tr",
-          "source_domain": "gazeteduvar.com.tr",
-          "url": "https://www.gazeteduvar.com.tr/mehmet-gunsurun-oglu-ali-babasinin-izinden-gidiyor-gorenler-ayni-annesi-dedi-haber-1766857",
-          "title": "Mehmet Günsür'ün oğlu Ali babasının izinden gidiyor: Görenler \"Aynı annesi\" dedi"
+          "source": "halktv.com.tr",
+          "source_domain": "halktv.com.tr",
+          "url": "https://halktv.com.tr/magazin/mehmet-gunsurun-oglu-oyuncu-oldu-ilk-adres-italya-1063478h",
+          "title": "Mehmet Günsür’ün oğlu oyuncu oldu: İlk adres İtalya!"
         }
       ],
       "publisher_domains": [
         "cumhuriyet.com.tr",
-        "gazeteduvar.com.tr"
+        "halktv.com.tr"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -362,16 +448,16 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Ahu Yağtu'dan sevgilisi Bora Cengiz'e romantik doğum günü kutlaması",
-      "normalized_title": "ahu yagtu dan sevgilisi bora cengiz e romantik dogum gunu kutlamasi",
-      "url": "https://www.cumhuriyet.com.tr/magazin/ahu-yagtu-dan-sevgilisi-bora-cengiz-e-romantik-dogum-gunu-kutlamasi-2563637",
-      "source": "cumhuriyet.com.tr",
+      "title": "Aşk dolu doğum günü: Bora Cengiz'den Ahu Yağtu'ya duygusal teşekkür",
+      "normalized_title": "ask dolu dogum gunu bora cengiz den ahu yagtu ya duygusal tesekkur",
+      "url": "https://www.sozcu.com.tr/ask-dolu-dogum-gunu-bora-cengiz-den-ahu-yagtu-ya-duygusal-tesekkur-p388409",
+      "source": "sozcu.com.tr",
       "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
+      "source_domain": "sozcu.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.066447+00:00",
+      "collected_at": "2026-12-11T17:47:02.462815+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -383,59 +469,15 @@
           "title": "Ahu Yağtu'dan sevgilisi Bora Cengiz'e romantik doğum günü kutlaması"
         },
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/foto/ahu-yagtu-dan-sevgilisine-mutlu-yaslarin-olsun-bir-tanecigim-3933771",
-          "title": "Ahu Yağtu'dan sevgilisi Bora Cengiz'e: Bana ilki yaşattın"
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/ask-dolu-dogum-gunu-bora-cengiz-den-ahu-yagtu-ya-duygusal-tesekkur-p388409",
+          "title": "Aşk dolu doğum günü: Bora Cengiz'den Ahu Yağtu'ya duygusal teşekkür"
         }
       ],
       "publisher_domains": [
         "cumhuriyet.com.tr",
-        "haberturk.com"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Yılın ikonu Bad Bunny! Porto Rikolu şarkıcı Time dergisi tarafından 2026'nın ikonu seçildi",
-      "normalized_title": "yilin ikonu bad bunny porto rikolu sarkici time dergisi tarafindan 2026 nin ikonu secildi",
-      "url": "https://www.haberturk.com/magazin/foto/yilin-ikonu-bad-bunny-porto-rikolu-sarkici-time-dergisi-tarafindan-2026-nin-ikonu-secildi-3933505",
-      "source": "haberturk.com",
-      "source_role": "publisher",
-      "source_domain": "haberturk.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.066753+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/magazin/bad-bunny-time-dergisi-tarafindan-2026-nin-ikonu-secildi-2563427",
-          "title": "Bad Bunny, Time dergisi tarafından 2026'nın ikonu seçildi"
-        },
-        {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/foto/yilin-ikonu-bad-bunny-porto-rikolu-sarkici-time-dergisi-tarafindan-2026-nin-ikonu-secildi-3933505",
-          "title": "Yılın ikonu Bad Bunny! Porto Rikolu şarkıcı Time dergisi tarafından 2026'nın ikonu seçildi"
-        }
-      ],
-      "publisher_domains": [
-        "cumhuriyet.com.tr",
-        "haberturk.com"
+        "sozcu.com.tr"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -459,7 +501,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.067011+00:00",
+      "collected_at": "2026-12-11T17:47:02.462892+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -494,6 +536,50 @@
       "coverage_label": "multi_publisher"
     },
     {
+      "title": "Mabel Matiz'den GQ Türkiye'ye tepki: Selen Akyüz'ün konuşması sırasında mikrofonu kesildi",
+      "normalized_title": "mabel matiz den gq turkiye ye tepki selen akyuz un konusmasi sirasinda mikrofonu kesildi",
+      "url": "https://www.evrensel.net/haber/6013222/mabel-matiz-den-gq-turkiye-ye-tepki-selen-akyuz-un-konusmasi-sirasinda-mikrofonu-kesildi",
+      "source": "evrensel.net",
+      "source_role": "publisher",
+      "source_domain": "evrensel.net",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-11T17:47:02.462980+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/siyaset/mabel-matiz-den-gq-turkiye-ye-sert-tepki-baska-mikrofonlar-kisilmasin-istiyorum-2563521",
+          "title": "Mabel Matiz'den GQ Türkiye'ye sert tepki: 'Başka mikrofonlar kısılmasın istiyorum'"
+        },
+        {
+          "source": "evrensel.net",
+          "source_domain": "evrensel.net",
+          "url": "https://www.evrensel.net/haber/6013222/mabel-matiz-den-gq-turkiye-ye-tepki-selen-akyuz-un-konusmasi-sirasinda-mikrofonu-kesildi",
+          "title": "Mabel Matiz'den GQ Türkiye'ye tepki: Selen Akyüz'ün konuşması sırasında mikrofonu kesildi"
+        }
+      ],
+      "publisher_domains": [
+        "cumhuriyet.com.tr",
+        "evrensel.net"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
       "title": "Yeni Kuşak Müzisyenler: Zeki Arkun",
       "normalized_title": "yeni kusak muzisyenler zeki arkun",
       "url": "https://vogue.com.tr/muzik/yeni-kusak-muzisyenler-zeki-arkun",
@@ -503,7 +589,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.065785+00:00",
+      "collected_at": "2026-12-11T17:47:02.462331+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -540,7 +626,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.067460+00:00",
+      "collected_at": "2026-12-11T17:47:02.463289+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -568,43 +654,6 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Altın 61 Ödülleri’nde oyunculardan Trabzon vurgusu",
-      "normalized_title": "altin 61 odulleri nde oyunculardan trabzon vurgusu",
-      "url": "https://www.61saat.com/altin-61-odullerinde-oyunculardan-trabzon-vurgusu",
-      "source": "61saat.com",
-      "source_role": "publisher",
-      "source_domain": "61saat.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.067703+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "61saat.com",
-          "source_domain": "61saat.com",
-          "url": "https://www.61saat.com/altin-61-odullerinde-oyunculardan-trabzon-vurgusu",
-          "title": "Altın 61 Ödülleri’nde oyunculardan Trabzon vurgusu"
-        }
-      ],
-      "publisher_domains": [
-        "61saat.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 2,
-      "discovery_item_count": 1,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.5,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
       "title": "Necati Akpınar’ın ardından - Burhan Şeşen yazdı",
       "normalized_title": "necati akpinar in ardindan burhan sesen yazdi",
       "url": "https://www.birgun.net/makale/necati-akpinarin-ardindan-751329",
@@ -614,7 +663,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.064000+00:00",
+      "collected_at": "2026-12-11T17:47:02.460949+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -651,7 +700,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.064125+00:00",
+      "collected_at": "2026-12-11T17:47:02.461040+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -688,7 +737,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.064197+00:00",
+      "collected_at": "2026-12-11T17:47:02.461086+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -716,80 +765,6 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "American Pie'ın Yaratıcısı Don McLean Hayatını Kaybetti: Veda Turnesine Aylar Kala Kalbine Yenik Düştü",
-      "normalized_title": "american pie in yaraticisi don mclean hayatini kaybetti veda turnesine aylar kala kalbine yenik dustu",
-      "url": "https://onedio.com/haber/american-pie-in-yaraticisi-don-mclean-hayatini-kaybetti-veda-turnesine-aylar-kala-kalbine-yenik-dustu-1401821",
-      "source": "onedio.com",
-      "source_role": "publisher",
-      "source_domain": "onedio.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.064415+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "onedio.com",
-          "source_domain": "onedio.com",
-          "url": "https://onedio.com/haber/american-pie-in-yaraticisi-don-mclean-hayatini-kaybetti-veda-turnesine-aylar-kala-kalbine-yenik-dustu-1401821",
-          "title": "American Pie'ın Yaratıcısı Don McLean Hayatını Kaybetti: Veda Turnesine Aylar Kala Kalbine Yenik Düştü"
-        }
-      ],
-      "publisher_domains": [
-        "onedio.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Ünlü şarkıcı yaşamını yitirdi",
-      "normalized_title": "unlu sarkici yasamini yitirdi",
-      "url": "https://halktv.com.tr/dunya/unlu-sarkici-yasamini-yitirdi-1063862h",
-      "source": "halktv.com.tr",
-      "source_role": "publisher",
-      "source_domain": "halktv.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.064476+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "halktv.com.tr",
-          "source_domain": "halktv.com.tr",
-          "url": "https://halktv.com.tr/dunya/unlu-sarkici-yasamini-yitirdi-1063862h",
-          "title": "Ünlü şarkıcı yaşamını yitirdi"
-        }
-      ],
-      "publisher_domains": [
-        "halktv.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
       "title": "Sanatçı Levent Üzümcü'nün ev hapsi 148 gün sonra kaldırıldı",
       "normalized_title": "sanatci levent uzumcu nun ev hapsi 148 gun sonra kaldirildi",
       "url": "https://haber.sol.org.tr/haber/sanatci-levent-uzumcunun-ev-hapsi-148-gun-sonra-kaldirildi-417110",
@@ -799,7 +774,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.064545+00:00",
+      "collected_at": "2026-12-11T17:47:02.461133+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -827,16 +802,16 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Alper Kul'dan Aylin Kontente itirafı. \"Eşimi ilk gördüğümde seninle evleneceğiz dedim\"",
-      "normalized_title": "alper kul dan aylin kontente itirafi esimi ilk gordugumde seninle evlenecegiz dedim",
-      "url": "https://www.ntv.com.tr/yasam/alper-kuldan-aylin-kontente-itirafi-esimi-ilk-gordugumde-seninle-evlenecegiz-dedim-1754789",
+      "title": "Cem Yiğit Üzümoğlu: \"Kazım Koyuncu'yu oynayabilmek benim için rüyaydı\"",
+      "normalized_title": "cem yigit uzumoglu kazim koyuncu yu oynayabilmek benim icin ruyaydi",
+      "url": "https://www.ntv.com.tr/yasam/galeri-cem-yigit-uzumoglu-kazim-koyuncuyu-oynayabilmek-benim-icin-ruyaydi-1754961",
       "source": "ntv.com.tr",
       "source_role": "publisher",
       "source_domain": "ntv.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.064665+00:00",
+      "collected_at": "2026-12-11T17:47:02.461177+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -844,12 +819,197 @@
         {
           "source": "ntv.com.tr",
           "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/alper-kuldan-aylin-kontente-itirafi-esimi-ilk-gordugumde-seninle-evlenecegiz-dedim-1754789",
-          "title": "Alper Kul'dan Aylin Kontente itirafı. \"Eşimi ilk gördüğümde seninle evleneceğiz dedim\""
+          "url": "https://www.ntv.com.tr/yasam/galeri-cem-yigit-uzumoglu-kazim-koyuncuyu-oynayabilmek-benim-icin-ruyaydi-1754961",
+          "title": "Cem Yiğit Üzümoğlu: \"Kazım Koyuncu'yu oynayabilmek benim için rüyaydı\""
         }
       ],
       "publisher_domains": [
         "ntv.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Kazım’ın ruhu hep bizimleydi",
+      "normalized_title": "kazim in ruhu hep bizimleydi",
+      "url": "https://www.hurriyet.com.tr/kelebek/hayat/kazimin-ruhu-hep-bizimleydi-43407502",
+      "source": "hurriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "hurriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-11T17:47:02.461215+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/kazimin-ruhu-hep-bizimleydi-43407502",
+          "title": "Kazım’ın ruhu hep bizimleydi"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Kazım Koyuncu’nun “Yarım Kalan” Filminin Fragmanı Yayınlandı!",
+      "normalized_title": "kazim koyuncu nun yarim kalan filminin fragmani yayinlandi",
+      "url": "https://www.gunebakis.com.tr/kazim-koyuncunun-yarim-kalan-filminin-fragmani-yayinlandi/29308333",
+      "source": "gunebakis.com.tr",
+      "source_role": "publisher",
+      "source_domain": "gunebakis.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-11T17:47:02.461263+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "gunebakis.com.tr",
+          "source_domain": "gunebakis.com.tr",
+          "url": "https://www.gunebakis.com.tr/kazim-koyuncunun-yarim-kalan-filminin-fragmani-yayinlandi/29308333",
+          "title": "Kazım Koyuncu’nun “Yarım Kalan” Filminin Fragmanı Yayınlandı!"
+        }
+      ],
+      "publisher_domains": [
+        "gunebakis.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Kazım Koyuncu'nun hayatı film oluyor, 1 Ocak 2027'de sinemalarda olacak",
+      "normalized_title": "kazim koyuncu nun hayati film oluyor 1 ocak 2027 de sinemalarda olacak",
+      "url": "https://www.sondakika.com/guncel/haber-kazim-koyuncu-nun-hayati-film-oluyor-1-ocak-2027-d-20505272/",
+      "source": "sondakika.com",
+      "source_role": "publisher",
+      "source_domain": "sondakika.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-11T17:47:02.461309+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "sondakika.com",
+          "source_domain": "sondakika.com",
+          "url": "https://www.sondakika.com/guncel/haber-kazim-koyuncu-nun-hayati-film-oluyor-1-ocak-2027-d-20505272/",
+          "title": "Kazım Koyuncu'nun hayatı film oluyor, 1 Ocak 2027'de sinemalarda olacak"
+        }
+      ],
+      "publisher_domains": [
+        "sondakika.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Şarkılarıyla 1970'lere damga vurmuştu. Don McLean hayatını kaybetti",
+      "normalized_title": "sarkilariyla 1970 lere damga vurmustu don mclean hayatini kaybetti",
+      "url": "https://www.ntv.com.tr/yasam/sarkilariyla-1970lere-damga-vurmustu-don-mclean-hayatini-kaybetti-1754947",
+      "source": "ntv.com.tr",
+      "source_role": "publisher",
+      "source_domain": "ntv.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-11T17:47:02.461468+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "ntv.com.tr",
+          "source_domain": "ntv.com.tr",
+          "url": "https://www.ntv.com.tr/yasam/sarkilariyla-1970lere-damga-vurmustu-don-mclean-hayatini-kaybetti-1754947",
+          "title": "Şarkılarıyla 1970'lere damga vurmuştu. Don McLean hayatını kaybetti"
+        }
+      ],
+      "publisher_domains": [
+        "ntv.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Elif Buse Doğan, Smart Sahne'ye çıktı",
+      "normalized_title": "elif buse dogan smart sahne ye cikti",
+      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/elif-buse-dogan-smart-sahneye-cikti-43408150",
+      "source": "hurriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "hurriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-11T17:47:02.461501+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/elif-buse-dogan-smart-sahneye-cikti-43408150",
+          "title": "Elif Buse Doğan, Smart Sahne'ye çıktı"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -873,7 +1033,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.064763+00:00",
+      "collected_at": "2026-12-11T17:47:02.461532+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -901,80 +1061,6 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "'Yüksek Topuklar'ın unutulmaz sesi Luz Casal ilk kez İzmir’de",
-      "normalized_title": "yuksek topuklar in unutulmaz sesi luz casal ilk kez izmir de",
-      "url": "https://tr.euronews.com/2026/12/09/almodovar-filmi-yuksek-topuklarin-unutulmaz-sesi-luz-casal-ilk-kez-izmirde",
-      "source": "tr.euronews.com",
-      "source_role": "publisher",
-      "source_domain": "tr.euronews.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.064826+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "tr.euronews.com",
-          "source_domain": "tr.euronews.com",
-          "url": "https://tr.euronews.com/2026/12/09/almodovar-filmi-yuksek-topuklarin-unutulmaz-sesi-luz-casal-ilk-kez-izmirde",
-          "title": "'Yüksek Topuklar'ın unutulmaz sesi Luz Casal ilk kez İzmir’de"
-        }
-      ],
-      "publisher_domains": [
-        "tr.euronews.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Luz Casal, 28 Aralık'ta İzmir'de konser verecek",
-      "normalized_title": "luz casal 28 aralik ta izmir de konser verecek",
-      "url": "https://www.evrensel.net/haber/6013186/luz-casal-28-aralik-ta-izmir-de-konser-verecek",
-      "source": "evrensel.net",
-      "source_role": "publisher",
-      "source_domain": "evrensel.net",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.064879+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "evrensel.net",
-          "source_domain": "evrensel.net",
-          "url": "https://www.evrensel.net/haber/6013186/luz-casal-28-aralik-ta-izmir-de-konser-verecek",
-          "title": "Luz Casal, 28 Aralık'ta İzmir'de konser verecek"
-        }
-      ],
-      "publisher_domains": [
-        "evrensel.net"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
       "title": "Luz Casal 28 Aralık'ta Ahmed Adnan Saygun Sanat Merkezi'nde",
       "normalized_title": "luz casal 28 aralik ta ahmed adnan saygun sanat merkezi nde",
       "url": "https://www.sanatmat.com/etkinlik/luz-casal-28-aralikta-ahmed-adnan-saygun-sanat-merkezinde-5218",
@@ -984,7 +1070,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.064934+00:00",
+      "collected_at": "2026-12-11T17:47:02.461648+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1012,6 +1098,43 @@
       "coverage_label": "single_publisher"
     },
     {
+      "title": "Alper Kul'dan Aylin Kontente itirafı. \"Eşimi ilk gördüğümde seninle evleneceğiz dedim\"",
+      "normalized_title": "alper kul dan aylin kontente itirafi esimi ilk gordugumde seninle evlenecegiz dedim",
+      "url": "https://www.ntv.com.tr/yasam/alper-kuldan-aylin-kontente-itirafi-esimi-ilk-gordugumde-seninle-evlenecegiz-dedim-1754789",
+      "source": "ntv.com.tr",
+      "source_role": "publisher",
+      "source_domain": "ntv.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-11T17:47:02.461693+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "ntv.com.tr",
+          "source_domain": "ntv.com.tr",
+          "url": "https://www.ntv.com.tr/yasam/alper-kuldan-aylin-kontente-itirafi-esimi-ilk-gordugumde-seninle-evlenecegiz-dedim-1754789",
+          "title": "Alper Kul'dan Aylin Kontente itirafı. \"Eşimi ilk gördüğümde seninle evleneceğiz dedim\""
+        }
+      ],
+      "publisher_domains": [
+        "ntv.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
       "title": "Türk sanat müziğinin usta bestekarı Erol Sayan'a veda. \"Müziğin kendisiydi\"",
       "normalized_title": "turk sanat muziginin usta bestekari erol sayan a veda muzigin kendisiydi",
       "url": "https://www.ntv.com.tr/yasam/galeri-turk-sanat-muziginin-usta-bestekari-erol-sayana-veda-muzigin-kendisiydi-1754722",
@@ -1021,7 +1144,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.065001+00:00",
+      "collected_at": "2026-12-11T17:47:02.461734+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1058,7 +1181,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.065057+00:00",
+      "collected_at": "2026-12-11T17:47:02.461769+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1086,29 +1209,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Erol Sayan'ın ardından... 'Benim kılıcım da bestem'... Müzik duymadan beste... ODTÜ'de musiki korosu",
-      "normalized_title": "erol sayan in ardindan benim kilicim da bestem muzik duymadan beste odtu de musiki korosu",
-      "url": "https://www.odatv.com/kultur-sanat/erol-sayan-kimdir-benim-kilicim-da-bestem-muzik-duymadan-beste-yapti-odtude-musiki-korosu-kurdu-120174639",
-      "source": "odatv.com",
+      "title": "Sanatın iki büyük kaybı",
+      "normalized_title": "sanatin iki buyuk kaybi",
+      "url": "https://fatihaltayli.com.tr/yazarlar/fatih-altayli/2026-12-10/sanatin-iki-buyuk-kaybi",
+      "source": "fatihaltayli.com.tr",
       "source_role": "publisher",
-      "source_domain": "odatv.com",
+      "source_domain": "fatihaltayli.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.065194+00:00",
+      "collected_at": "2026-12-11T17:47:02.461802+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "odatv.com",
-          "source_domain": "odatv.com",
-          "url": "https://www.odatv.com/kultur-sanat/erol-sayan-kimdir-benim-kilicim-da-bestem-muzik-duymadan-beste-yapti-odtude-musiki-korosu-kurdu-120174639",
-          "title": "Erol Sayan'ın ardından... 'Benim kılıcım da bestem'... Müzik duymadan beste... ODTÜ'de musiki korosu"
+          "source": "fatihaltayli.com.tr",
+          "source_domain": "fatihaltayli.com.tr",
+          "url": "https://fatihaltayli.com.tr/yazarlar/fatih-altayli/2026-12-10/sanatin-iki-buyuk-kaybi",
+          "title": "Sanatın iki büyük kaybı"
         }
       ],
       "publisher_domains": [
-        "odatv.com"
+        "fatihaltayli.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -1123,164 +1246,16 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "ÖZEL HABER | Sahnede nepotizm: İstanbul Devlet Tiyatrosu Müdürü görevden ayrıldı: Koreograf eşine Devlet Tiyatroları’ndan iş yağdırmış",
-      "normalized_title": "ozel haber sahnede nepotizm istanbul devlet tiyatrosu muduru gorevden ayrildi koreograf esine devlet tiyatrolari ndan is yagdirmis",
-      "url": "https://serbestiyet.com/featured/ozel-haber-sahnede-nepotizm-istanbul-devlet-tiyatrosu-muduru-gorevden-ayrildi-koreograf-esine-devlet-tiyatrolarindan-is-yagdirmis-255312/",
-      "source": "serbestiyet.com",
-      "source_role": "publisher",
-      "source_domain": "serbestiyet.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.065288+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "serbestiyet.com",
-          "source_domain": "serbestiyet.com",
-          "url": "https://serbestiyet.com/featured/ozel-haber-sahnede-nepotizm-istanbul-devlet-tiyatrosu-muduru-gorevden-ayrildi-koreograf-esine-devlet-tiyatrolarindan-is-yagdirmis-255312/",
-          "title": "ÖZEL HABER | Sahnede nepotizm: İstanbul Devlet Tiyatrosu Müdürü görevden ayrıldı: Koreograf eşine Devlet Tiyatroları’ndan iş yağdırmış"
-        }
-      ],
-      "publisher_domains": [
-        "serbestiyet.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Meryem Uzerli'nin GQ Konuşması Ne Anlatıyor? | Cüneyt Özdemir Yorumluyor",
-      "normalized_title": "meryem uzerli nin gq konusmasi ne anlatiyor cuneyt ozdemir yorumluyor",
-      "url": "https://m.youtube.com/shorts/9PF1HGAP56M",
-      "source": "m.youtube.com",
-      "source_role": "publisher",
-      "source_domain": "m.youtube.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.065352+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "m.youtube.com",
-          "source_domain": "m.youtube.com",
-          "url": "https://m.youtube.com/shorts/9PF1HGAP56M",
-          "title": "Meryem Uzerli'nin GQ Konuşması Ne Anlatıyor? | Cüneyt Özdemir Yorumluyor"
-        }
-      ],
-      "publisher_domains": [
-        "m.youtube.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Sakallıoğlu mu Uzerli mi haklı? - Ali Eyüboğlu",
-      "normalized_title": "sakallioglu mu uzerli mi hakli ali eyuboglu",
-      "url": "https://www.milliyet.com.tr/yazarlar/ali-eyuboglu/sakallioglu-mu-uzerli-mi-hakli-7718378",
-      "source": "milliyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "milliyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.065466+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "milliyet.com.tr",
-          "source_domain": "milliyet.com.tr",
-          "url": "https://www.milliyet.com.tr/yazarlar/ali-eyuboglu/sakallioglu-mu-uzerli-mi-hakli-7718378",
-          "title": "Sakallıoğlu mu Uzerli mi haklı? - Ali Eyüboğlu"
-        }
-      ],
-      "publisher_domains": [
-        "milliyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Reha Beyoğlu kimdir? Reha Beyoğlu hangi dizi ve filmlerde rol aldı?",
-      "normalized_title": "reha beyoglu kimdir reha beyoglu hangi dizi ve filmlerde rol aldi",
-      "url": "https://www.cumhuriyet.com.tr/yasam/reha-beyoglu-kimdir-reha-beyoglu-hangi-dizi-ve-filmlerde-rol-aldi-2563517",
-      "source": "cumhuriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.065529+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/yasam/reha-beyoglu-kimdir-reha-beyoglu-hangi-dizi-ve-filmlerde-rol-aldi-2563517",
-          "title": "Reha Beyoğlu kimdir? Reha Beyoğlu hangi dizi ve filmlerde rol aldı?"
-        }
-      ],
-      "publisher_domains": [
-        "cumhuriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Beylikdüzü'nde kar topu nedeniyle çocuğu darbeden zanlı yeniden gözaltına alınarak tutuklandı",
-      "normalized_title": "beylikduzu nde kar topu nedeniyle cocugu darbeden zanli yeniden gozaltina alinarak tutuklandi",
-      "url": "https://aa.com.tr/tr/gundem/beylikduzunde-kar-topu-nedeniyle-cocugu-darbeden-zanli-yeniden-gozaltina-alinarak-tutuklandi/4154801",
+      "title": "Cumhurbaşkanı Erdoğan'dan Erol Sayan'ın ailesine başsağlığı telefonu",
+      "normalized_title": "cumhurbaskani erdogan dan erol sayan in ailesine bassagligi telefonu",
+      "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-erol-sayanin-ailesine-bassagligi-telefonu/4153439",
       "source": "aa.com.tr",
       "source_role": "publisher",
       "source_domain": "aa.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-11T06:05:02.065669+00:00",
+      "collected_at": "2026-12-11T17:47:02.461840+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1288,12 +1263,86 @@
         {
           "source": "aa.com.tr",
           "source_domain": "aa.com.tr",
-          "url": "https://aa.com.tr/tr/gundem/beylikduzunde-kar-topu-nedeniyle-cocugu-darbeden-zanli-yeniden-gozaltina-alinarak-tutuklandi/4154801",
-          "title": "Beylikdüzü'nde kar topu nedeniyle çocuğu darbeden zanlı yeniden gözaltına alınarak tutuklandı"
+          "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-erol-sayanin-ailesine-bassagligi-telefonu/4153439",
+          "title": "Cumhurbaşkanı Erdoğan'dan Erol Sayan'ın ailesine başsağlığı telefonu"
         }
       ],
       "publisher_domains": [
         "aa.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Derin, gizemli ve tahmin edilemez",
+      "normalized_title": "derin gizemli ve tahmin edilemez",
+      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/derin-gizemli-ve-tahmin-edilemez-43409933",
+      "source": "hurriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "hurriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-11T17:47:02.461869+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/derin-gizemli-ve-tahmin-edilemez-43409933",
+          "title": "Derin, gizemli ve tahmin edilemez"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Ayça Erturan, Karakuyu'nun gizemli dünyasını anlattı",
+      "normalized_title": "ayca erturan karakuyu nun gizemli dunyasini anlatti",
+      "url": "https://www.posta.com.tr/galeri/ayca-erturan-karakuyunun-gizemli-dunyasini-anlatti-3074297",
+      "source": "posta.com.tr",
+      "source_role": "publisher",
+      "source_domain": "posta.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-11T17:47:02.461903+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "posta.com.tr",
+          "source_domain": "posta.com.tr",
+          "url": "https://www.posta.com.tr/galeri/ayca-erturan-karakuyunun-gizemli-dunyasini-anlatti-3074297",
+          "title": "Ayça Erturan, Karakuyu'nun gizemli dünyasını anlattı"
+        }
+      ],
+      "publisher_domains": [
+        "posta.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
