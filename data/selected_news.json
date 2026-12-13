@@ -1,111 +1,74 @@
 {
-  "generated_at": "2026-12-13T15:42:58.405226+00:00",
-  "candidate_count": 74,
-  "event_group_count": 50,
-  "multi_publisher_event_count": 7,
+  "generated_at": "2026-12-13T22:02:26.861012+00:00",
+  "candidate_count": 79,
+  "event_group_count": 45,
+  "multi_publisher_event_count": 4,
   "selection_count": 3,
   "target_count": 3,
   "note": "Trend score is a heuristic proxy based on distinct publisher coverage, discovery-feed repetition and recency; it is not a measured view/share count. Selected items still require verification and visual-rights review.",
   "items": [
     {
-      "title": "Uzak Şehir'den ayrılan oyuncunun yeni dizisi belli oldu",
-      "normalized_title": "uzak sehir den ayrilan oyuncunun yeni dizisi belli oldu",
-      "url": "https://www.sozcu.com.tr/uzak-sehir-den-ayrilan-oyuncunun-yeni-dizisi-belli-oldu-p389139",
-      "source": "sozcu.com.tr",
+      "title": "Altı Milyon Dolarlık Adam dizisinin yıldızı Lee Majors 87 yaşında hayatını kaybetti",
+      "normalized_title": "alti milyon dolarlik adam dizisinin yildizi lee majors 87 yasinda hayatini kaybetti",
+      "url": "https://www.patronlardunyasi.com/alti-milyon-dolarlik-adam-dizisinin-yildizi-lee-majors-87-yasinda-hayatini-kaybetti",
+      "source": "patronlardunyasi.com",
       "source_role": "publisher",
-      "source_domain": "sozcu.com.tr",
+      "source_domain": "patronlardunyasi.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.276249+00:00",
+      "collected_at": "2026-12-13T22:01:53.317783+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/uzak-sehir-den-ayrilan-oyuncunun-yeni-dizisi-belli-oldu-p389139",
-          "title": "Uzak Şehir'den ayrılan oyuncunun yeni dizisi belli oldu"
+          "source": "t24.com.tr",
+          "source_domain": "t24.com.tr",
+          "url": "https://t24.com.tr/dunya/abdli-oyuncu-lee-majors-87-yasinda-hayatini-kaybetti,1364036",
+          "title": "ABD’li oyuncu Lee Majors, 87 yaşında hayatını kaybetti"
         },
         {
-          "source": "gzt.com",
-          "source_domain": "gzt.com",
-          "url": "https://www.gzt.com/hayat/uzak-sehirden-ayrilmisti-unlu-oyuncu-trt-dizisine-dahil-oldu-4289006",
-          "title": "Uzak Şehir'den ayrılmıştı: Ünlü oyuncu TRT dizisine dahil oldu"
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/kultur-sanat/unlu-oyuncu-lee-majors-hayatini-kaybetti-3934681",
+          "title": "Ünlü oyuncu Lee Majors hayatını kaybetti"
+        },
+        {
+          "source": "patronlardunyasi.com",
+          "source_domain": "patronlardunyasi.com",
+          "url": "https://www.patronlardunyasi.com/alti-milyon-dolarlik-adam-dizisinin-yildizi-lee-majors-87-yasinda-hayatini-kaybetti",
+          "title": "Altı Milyon Dolarlık Adam dizisinin yıldızı Lee Majors 87 yaşında hayatını kaybetti"
         }
       ],
       "publisher_domains": [
-        "gzt.com",
-        "sozcu.com.tr"
+        "haberturk.com",
+        "patronlardunyasi.com",
+        "t24.com.tr"
       ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
+      "publisher_count": 3,
+      "direct_article_count": 3,
+      "event_member_count": 4,
+      "discovery_item_count": 1,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 20.0,
+      "popularity_score": 30.5,
       "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Gotye, Doechii'nin Grammy ödüllü şarkısı 'Anxiety' için dava açtı",
-      "normalized_title": "gotye doechii nin grammy odullu sarkisi anxiety icin dava acti",
-      "url": "https://www.diken.com.tr/gotye-doechiinin-grammy-odullu-sarkisi-anxiety-icin-dava-acti/",
-      "source": "diken.com.tr",
-      "source_role": "publisher",
-      "source_domain": "diken.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.278342+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "tr.euronews.com",
-          "source_domain": "tr.euronews.com",
-          "url": "https://tr.euronews.com/2026/12/13/doechiinin-grammy-odullu-anxiety-sarkisi-mahkemelik-oldu",
-          "title": "Doechii'nin Grammy ödüllü 'Anxiety' şarkısı mahkemelik oldu"
-        },
-        {
-          "source": "diken.com.tr",
-          "source_domain": "diken.com.tr",
-          "url": "https://www.diken.com.tr/gotye-doechiinin-grammy-odullu-sarkisi-anxiety-icin-dava-acti/",
-          "title": "Gotye, Doechii'nin Grammy ödüllü şarkısı 'Anxiety' için dava açtı"
-        }
-      ],
-      "publisher_domains": [
-        "diken.com.tr",
-        "tr.euronews.com"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Hande Erçel'in ablası Gamze Erçel ikinci kez anne oldu",
-      "normalized_title": "hande ercel in ablasi gamze ercel ikinci kez anne oldu",
-      "url": "https://www.hurriyet.com.tr/galeri-hande-ercelin-ablasi-gamze-ercel-ikinci-kez-anne-oldu-43412597",
+      "title": "‘Oyunculuk kendimi tanıma ve iyileştirme alanım’",
+      "normalized_title": "oyunculuk kendimi tanima ve iyilestirme alanim",
+      "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/oyunculuk-kendimi-tanima-ve-iyilestirme-alanim-43411110",
       "source": "hurriyet.com.tr",
       "source_role": "publisher",
       "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.275682+00:00",
+      "collected_at": "2026-12-13T22:01:53.317827+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -113,8 +76,8 @@
         {
           "source": "hurriyet.com.tr",
           "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/galeri-hande-ercelin-ablasi-gamze-ercel-ikinci-kez-anne-oldu-43412597",
-          "title": "Hande Erçel'in ablası Gamze Erçel ikinci kez anne oldu"
+          "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/oyunculuk-kendimi-tanima-ve-iyilestirme-alanim-43411110",
+          "title": "‘Oyunculuk kendimi tanıma ve iyileştirme alanım’"
         }
       ],
       "publisher_domains": [
@@ -131,55 +94,92 @@
       "verification_status": "manual_review_required",
       "publication_approved": false,
       "coverage_label": "single_publisher"
-    }
-  ],
-  "event_groups_preview": [
+    },
     {
-      "title": "Michael Jackson’ın “Thriller” ceketi 13,3 milyon dolara satıldı",
-      "normalized_title": "michael jackson in thriller ceketi 13 3 milyon dolara satildi",
-      "url": "https://medyascope.tv/2026/12/09/michael-jacksonin-thriller-ceketi-133-milyon-dolara-satildi/",
-      "source": "medyascope.tv",
+      "title": "Öykü Kendir ve Ali Karadamar evliliğe ilk adımı attı",
+      "normalized_title": "oyku kendir ve ali karadamar evlilige ilk adimi atti",
+      "url": "https://www.gundemkibris.com/oyku-kendir-ve-ali-karadamar-evlilige-ilk-adimi-atti",
+      "source": "gundemkibris.com",
       "source_role": "publisher",
-      "source_domain": "medyascope.tv",
+      "source_domain": "gundemkibris.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.279261+00:00",
+      "collected_at": "2026-12-13T22:01:53.318012+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "medyascope.tv",
-          "source_domain": "medyascope.tv",
-          "url": "https://medyascope.tv/2026/12/09/michael-jacksonin-thriller-ceketi-133-milyon-dolara-satildi/",
-          "title": "Michael Jackson’ın “Thriller” ceketi 13,3 milyon dolara satıldı"
-        },
-        {
-          "source": "cnbce.com",
-          "source_domain": "cnbce.com",
-          "url": "https://www.cnbce.com/haberler/michael-jacksonin-efsane-ceketi-rekor-fiyata-satildi-g43751",
-          "title": "Michael Jackson'ın efsane ceketi rekor fiyata satıldı"
-        },
-        {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/dunya/michael-jackson-in-thriller-ceketi-servet-degerinde-satildi-2562986",
-          "title": "Michael Jackson’ın ‘Thriller’ ceketi servet değerinde satıldı"
+          "source": "gundemkibris.com",
+          "source_domain": "gundemkibris.com",
+          "url": "https://www.gundemkibris.com/oyku-kendir-ve-ali-karadamar-evlilige-ilk-adimi-atti",
+          "title": "Öykü Kendir ve Ali Karadamar evliliğe ilk adımı attı"
         }
       ],
       "publisher_domains": [
-        "cnbce.com",
-        "cumhuriyet.com.tr",
-        "medyascope.tv"
+        "gundemkibris.com"
       ],
-      "publisher_count": 3,
-      "direct_article_count": 3,
-      "event_member_count": 3,
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
       "discovery_item_count": 0,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 30.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    }
+  ],
+  "event_groups_preview": [
+    {
+      "title": "Altı Milyon Dolarlık Adam dizisinin yıldızı Lee Majors 87 yaşında hayatını kaybetti",
+      "normalized_title": "alti milyon dolarlik adam dizisinin yildizi lee majors 87 yasinda hayatini kaybetti",
+      "url": "https://www.patronlardunyasi.com/alti-milyon-dolarlik-adam-dizisinin-yildizi-lee-majors-87-yasinda-hayatini-kaybetti",
+      "source": "patronlardunyasi.com",
+      "source_role": "publisher",
+      "source_domain": "patronlardunyasi.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-13T22:01:53.317783+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "t24.com.tr",
+          "source_domain": "t24.com.tr",
+          "url": "https://t24.com.tr/dunya/abdli-oyuncu-lee-majors-87-yasinda-hayatini-kaybetti,1364036",
+          "title": "ABD’li oyuncu Lee Majors, 87 yaşında hayatını kaybetti"
+        },
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/kultur-sanat/unlu-oyuncu-lee-majors-hayatini-kaybetti-3934681",
+          "title": "Ünlü oyuncu Lee Majors hayatını kaybetti"
+        },
+        {
+          "source": "patronlardunyasi.com",
+          "source_domain": "patronlardunyasi.com",
+          "url": "https://www.patronlardunyasi.com/alti-milyon-dolarlik-adam-dizisinin-yildizi-lee-majors-87-yasinda-hayatini-kaybetti",
+          "title": "Altı Milyon Dolarlık Adam dizisinin yıldızı Lee Majors 87 yaşında hayatını kaybetti"
+        }
+      ],
+      "publisher_domains": [
+        "haberturk.com",
+        "patronlardunyasi.com",
+        "t24.com.tr"
+      ],
+      "publisher_count": 3,
+      "direct_article_count": 3,
+      "event_member_count": 4,
+      "discovery_item_count": 1,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 30.5,
       "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
@@ -195,35 +195,35 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.276079+00:00",
+      "collected_at": "2026-12-13T22:01:53.317922+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "odatv.com",
-          "source_domain": "odatv.com",
-          "url": "https://www.odatv.com/magazin/unlu-oyuncu-devrimci-cikti-120175208",
-          "title": "Cem Yiğit Üzümoğlu: Devrimciyim"
-        },
-        {
           "source": "ntv.com.tr",
           "source_domain": "ntv.com.tr",
           "url": "https://www.ntv.com.tr/yasam/galeri-cem-yigit-uzumoglu-kazim-koyuncuyu-oynayabilmek-benim-icin-ruyaydi-1754961",
           "title": "Cem Yiğit Üzümoğlu: \"Kazım Koyuncu'yu oynayabilmek benim için rüyaydı\""
+        },
+        {
+          "source": "bolgegundemi.com",
+          "source_domain": "bolgegundemi.com",
+          "url": "https://www.bolgegundemi.com/yasam-kadin/cem-yigit-uzumoglu-kazim-koyuncu-rolu-icin-20-kilo-verdi-257351.html",
+          "title": "Cem Yiğit Üzümoğlu Kazım Koyuncu Rolü İçin 20 Kilo Verdi"
         }
       ],
       "publisher_domains": [
-        "ntv.com.tr",
-        "odatv.com"
+        "bolgegundemi.com",
+        "ntv.com.tr"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
+      "event_member_count": 3,
+      "discovery_item_count": 1,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 20.0,
+      "popularity_score": 20.5,
       "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
@@ -239,7 +239,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.276249+00:00",
+      "collected_at": "2026-12-13T22:01:53.318261+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -274,138 +274,6 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "'Başkalarının Hayatı' final yaptı... Eylül Lize Kandemir'in yeni dizisi belli oldu: Burak Deniz'le partner olacak",
-      "normalized_title": "baskalarinin hayati final yapti eylul lize kandemir in yeni dizisi belli oldu burak deniz le partner olacak",
-      "url": "https://www.cumhuriyet.com.tr/yasam/baskalarinin-hayati-final-yapti-eylul-lize-kandemir-in-yeni-dizisi-belli-oldu-burak-deniz-le-partner-olacak-2564352",
-      "source": "cumhuriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.277163+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "t24.com.tr",
-          "source_domain": "t24.com.tr",
-          "url": "https://t24.com.tr/magazin/unlu-oyuncu-eylul-lize-kandemirin-yeni-projesi-belli-oldu-burak-deniz-ile-basrolu-paylasacak,1363874",
-          "title": "Ünlü oyuncu Eylül Lize Kandemir'in yeni projesi belli oldu: Burak Deniz ile başrolü paylaşacak"
-        },
-        {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/yasam/baskalarinin-hayati-final-yapti-eylul-lize-kandemir-in-yeni-dizisi-belli-oldu-burak-deniz-le-partner-olacak-2564352",
-          "title": "'Başkalarının Hayatı' final yaptı... Eylül Lize Kandemir'in yeni dizisi belli oldu: Burak Deniz'le partner olacak"
-        }
-      ],
-      "publisher_domains": [
-        "cumhuriyet.com.tr",
-        "t24.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "'Yüksek Topuklar'ın ünlü sesi Luz Casal ilk kez izmir’de konser verecek",
-      "normalized_title": "yuksek topuklar in unlu sesi luz casal ilk kez izmir de konser verecek",
-      "url": "https://www.odatv.com/kultur-sanat/yuksek-topuklarin-unlu-sesi-luz-casal-ilk-kez-izmirde-konser-verecek-120174990",
-      "source": "odatv.com",
-      "source_role": "publisher",
-      "source_domain": "odatv.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.278099+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "odatv.com",
-          "source_domain": "odatv.com",
-          "url": "https://www.odatv.com/kultur-sanat/yuksek-topuklarin-unlu-sesi-luz-casal-ilk-kez-izmirde-konser-verecek-120174990",
-          "title": "'Yüksek Topuklar'ın ünlü sesi Luz Casal ilk kez izmir’de konser verecek"
-        },
-        {
-          "source": "tr.euronews.com",
-          "source_domain": "tr.euronews.com",
-          "url": "https://tr.euronews.com/2026/12/09/almodovar-filmi-yuksek-topuklarin-unutulmaz-sesi-luz-casal-ilk-kez-izmirde",
-          "title": "'Yüksek Topuklar'ın unutulmaz sesi Luz Casal ilk kez İzmir’de"
-        }
-      ],
-      "publisher_domains": [
-        "odatv.com",
-        "tr.euronews.com"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Gotye'den Doechii'ye 10 milyon dolarlık 'Somebody That I Used to Know' davası",
-      "normalized_title": "gotye den doechii ye 10 milyon dolarlik somebody that i used to know davasi",
-      "url": "https://t24.com.tr/kultur-sanat/gotyeden-doechiiye-10-milyon-dolarlik-somebody-that-i-used-to-know-davasi,1363898",
-      "source": "t24.com.tr",
-      "source_role": "publisher",
-      "source_domain": "t24.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.278249+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "t24.com.tr",
-          "source_domain": "t24.com.tr",
-          "url": "https://t24.com.tr/kultur-sanat/gotyeden-doechiiye-10-milyon-dolarlik-somebody-that-i-used-to-know-davasi,1363898",
-          "title": "Gotye'den Doechii'ye 10 milyon dolarlık 'Somebody That I Used to Know' davası"
-        },
-        {
-          "source": "mansethaber.com",
-          "source_domain": "mansethaber.com",
-          "url": "https://mansethaber.com/magazin/gotyeden-doechiiye-telif-davasi-10-milyon-dolar",
-          "title": "Gotye'den Doechii'ye telif davası: 10 milyon dolar"
-        }
-      ],
-      "publisher_domains": [
-        "mansethaber.com",
-        "t24.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
       "title": "Gotye, Doechii'nin Grammy ödüllü şarkısı 'Anxiety' için dava açtı",
       "normalized_title": "gotye doechii nin grammy odullu sarkisi anxiety icin dava acti",
       "url": "https://www.diken.com.tr/gotye-doechiinin-grammy-odullu-sarkisi-anxiety-icin-dava-acti/",
@@ -415,7 +283,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.278342+00:00",
+      "collected_at": "2026-12-13T22:01:53.319105+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -459,7 +327,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.278798+00:00",
+      "collected_at": "2026-12-13T22:01:53.319646+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -487,148 +355,74 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Hande Erçel'in ablası Gamze Erçel ikinci kez anne oldu",
-      "normalized_title": "hande ercel in ablasi gamze ercel ikinci kez anne oldu",
-      "url": "https://www.hurriyet.com.tr/galeri-hande-ercelin-ablasi-gamze-ercel-ikinci-kez-anne-oldu-43412597",
-      "source": "hurriyet.com.tr",
+      "title": "Michael Jackson’ın “Thriller” ceketi 13,3 milyon dolara satıldı",
+      "normalized_title": "michael jackson in thriller ceketi 13 3 milyon dolara satildi",
+      "url": "https://medyascope.tv/2026/12/09/michael-jacksonin-thriller-ceketi-133-milyon-dolara-satildi/",
+      "source": "medyascope.tv",
       "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
+      "source_domain": "medyascope.tv",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.275682+00:00",
+      "collected_at": "2026-12-13T22:01:53.320228+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/galeri-hande-ercelin-ablasi-gamze-ercel-ikinci-kez-anne-oldu-43412597",
-          "title": "Hande Erçel'in ablası Gamze Erçel ikinci kez anne oldu"
+          "source": "medyascope.tv",
+          "source_domain": "medyascope.tv",
+          "url": "https://medyascope.tv/2026/12/09/michael-jacksonin-thriller-ceketi-133-milyon-dolara-satildi/",
+          "title": "Michael Jackson’ın “Thriller” ceketi 13,3 milyon dolara satıldı"
         }
       ],
       "publisher_domains": [
-        "hurriyet.com.tr"
+        "medyascope.tv"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
+      "event_member_count": 3,
+      "discovery_item_count": 2,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 10.0,
+      "popularity_score": 11.0,
       "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Maris ne demek? Gamze Erçel ve Caner Yıldırım kızlarına 'Maris' adını verdiler",
-      "normalized_title": "maris ne demek gamze ercel ve caner yildirim kizlarina maris adini verdiler",
-      "url": "https://www.sozcu.com.tr/maris-ne-demek-gamze-ercel-ve-caner-yildirim-kizlarin-maris-adini-verdiler-p389007",
-      "source": "sozcu.com.tr",
+      "title": "'Başkalarının Hayatı' final yaptı... Eylül Lize Kandemir'in yeni dizisi belli oldu: Burak Deniz'le partner olacak",
+      "normalized_title": "baskalarinin hayati final yapti eylul lize kandemir in yeni dizisi belli oldu burak deniz le partner olacak",
+      "url": "https://www.cumhuriyet.com.tr/yasam/baskalarinin-hayati-final-yapti-eylul-lize-kandemir-in-yeni-dizisi-belli-oldu-burak-deniz-le-partner-olacak-2564352",
+      "source": "cumhuriyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "sozcu.com.tr",
+      "source_domain": "cumhuriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.275803+00:00",
+      "collected_at": "2026-12-13T22:01:53.319331+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/maris-ne-demek-gamze-ercel-ve-caner-yildirim-kizlarin-maris-adini-verdiler-p389007",
-          "title": "Maris ne demek? Gamze Erçel ve Caner Yıldırım kızlarına 'Maris' adını verdiler"
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/yasam/baskalarinin-hayati-final-yapti-eylul-lize-kandemir-in-yeni-dizisi-belli-oldu-burak-deniz-le-partner-olacak-2564352",
+          "title": "'Başkalarının Hayatı' final yaptı... Eylül Lize Kandemir'in yeni dizisi belli oldu: Burak Deniz'le partner olacak"
         }
       ],
       "publisher_domains": [
-        "sozcu.com.tr"
+        "cumhuriyet.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
+      "event_member_count": 2,
+      "discovery_item_count": 1,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Gamze Erçel'in eşi Caner Yıldırım'dan bebek itirafı! \"Ben de magazinden öğrendim\"",
-      "normalized_title": "gamze ercel in esi caner yildirim dan bebek itirafi ben de magazinden ogrendim",
-      "url": "https://www.haberler.com/magazin/gamze-ercelin-esi-caner-yildirimdan-bebek-itirafi-20519185-haberi/",
-      "source": "haberler.com",
-      "source_role": "publisher",
-      "source_domain": "haberler.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.275877+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "haberler.com",
-          "source_domain": "haberler.com",
-          "url": "https://www.haberler.com/magazin/gamze-ercelin-esi-caner-yildirimdan-bebek-itirafi-20519185-haberi/",
-          "title": "Gamze Erçel'in eşi Caner Yıldırım'dan bebek itirafı! \"Ben de magazinden öğrendim\""
-        }
-      ],
-      "publisher_domains": [
-        "haberler.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Hande Erçel'in Yeğenine Yazdığı Not Duygulandırdı!",
-      "normalized_title": "hande ercel in yegenine yazdigi not duygulandirdi",
-      "url": "https://www.gecce.com.tr/haber/hande-ercelin-yegenine-yazdigi-not-duygulandirdi-334484.html",
-      "source": "gecce.com.tr",
-      "source_role": "publisher",
-      "source_domain": "gecce.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.275926+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "gecce.com.tr",
-          "source_domain": "gecce.com.tr",
-          "url": "https://www.gecce.com.tr/haber/hande-ercelin-yegenine-yazdigi-not-duygulandirdi-334484.html",
-          "title": "Hande Erçel'in Yeğenine Yazdığı Not Duygulandırdı!"
-        }
-      ],
-      "publisher_domains": [
-        "gecce.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
+      "popularity_score": 10.5,
       "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
@@ -644,7 +438,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.275976+00:00",
+      "collected_at": "2026-12-13T22:01:53.317827+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -672,29 +466,140 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Kazım Koyuncu'nun hayatı film oluyor! \"Kazım: Yarım Kalan\" için vizyon tarihi açıklandı",
-      "normalized_title": "kazim koyuncu nun hayati film oluyor kazim yarim kalan icin vizyon tarihi aciklandi",
-      "url": "https://www.bursadabugun.com/haber/kazim-koyuncu-nun-hayati-film-oluyor-kazim-yarim-kalan-icin-vizyon-tarihi-aciklandi-1969694.html",
-      "source": "bursadabugun.com",
+      "title": "Öykü Kendir ve Ali Karadamar evliliğe ilk adımı attı",
+      "normalized_title": "oyku kendir ve ali karadamar evlilige ilk adimi atti",
+      "url": "https://www.gundemkibris.com/oyku-kendir-ve-ali-karadamar-evlilige-ilk-adimi-atti",
+      "source": "gundemkibris.com",
       "source_role": "publisher",
-      "source_domain": "bursadabugun.com",
+      "source_domain": "gundemkibris.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.276141+00:00",
+      "collected_at": "2026-12-13T22:01:53.318012+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "bursadabugun.com",
-          "source_domain": "bursadabugun.com",
-          "url": "https://www.bursadabugun.com/haber/kazim-koyuncu-nun-hayati-film-oluyor-kazim-yarim-kalan-icin-vizyon-tarihi-aciklandi-1969694.html",
-          "title": "Kazım Koyuncu'nun hayatı film oluyor! \"Kazım: Yarım Kalan\" için vizyon tarihi açıklandı"
+          "source": "gundemkibris.com",
+          "source_domain": "gundemkibris.com",
+          "url": "https://www.gundemkibris.com/oyku-kendir-ve-ali-karadamar-evlilige-ilk-adimi-atti",
+          "title": "Öykü Kendir ve Ali Karadamar evliliğe ilk adımı attı"
         }
       ],
       "publisher_domains": [
-        "bursadabugun.com"
+        "gundemkibris.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Maris ne demek? Gamze Erçel ve Caner Yıldırım kızlarına 'Maris' adını verdiler",
+      "normalized_title": "maris ne demek gamze ercel ve caner yildirim kizlarina maris adini verdiler",
+      "url": "https://www.sozcu.com.tr/maris-ne-demek-gamze-ercel-ve-caner-yildirim-kizlarin-maris-adini-verdiler-p389007",
+      "source": "sozcu.com.tr",
+      "source_role": "publisher",
+      "source_domain": "sozcu.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-13T22:01:53.318104+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/maris-ne-demek-gamze-ercel-ve-caner-yildirim-kizlarin-maris-adini-verdiler-p389007",
+          "title": "Maris ne demek? Gamze Erçel ve Caner Yıldırım kızlarına 'Maris' adını verdiler"
+        }
+      ],
+      "publisher_domains": [
+        "sozcu.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Sır gibi saklanan ‘Maris’ doğdu",
+      "normalized_title": "sir gibi saklanan maris dogdu",
+      "url": "https://www.milliyet.com.tr/magazin/sir-gibi-saklanan-maris-dogdu-7720566",
+      "source": "milliyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "milliyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-13T22:01:53.318138+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "milliyet.com.tr",
+          "source_domain": "milliyet.com.tr",
+          "url": "https://www.milliyet.com.tr/magazin/sir-gibi-saklanan-maris-dogdu-7720566",
+          "title": "Sır gibi saklanan ‘Maris’ doğdu"
+        }
+      ],
+      "publisher_domains": [
+        "milliyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Gamze Erçel 2. kez anne oldu! Aylardır sır gibi sakladıkları ismi açıkladılar",
+      "normalized_title": "gamze ercel 2 kez anne oldu aylardir sir gibi sakladiklari ismi acikladilar",
+      "url": "https://www.posta.com.tr/galeri/gamze-ercel-2-kez-anne-oldu-aylardir-sir-gibi-sakladiklari-ismi-acikladilar-3074646",
+      "source": "posta.com.tr",
+      "source_role": "publisher",
+      "source_domain": "posta.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-13T22:01:53.318186+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "posta.com.tr",
+          "source_domain": "posta.com.tr",
+          "url": "https://www.posta.com.tr/galeri/gamze-ercel-2-kez-anne-oldu-aylardir-sir-gibi-sakladiklari-ismi-acikladilar-3074646",
+          "title": "Gamze Erçel 2. kez anne oldu! Aylardır sır gibi sakladıkları ismi açıkladılar"
+        }
+      ],
+      "publisher_domains": [
+        "posta.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -718,7 +623,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.276187+00:00",
+      "collected_at": "2026-12-13T22:01:53.318220+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -755,7 +660,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.276328+00:00",
+      "collected_at": "2026-12-13T22:01:53.318324+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -783,43 +688,6 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Uzak Şehir'in Feyyaz'ı Ahmet Varlı yeni dizisini buldu! Bu kez bambaşka bir rolde",
-      "normalized_title": "uzak sehir in feyyaz i ahmet varli yeni dizisini buldu bu kez bambaska bir rolde",
-      "url": "https://www.haberler.com/haberler/uzak-sehirin-feyyazi-ahmet-varli-yeni-dizisini-20520601-haberi/",
-      "source": "haberler.com",
-      "source_role": "publisher",
-      "source_domain": "haberler.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.276480+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "haberler.com",
-          "source_domain": "haberler.com",
-          "url": "https://www.haberler.com/haberler/uzak-sehirin-feyyazi-ahmet-varli-yeni-dizisini-20520601-haberi/",
-          "title": "Uzak Şehir'in Feyyaz'ı Ahmet Varlı yeni dizisini buldu! Bu kez bambaşka bir rolde"
-        }
-      ],
-      "publisher_domains": [
-        "haberler.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
       "title": "Ağır bedeller ödedim, prensiplerimden vazgeçmedim",
       "normalized_title": "agir bedeller odedim prensiplerimden vazgecmedim",
       "url": "https://www.hurriyet.com.tr/kelebek/hayat/agir-bedeller-odedim-prensiplerimden-vazgecmedim-43412353",
@@ -829,7 +697,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.276570+00:00",
+      "collected_at": "2026-12-13T22:01:53.318465+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -857,29 +725,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Selahattin Alpay ilk kez anlattı! O bedeli en yakınları ödetmiş",
-      "normalized_title": "selahattin alpay ilk kez anlatti o bedeli en yakinlari odetmis",
-      "url": "https://www.sondakika.com/haber/haber-selahattin-alpay-ilk-kez-anlatti-o-bedeli-en-20520438/",
-      "source": "sondakika.com",
+      "title": "Selahattin Alpay’dan yıllar sonra çarpıcı itiraf: En büyük bedeli yakınları ödetti",
+      "normalized_title": "selahattin alpay dan yillar sonra carpici itiraf en buyuk bedeli yakinlari odetti",
+      "url": "https://www.gencgazete.net/selahattin-alpaydan-yillar-sonra-carpici-itiraf-en-buyuk-bedeli-yakinlari-odetti",
+      "source": "gencgazete.net",
       "source_role": "publisher",
-      "source_domain": "sondakika.com",
+      "source_domain": "gencgazete.net",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.276678+00:00",
+      "collected_at": "2026-12-13T22:01:53.318516+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "sondakika.com",
-          "source_domain": "sondakika.com",
-          "url": "https://www.sondakika.com/haber/haber-selahattin-alpay-ilk-kez-anlatti-o-bedeli-en-20520438/",
-          "title": "Selahattin Alpay ilk kez anlattı! O bedeli en yakınları ödetmiş"
+          "source": "gencgazete.net",
+          "source_domain": "gencgazete.net",
+          "url": "https://www.gencgazete.net/selahattin-alpaydan-yillar-sonra-carpici-itiraf-en-buyuk-bedeli-yakinlari-odetti",
+          "title": "Selahattin Alpay’dan yıllar sonra çarpıcı itiraf: En büyük bedeli yakınları ödetti"
         }
       ],
       "publisher_domains": [
-        "sondakika.com"
+        "gencgazete.net"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -903,7 +771,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.276770+00:00",
+      "collected_at": "2026-12-13T22:01:53.318564+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -931,140 +799,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Selahattin Alpay’dan sahne kıyafetlerine tepki: Gecelikle çıkıyorlar, bunun sanatla ne alakası var?",
-      "normalized_title": "selahattin alpay dan sahne kiyafetlerine tepki gecelikle cikiyorlar bunun sanatla ne alakasi var",
-      "url": "https://www.yenicaggazetesi.com/selahattin-alpaydan-sahne-kiyafetlerine-tepki-gecelikle-cikiyorlar-bunun-sanatla-ne-alakasi-var-1098108h.htm",
-      "source": "yenicaggazetesi.com",
+      "title": "Selahattin Alpay kimdir?",
+      "normalized_title": "selahattin alpay kimdir",
+      "url": "https://www.gazetegercek.com.tr/selahattin-alpay-kimdir/247137",
+      "source": "gazetegercek.com.tr",
       "source_role": "publisher",
-      "source_domain": "yenicaggazetesi.com",
+      "source_domain": "gazetegercek.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.276879+00:00",
+      "collected_at": "2026-12-13T22:01:53.318592+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "yenicaggazetesi.com",
-          "source_domain": "yenicaggazetesi.com",
-          "url": "https://www.yenicaggazetesi.com/selahattin-alpaydan-sahne-kiyafetlerine-tepki-gecelikle-cikiyorlar-bunun-sanatla-ne-alakasi-var-1098108h.htm",
-          "title": "Selahattin Alpay’dan sahne kıyafetlerine tepki: Gecelikle çıkıyorlar, bunun sanatla ne alakası var?"
+          "source": "gazetegercek.com.tr",
+          "source_domain": "gazetegercek.com.tr",
+          "url": "https://www.gazetegercek.com.tr/selahattin-alpay-kimdir/247137",
+          "title": "Selahattin Alpay kimdir?"
         }
       ],
       "publisher_domains": [
-        "yenicaggazetesi.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Dizisi final yapan ünlü oyuncu kararını verdi",
-      "normalized_title": "dizisi final yapan unlu oyuncu kararini verdi",
-      "url": "https://www.sozcu.com.tr/dizisi-final-yapan-unlu-oyuncu-kararini-verdi-p388920",
-      "source": "sozcu.com.tr",
-      "source_role": "publisher",
-      "source_domain": "sozcu.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.277057+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/dizisi-final-yapan-unlu-oyuncu-kararini-verdi-p388920",
-          "title": "Dizisi final yapan ünlü oyuncu kararını verdi"
-        }
-      ],
-      "publisher_domains": [
-        "sozcu.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Başkalarının Hayatı dizisi kaçıncı bölümde final yaptı? Eylül Lize Kandemir yeni dizide kimi oynayacak? Nilüfer ne zaman başlayacak?",
-      "normalized_title": "baskalarinin hayati dizisi kacinci bolumde final yapti eylul lize kandemir yeni dizide kimi oynayacak nilufer ne zaman baslayacak",
-      "url": "https://www.kirsehircigdem.com/baskalarinin-hayati-dizisi-kacinci-bolumde-final-yapti-eylul-lize-kandemir-yeni-dizide-kimi-oynayacak-nilufer-ne-zaman-baslayacak",
-      "source": "kirsehircigdem.com",
-      "source_role": "publisher",
-      "source_domain": "kirsehircigdem.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.277283+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "kirsehircigdem.com",
-          "source_domain": "kirsehircigdem.com",
-          "url": "https://www.kirsehircigdem.com/baskalarinin-hayati-dizisi-kacinci-bolumde-final-yapti-eylul-lize-kandemir-yeni-dizide-kimi-oynayacak-nilufer-ne-zaman-baslayacak",
-          "title": "Başkalarının Hayatı dizisi kaçıncı bölümde final yaptı? Eylül Lize Kandemir yeni dizide kimi oynayacak? Nilüfer ne zaman başlayacak?"
-        }
-      ],
-      "publisher_domains": [
-        "kirsehircigdem.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Sahnelerdeki doktorlar",
-      "normalized_title": "sahnelerdeki doktorlar",
-      "url": "https://www.hurriyet.com.tr/gundem/sahnelerdeki-doktorlar-43412159",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.277347+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/gundem/sahnelerdeki-doktorlar-43412159",
-          "title": "Sahnelerdeki doktorlar"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr"
+        "gazetegercek.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -1088,7 +845,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.277440+00:00",
+      "collected_at": "2026-12-13T22:01:53.318637+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1125,7 +882,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.277514+00:00",
+      "collected_at": "2026-12-13T22:01:53.318673+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1162,7 +919,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.277634+00:00",
+      "collected_at": "2026-12-13T22:01:53.318724+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1199,7 +956,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.277705+00:00",
+      "collected_at": "2026-12-13T22:01:53.318758+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1236,7 +993,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.277779+00:00",
+      "collected_at": "2026-12-13T22:01:53.318800+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1264,29 +1021,251 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Okan Bayülgen'den Hitmakers'ta Gündem Olan Cevaplar! Kısa Sorulara Verdiği Yanıtlar Sosyal Medyayı Salladı",
-      "normalized_title": "okan bayulgen den hitmakers ta gundem olan cevaplar kisa sorulara verdigi yanitlar sosyal medyayi salladi",
-      "url": "https://www.gecce.com.tr/haber/okan-bayulgenden-hitmakersta-gundem-olan-cevaplar-kisa-sorulara-verdigi-yanitlar-sosyal-medyayi-salladi-334466.html",
-      "source": "gecce.com.tr",
+      "title": "Okan Bayülgen: Nişanlısı olan bir kızla kaçtım",
+      "normalized_title": "okan bayulgen nisanlisi olan bir kizla kactim",
+      "url": "https://www.haberturk.com/magazin/foto/okan-bayulgen-nisanlisi-olan-bir-kizla-kactim-3934265",
+      "source": "haberturk.com",
       "source_role": "publisher",
-      "source_domain": "gecce.com.tr",
+      "source_domain": "haberturk.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-13T15:42:19.277895+00:00",
+      "collected_at": "2026-12-13T22:01:53.318895+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "gecce.com.tr",
-          "source_domain": "gecce.com.tr",
-          "url": "https://www.gecce.com.tr/haber/okan-bayulgenden-hitmakersta-gundem-olan-cevaplar-kisa-sorulara-verdigi-yanitlar-sosyal-medyayi-salladi-334466.html",
-          "title": "Okan Bayülgen'den Hitmakers'ta Gündem Olan Cevaplar! Kısa Sorulara Verdiği Yanıtlar Sosyal Medyayı Salladı"
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/foto/okan-bayulgen-nisanlisi-olan-bir-kizla-kactim-3934265",
+          "title": "Okan Bayülgen: Nişanlısı olan bir kızla kaçtım"
         }
       ],
       "publisher_domains": [
-        "gecce.com.tr"
+        "haberturk.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Okan Bayülgen'den ünlü evliliklerine sert yorum! Menajerlerin talimatını açıkladı",
+      "normalized_title": "okan bayulgen den unlu evliliklerine sert yorum menajerlerin talimatini acikladi",
+      "url": "https://www.sondakika.com/haber/haber-okan-bayulgenden-unlu-evliliklerine-sert-yorum-20516702/",
+      "source": "sondakika.com",
+      "source_role": "publisher",
+      "source_domain": "sondakika.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-13T22:01:53.318942+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "sondakika.com",
+          "source_domain": "sondakika.com",
+          "url": "https://www.sondakika.com/haber/haber-okan-bayulgenden-unlu-evliliklerine-sert-yorum-20516702/",
+          "title": "Okan Bayülgen'den ünlü evliliklerine sert yorum! Menajerlerin talimatını açıkladı"
+        }
+      ],
+      "publisher_domains": [
+        "sondakika.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "İspanyol diva İzmir’e geliyor",
+      "normalized_title": "ispanyol diva izmir e geliyor",
+      "url": "https://www.egedesonsoz.com/ispanyol-diva-izmire-geliyor",
+      "source": "egedesonsoz.com",
+      "source_role": "publisher",
+      "source_domain": "egedesonsoz.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-13T22:01:53.318975+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "egedesonsoz.com",
+          "source_domain": "egedesonsoz.com",
+          "url": "https://www.egedesonsoz.com/ispanyol-diva-izmire-geliyor",
+          "title": "İspanyol diva İzmir’e geliyor"
+        }
+      ],
+      "publisher_domains": [
+        "egedesonsoz.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Sahnelerdeki doktorlar",
+      "normalized_title": "sahnelerdeki doktorlar",
+      "url": "https://www.hurriyet.com.tr/gundem/sahnelerdeki-doktorlar-43412159",
+      "source": "hurriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "hurriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-13T22:01:53.319167+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/gundem/sahnelerdeki-doktorlar-43412159",
+          "title": "Sahnelerdeki doktorlar"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Dizisi final yapan ünlü oyuncu kararını verdi",
+      "normalized_title": "dizisi final yapan unlu oyuncu kararini verdi",
+      "url": "https://www.sozcu.com.tr/dizisi-final-yapan-unlu-oyuncu-kararini-verdi-p388920",
+      "source": "sozcu.com.tr",
+      "source_role": "publisher",
+      "source_domain": "sozcu.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-13T22:01:53.319257+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/dizisi-final-yapan-unlu-oyuncu-kararini-verdi-p388920",
+          "title": "Dizisi final yapan ünlü oyuncu kararını verdi"
+        }
+      ],
+      "publisher_domains": [
+        "sozcu.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "EYLÜL LİZE KANDEMİR HANGİ DİZİDE OYNAYACAK? Burak Deniz-Eylül Liza Kandemir rolü: Nilüfer dizisi konusu ne, ne zaman başlayacak? Nilüfer dizisi oyuncuları ve kanalı",
+      "normalized_title": "eylul lize kandemir hangi dizide oynayacak burak deniz eylul liza kandemir rolu nilufer dizisi konusu ne ne zaman baslayacak nilufer dizisi oyunculari ve kanali",
+      "url": "https://www.cnnturk.com/magazin/dizi/galeri/eylul-lize-kandemir-hangi-dizide-oynayacak-burak-deniz-eylul-liza-kandemir-rolu-nilufer-dizisi-konusu-ne-ne-zaman-baslayacak-3506008",
+      "source": "cnnturk.com",
+      "source_role": "publisher",
+      "source_domain": "cnnturk.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-13T22:01:53.319417+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cnnturk.com",
+          "source_domain": "cnnturk.com",
+          "url": "https://www.cnnturk.com/magazin/dizi/galeri/eylul-lize-kandemir-hangi-dizide-oynayacak-burak-deniz-eylul-liza-kandemir-rolu-nilufer-dizisi-konusu-ne-ne-zaman-baslayacak-3506008",
+          "title": "EYLÜL LİZE KANDEMİR HANGİ DİZİDE OYNAYACAK? Burak Deniz-Eylül Liza Kandemir rolü: Nilüfer dizisi konusu ne, ne zaman başlayacak? Nilüfer dizisi oyuncuları ve kanalı"
+        }
+      ],
+      "publisher_domains": [
+        "cnnturk.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "JK Rowling, Harry Potter dizisinin galasına katılmayacak",
+      "normalized_title": "jk rowling harry potter dizisinin galasina katilmayacak",
+      "url": "https://gazeteoksijen.com/o2/jk-rowling-harry-potter-dizisinin-galasina-katilmayacak-299267",
+      "source": "gazeteoksijen.com",
+      "source_role": "publisher",
+      "source_domain": "gazeteoksijen.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-13T22:01:53.319458+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "gazeteoksijen.com",
+          "source_domain": "gazeteoksijen.com",
+          "url": "https://gazeteoksijen.com/o2/jk-rowling-harry-potter-dizisinin-galasina-katilmayacak-299267",
+          "title": "JK Rowling, Harry Potter dizisinin galasına katılmayacak"
+        }
+      ],
+      "publisher_domains": [
+        "gazeteoksijen.com"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
