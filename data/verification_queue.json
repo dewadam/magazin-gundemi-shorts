@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-14T17:20:44.759069+00:00",
+  "generated_at": "2026-12-15T02:23:29.470314+00:00",
   "checked_count": 3,
   "publication_approved_count": 0,
   "note": "Başlık ve özet benzerliği geniş bir manuel inceleme aday listesi üretir. Adaylar haber doğrulaması, bağımsız teyit veya yayın onayı değildir.",
   "items": [
     {
-      "title": "Ali Ağaoğlu 6'ncı kez baba oldu: Eşi Bige Yıldırımer'e lüks doğum hediyesi",
-      "normalized_title": "ali agaoglu 6 nci kez baba oldu esi bige yildirimer e luks dogum hediyesi",
-      "url": "https://www.haberturk.com/magazin/foto/ali-agaoglu-6-nci-kez-baba-oldu-3934825",
-      "source": "haberturk.com",
+      "title": "72 yaşındaki Ali Ağaoğlu 6. kez baba oldu: Bebeğe verilen isim dikkat çekti",
+      "normalized_title": "72 yasindaki ali agaoglu 6 kez baba oldu bebege verilen isim dikkat cekti",
+      "url": "https://www.sozcu.com.tr/72-yasindaki-ali-agaoglu-6-kez-baba-oldu-bebege-verilen-isim-dikkat-cekti-p389585",
+      "source": "sozcu.com.tr",
       "source_role": "publisher",
-      "source_domain": "haberturk.com",
+      "source_domain": "sozcu.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-14T17:20:10.416419+00:00",
+      "collected_at": "2026-12-15T02:22:55.713713+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -26,23 +26,30 @@
           "title": "Ali Ağaoğlu 6. kez baba oldu"
         },
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/foto/ali-agaoglu-6-nci-kez-baba-oldu-3934825",
-          "title": "Ali Ağaoğlu 6'ncı kez baba oldu: Eşi Bige Yıldırımer'e lüks doğum hediyesi"
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/72-yasindaki-ali-agaoglu-6-kez-baba-oldu-bebege-verilen-isim-dikkat-cekti-p389585",
+          "title": "72 yaşındaki Ali Ağaoğlu 6. kez baba oldu: Bebeğe verilen isim dikkat çekti"
+        },
+        {
+          "source": "halktv.com.tr",
+          "source_domain": "halktv.com.tr",
+          "url": "https://halktv.com.tr/magazin/8-yasinda-torunu-olan-72-yasindaki-ali-agaoglu-yine-baba-oldu-1064497h",
+          "title": "8 yaşında torunu olan 72 yaşındaki Ali Ağaoğlu yine baba oldu"
         }
       ],
       "publisher_domains": [
-        "haberturk.com",
-        "hurriyet.com.tr"
+        "halktv.com.tr",
+        "hurriyet.com.tr",
+        "sozcu.com.tr"
       ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
+      "publisher_count": 3,
+      "direct_article_count": 3,
+      "event_member_count": 3,
       "discovery_item_count": 0,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 20.0,
+      "popularity_score": 30.0,
       "possible_syndication": false,
       "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
       "publication_approved": false,
@@ -50,9 +57,9 @@
       "source_page_check": {
         "reachable": true,
         "http_status": 200,
-        "page_title": "Ali Ağaoğlu 6'ncı kez baba oldu: Eşi Bige Yıldırımer'e lüks doğum hediyesi - Son Dakika Magazin Haberleri - Habertürk",
-        "og_title": "Ali Ağaoğlu 6'ncı kez baba oldu: Eşi Bige Yıldırımer'e lüks doğum hediyesi",
-        "description": "İş insanı Ali Ağaoğlu'nun eşi Bige Yıldırımer, doğum yaptı. 72 yaşındaki Ağaoğlu, 6'ncı kez babalık heyecanı yaşadı",
+        "page_title": "72 yaşındaki Ali Ağaoğlu 6. kez baba oldu: Bebeğe verilen isim dikkat çekti - Sözcü",
+        "og_title": "72 yaşındaki Ali Ağaoğlu 6. kez baba oldu: Bebeğe verilen isim dikkat çekti - Sözcü Gazetesi",
+        "description": "72 yaşındaki iş insanı Ali Ağaoğlu, 6. kez baba oldu. Eşi Bige Yıldırımer, Miami'de erkek bebek dünyaya getirirken çiftin oğullarına verdiği isim de dikkat çekti.",
         "error": null
       },
       "independent_source_matches": [
@@ -62,7 +69,7 @@
           "title": "Ali Ağaoğlu 6. kez baba oldu",
           "summary": "",
           "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ali-agaoglu-6-kez-baba-oldu-43413761",
-          "match_score": 0.73,
+          "match_score": 0.72,
           "shared_keywords": [
             "agaoglu",
             "ali",
@@ -71,75 +78,19 @@
           ],
           "match_basis": "title_and_context",
           "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
-        }
-      ],
-      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
-    },
-    {
-      "title": "Necati Arıcı'dan duygulandıran paylaşım: İyi ki seni sevmişim Şimal'im",
-      "normalized_title": "necati arici dan duygulandiran paylasim iyi ki seni sevmisim simal im",
-      "url": "https://www.hurriyet.com.tr/kelebek/hayat/necati-aricidan-duygulandiran-paylasim-iyi-ki-seni-sevmisim-simalim-43413791",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-14T17:20:10.416578+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/necati-aricidan-duygulandiran-paylasim-iyi-ki-seni-sevmisim-simalim-43413791",
-          "title": "Necati Arıcı'dan duygulandıran paylaşım: İyi ki seni sevmişim Şimal'im"
         },
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/necati-arici-iyi-ki-seni-sevmisim-simal-im-3934883",
-          "title": "Necati Arıcı: İyi ki seni sevmişim Şimal'im"
-        }
-      ],
-      "publisher_domains": [
-        "haberturk.com",
-        "hurriyet.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher",
-      "source_page_check": {
-        "reachable": true,
-        "http_status": 200,
-        "page_title": "Necati Arıcı'dan duygulandıran paylaşım: İyi ki seni sevmişim Şimal'im - Magazin Hayat",
-        "og_title": "Necati Arıcı'dan duygulandıran paylaşım: İyi ki seni sevmişim Şimal'im",
-        "description": "Kanserle mücadelesini kaybederek 30 Mayıs 2025’te 39 yaşında hayatını kaybeden şarkıcı Şimal, eşi Necati Arıcı’nın duygusal paylaşımıyla yeniden gündeme geldi.",
-        "error": null
-      },
-      "independent_source_matches": [
-        {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "title": "Necati Arıcı: İyi ki seni sevmişim Şimal'im",
+          "source": "halktv.com.tr",
+          "source_domain": "halktv.com.tr",
+          "title": "8 yaşında torunu olan 72 yaşındaki Ali Ağaoğlu yine baba oldu",
           "summary": "",
-          "url": "https://www.haberturk.com/magazin/necati-arici-iyi-ki-seni-sevmisim-simal-im-3934883",
-          "match_score": 0.75,
+          "url": "https://halktv.com.tr/magazin/8-yasinda-torunu-olan-72-yasindaki-ali-agaoglu-yine-baba-oldu-1064497h",
+          "match_score": 0.46,
           "shared_keywords": [
-            "iyi",
-            "necati",
-            "seni",
-            "sevmisim",
-            "simal"
+            "agaoglu",
+            "ali",
+            "baba",
+            "ndaki"
           ],
           "match_basis": "title_and_context",
           "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
@@ -148,36 +99,36 @@
       "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
     },
     {
-      "title": "Pascal Nouma hüngür hüngür ağladı: Çocuklarından duygulandıran sürpriz",
-      "normalized_title": "pascal nouma hungur hungur agladi cocuklarindan duygulandiran surpriz",
-      "url": "https://www.sozcu.com.tr/pascal-nouma-hungur-hungur-agladi-cocuklarindan-duygulandiran-surpriz-p389422",
-      "source": "sozcu.com.tr",
+      "title": "1970’ler ve 80’lerin televizyon yıldızı Lee Majors hayatını kaybetti",
+      "normalized_title": "1970 ler ve 80 lerin televizyon yildizi lee majors hayatini kaybetti",
+      "url": "https://tr.euronews.com/2026/12/14/lee-majors-87-yasinda-oldu-six-million-dollar-man-ve-the-fall-guy-oyuncusu",
+      "source": "tr.euronews.com",
       "source_role": "publisher",
-      "source_domain": "sozcu.com.tr",
+      "source_domain": "tr.euronews.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-14T17:20:10.417047+00:00",
+      "collected_at": "2026-12-15T02:22:55.715350+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/pascal-nouma-hungur-hungur-agladi-cocuklarindan-duygulandiran-surpriz-p389422",
-          "title": "Pascal Nouma hüngür hüngür ağladı: Çocuklarından duygulandıran sürpriz"
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/abd-li-oyuncu-lee-majors-87-yasinda-hayatini-kaybetti-2564610",
+          "title": "ABD'li oyuncu Lee Majors 87 yaşında hayatını kaybetti"
         },
         {
-          "source": "halktv.com.tr",
-          "source_domain": "halktv.com.tr",
-          "url": "https://halktv.com.tr/magazin/pascal-nouma-dayanamadi-hungur-hungur-agladi-1064509h",
-          "title": "Pascal Nouma dayanamadı hüngür hüngür ağladı"
+          "source": "tr.euronews.com",
+          "source_domain": "tr.euronews.com",
+          "url": "https://tr.euronews.com/2026/12/14/lee-majors-87-yasinda-oldu-six-million-dollar-man-ve-the-fall-guy-oyuncusu",
+          "title": "1970’ler ve 80’lerin televizyon yıldızı Lee Majors hayatını kaybetti"
         }
       ],
       "publisher_domains": [
-        "halktv.com.tr",
-        "sozcu.com.tr"
+        "cumhuriyet.com.tr",
+        "tr.euronews.com"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -193,24 +144,93 @@
       "source_page_check": {
         "reachable": true,
         "http_status": 200,
-        "page_title": "Pascal Nouma hüngür hüngür ağladı: Çocuklarından duygulandıran sürpriz - Sözcü",
-        "og_title": "Pascal Nouma hüngür hüngür ağladı: Çocuklarından duygulandıran sürpriz - Sözcü Gazetesi",
-        "description": "Beşiktaş'ın unutulmaz futbolcularından Pascal Nouma, katıldığı programda hiç beklemediği bir sürprizle karşılaştı. Çocuklarından gelen görüntülü mesajları izleyen eski futbolcu, özellikle bir mesaj karşısında gözyaşlarına hakim olamadı. Nouma'nın o anları izleyenleri de duygulandırdı.",
+        "page_title": "1970’ler ve 80’lerin televizyon yıldızı Lee Majors hayatını kaybetti | Euronews Newsletter Events Loader Newsletter Events Loader Search",
+        "og_title": "1970’ler ve 80’lerin televizyon yıldızı Lee Majors hayatını kaybetti",
+        "description": "'Milyon Dolarlık Adam' ve 'Hızlı ve Gözüpek' dizileriyle dünya çapında tanınan Amerikalı aktör Lee Majors, 87 yaşında hayatını kaybetti. Majors, 1970’ler ve 80’lerin televizyon dünyasında iz bırakan isimlerden biri olarak hatırlanıyor.",
         "error": null
       },
       "independent_source_matches": [
         {
-          "source": "halktv.com.tr",
-          "source_domain": "halktv.com.tr",
-          "title": "Pascal Nouma dayanamadı hüngür hüngür ağladı",
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "title": "ABD'li oyuncu Lee Majors 87 yaşında hayatını kaybetti",
           "summary": "",
-          "url": "https://halktv.com.tr/magazin/pascal-nouma-dayanamadi-hungur-hungur-agladi-1064509h",
-          "match_score": 0.59,
+          "url": "https://www.cumhuriyet.com.tr/turkiye/abd-li-oyuncu-lee-majors-87-yasinda-hayatini-kaybetti-2564610",
+          "match_score": 0.46,
           "shared_keywords": [
-            "aglad",
-            "hungur",
-            "nouma",
-            "pascal"
+            "kaybetti",
+            "lee",
+            "majors"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        }
+      ],
+      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
+    },
+    {
+      "title": "\"Altı Milyon Dolarlık Adam\" dizisiyle tanınıyordu: ABD'li oyuncu Lee Majors hayatını kaybetti",
+      "normalized_title": "alti milyon dolarlik adam dizisiyle taniniyordu abd li oyuncu lee majors hayatini kaybetti",
+      "url": "https://www.birgun.net/haber/alti-milyon-dolarlik-adam-dizisiyle-taniniyordu-abd-li-oyuncu-lee-majors-hayatini-kaybetti-751961",
+      "source": "birgun.net",
+      "source_role": "publisher",
+      "source_domain": "birgun.net",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-15T02:22:55.715392+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "10haber.net",
+          "source_domain": "10haber.net",
+          "url": "https://10haber.net/kultur-sanat/6-milyon-dolarlik-adam-oldu-764236/",
+          "title": "» 6 Milyon Dolarlık Adam öldü"
+        },
+        {
+          "source": "birgun.net",
+          "source_domain": "birgun.net",
+          "url": "https://www.birgun.net/haber/alti-milyon-dolarlik-adam-dizisiyle-taniniyordu-abd-li-oyuncu-lee-majors-hayatini-kaybetti-751961",
+          "title": "\"Altı Milyon Dolarlık Adam\" dizisiyle tanınıyordu: ABD'li oyuncu Lee Majors hayatını kaybetti"
+        }
+      ],
+      "publisher_domains": [
+        "10haber.net",
+        "birgun.net"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher",
+      "source_page_check": {
+        "reachable": true,
+        "http_status": 200,
+        "page_title": "\"Altı Milyon Dolarlık Adam\" dizisiyle tanınıyordu: ABD'li oyuncu Lee Majors hayatını kaybetti | BirGün",
+        "og_title": "\"Altı Milyon Dolarlık Adam\" dizisiyle tanınıyordu: ABD'li oyuncu Lee Majors hayatını kaybetti",
+        "description": "Türkiye'de de TRT ekranlarında yayımlanan \"Altı Milyon Dolarlık Adam\" dizisiyle tanınan ABD'li oyuncu Lee Majors, 87 yaşında hayatını kaybetti.",
+        "error": null
+      },
+      "independent_source_matches": [
+        {
+          "source": "10haber.net",
+          "source_domain": "10haber.net",
+          "title": "» 6 Milyon Dolarlık Adam öldü",
+          "summary": "",
+          "url": "https://10haber.net/kultur-sanat/6-milyon-dolarlik-adam-oldu-764236/",
+          "match_score": 0.71,
+          "shared_keywords": [
+            "adam",
+            "dolarl",
+            "milyon"
           ],
           "match_basis": "title_and_context",
           "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
