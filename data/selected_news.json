@@ -1,103 +1,43 @@
 {
-  "generated_at": "2026-12-16T17:28:01.520649+00:00",
-  "candidate_count": 85,
-  "event_group_count": 47,
-  "multi_publisher_event_count": 8,
+  "generated_at": "2026-12-16T21:21:03.583058+00:00",
+  "candidate_count": 82,
+  "event_group_count": 51,
+  "multi_publisher_event_count": 9,
   "selection_count": 3,
   "target_count": 3,
   "note": "Trend score is a heuristic proxy based on distinct publisher coverage, discovery-feed repetition and recency; it is not a measured view/share count. Selected items still require verification and visual-rights review.",
   "items": [
     {
-      "title": "Kaşif Kozinoğlu son dakika || Kurtlar Vadisi Pusu'da oynayan Erdem Ergüney ve Adnan Erdoğan gözaltına alındı!",
-      "normalized_title": "kasif kozinoglu son dakika kurtlar vadisi pusu da oynayan erdem erguney ve adnan erdogan gozaltina alindi",
-      "url": "https://www.hurriyet.com.tr/gundem/kasif-kozinoglu-sorusturmasi-kurtlar-vadisi-pusu-dizisinde-oynayan-2-kisi-gozaltina-alindi-43415719",
+      "title": "Vasiyetini açıklayan Lale Belkıs yeğenleriyle miras yüzünden küstü",
+      "normalized_title": "vasiyetini aciklayan lale belkis yegenleriyle miras yuzunden kustu",
+      "url": "https://www.hurriyet.com.tr/kelebek/hayat/lale-belkistan-yegenleriyle-ilgili-miras-aciklamasi-43416257",
       "source": "hurriyet.com.tr",
       "source_role": "publisher",
       "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.096735+00:00",
+      "collected_at": "2026-12-16T21:20:26.843292+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "medyascope.tv",
-          "source_domain": "medyascope.tv",
-          "url": "https://medyascope.tv/2026/12/16/kurtlar-vadisinin-2-oyuncusu-gozaltinda-kasif-kozinoglu-sorusturmasi/",
-          "title": "Kaşif Kozinoğlu soruşturması: Kurtlar Vadisi’nin 2 oyuncusu gözaltına alındı"
-        },
-        {
           "source": "hurriyet.com.tr",
           "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/gundem/kasif-kozinoglu-sorusturmasi-kurtlar-vadisi-pusu-dizisinde-oynayan-2-kisi-gozaltina-alindi-43415719",
-          "title": "Kaşif Kozinoğlu son dakika || Kurtlar Vadisi Pusu'da oynayan Erdem Ergüney ve Adnan Erdoğan gözaltına alındı!"
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/lale-belkistan-yegenleriyle-ilgili-miras-aciklamasi-43416257",
+          "title": "Vasiyetini açıklayan Lale Belkıs yeğenleriyle miras yüzünden küstü"
         },
         {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/kurtlar-vadisi-nin-iki-oyuncusu-gozaltina-alindi-p390038",
-          "title": "Kurtlar Vadisi'nin iki oyuncusu gözaltına alındı"
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/lale-belkis-tan-miras-itirafi-3935224",
+          "title": "Lale Belkıs'tan miras itirafı"
         }
       ],
       "publisher_domains": [
-        "hurriyet.com.tr",
-        "medyascope.tv",
-        "sozcu.com.tr"
-      ],
-      "publisher_count": 3,
-      "direct_article_count": 3,
-      "event_member_count": 3,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 30.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Hülya Avşar’ın kızı Zehra Çilingiroğlu'nun ehliyetine el konuldu",
-      "normalized_title": "hulya avsar in kizi zehra cilingiroglu nun ehliyetine el konuldu",
-      "url": "https://t24.com.tr/magazin/hulya-avsarin-kizi-zehra-cilingiroglunun-ehliyetine-el-konuldu,1364600",
-      "source": "t24.com.tr",
-      "source_role": "publisher",
-      "source_domain": "t24.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.095201+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [
-        {
-          "source": "sozcu.com.tr",
-          "source_role": "publisher",
-          "source_domain": "sozcu.com.tr",
-          "title": "Hülya Avşar’ın kızı Zehra Çilingiroğlu’nun ehliyetine el konuldu",
-          "url": "https://www.sozcu.com.tr/hulya-avsar-in-kizi-zehra-cilingiroglu-nun-ehliyetine-el-konuldu-p390172",
-          "published_at": null
-        }
-      ],
-      "source_articles": [
-        {
-          "source": "t24.com.tr",
-          "source_domain": "t24.com.tr",
-          "url": "https://t24.com.tr/magazin/hulya-avsarin-kizi-zehra-cilingiroglunun-ehliyetine-el-konuldu,1364600",
-          "title": "Hülya Avşar’ın kızı Zehra Çilingiroğlu'nun ehliyetine el konuldu"
-        },
-        {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/hulya-avsar-in-kizi-zehra-cilingiroglu-nun-ehliyetine-el-konuldu-p390172",
-          "title": "Hülya Avşar’ın kızı Zehra Çilingiroğlu’nun ehliyetine el konuldu"
-        }
-      ],
-      "publisher_domains": [
-        "sozcu.com.tr",
-        "t24.com.tr"
+        "haberturk.com",
+        "hurriyet.com.tr"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -106,42 +46,86 @@
       "latest_published_at": null,
       "age_hours": 48.0,
       "popularity_score": 20.0,
-      "possible_syndication": true,
+      "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "88 yaşındaki Lale Belkıs’ın son hali şaşırttı! Güzellik sırrını açıkladı, vasiyeti gündem oldu",
-      "normalized_title": "88 yasindaki lale belkis in son hali sasirtti guzellik sirrini acikladi vasiyeti gundem oldu",
-      "url": "https://www.takvim.com.tr/galeri/magazin/88-yasindaki-lale-belkisin-son-hali-guzellik-sirri-ve-vasiyeti",
-      "source": "takvim.com.tr",
+      "title": "Ömür Gedik'in acı günü: Sosyal medya hesabından duyurdu",
+      "normalized_title": "omur gedik in aci gunu sosyal medya hesabindan duyurdu",
+      "url": "https://www.cumhuriyet.com.tr/yasam/omur-gedik-in-aci-gunu-sosyal-medya-hesabindan-duyurdu-2565538",
+      "source": "cumhuriyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "takvim.com.tr",
+      "source_domain": "cumhuriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.095508+00:00",
+      "collected_at": "2026-12-16T21:20:26.844747+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "takvim.com.tr",
-          "source_domain": "takvim.com.tr",
-          "url": "https://www.takvim.com.tr/galeri/magazin/88-yasindaki-lale-belkisin-son-hali-guzellik-sirri-ve-vasiyeti",
-          "title": "88 yaşındaki Lale Belkıs’ın son hali şaşırttı! Güzellik sırrını açıkladı, vasiyeti gündem oldu"
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/yasam/omur-gedik-in-aci-gunu-sosyal-medya-hesabindan-duyurdu-2565538",
+          "title": "Ömür Gedik'in acı günü: Sosyal medya hesabından duyurdu"
         },
         {
-          "source": "ahaber.com.tr",
-          "source_domain": "ahaber.com.tr",
-          "url": "https://www.ahaber.com.tr/galeri/magazin/88-yasindaki-lale-belkisin-genclik-sirri-ortaya-cikti",
-          "title": "Yeşilçam'ın yıldızı Lale Belkıs'ın son hali! Estetik ve güzellik açıklaması şaşırttı"
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/omur-gedik-in-aci-gunu-3935524",
+          "title": "Ömür Gedik'in acı günü"
         }
       ],
       "publisher_domains": [
-        "ahaber.com.tr",
-        "takvim.com.tr"
+        "cumhuriyet.com.tr",
+        "haberturk.com"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Tuzlu Kahve'de Gökhan'ı canlandıracak oyuncu belli oldu: Candan'ın eşini oynayacak",
+      "normalized_title": "tuzlu kahve de gokhan i canlandiracak oyuncu belli oldu candan in esini oynayacak",
+      "url": "https://www.sozcu.com.tr/tuzlu-kahve-de-gokhan-i-canlandiracak-oyuncu-belli-oldu-candan-in-esini-oynayacak-p390150",
+      "source": "sozcu.com.tr",
+      "source_role": "publisher",
+      "source_domain": "sozcu.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T21:20:26.845650+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "medyascope.tv",
+          "source_domain": "medyascope.tv",
+          "url": "https://medyascope.tv/2026/12/16/tuzlu-kahve-dizisinin-gokhani-belli-oldu/",
+          "title": "Tuzlu Kahve dizisinin Gökhan’ı belli oldu"
+        },
+        {
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/tuzlu-kahve-de-gokhan-i-canlandiracak-oyuncu-belli-oldu-candan-in-esini-oynayacak-p390150",
+          "title": "Tuzlu Kahve'de Gökhan'ı canlandıracak oyuncu belli oldu: Candan'ın eşini oynayacak"
+        }
+      ],
+      "publisher_domains": [
+        "medyascope.tv",
+        "sozcu.com.tr"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -158,184 +142,36 @@
   ],
   "event_groups_preview": [
     {
-      "title": "Kaşif Kozinoğlu son dakika || Kurtlar Vadisi Pusu'da oynayan Erdem Ergüney ve Adnan Erdoğan gözaltına alındı!",
-      "normalized_title": "kasif kozinoglu son dakika kurtlar vadisi pusu da oynayan erdem erguney ve adnan erdogan gozaltina alindi",
-      "url": "https://www.hurriyet.com.tr/gundem/kasif-kozinoglu-sorusturmasi-kurtlar-vadisi-pusu-dizisinde-oynayan-2-kisi-gozaltina-alindi-43415719",
+      "title": "Vasiyetini açıklayan Lale Belkıs yeğenleriyle miras yüzünden küstü",
+      "normalized_title": "vasiyetini aciklayan lale belkis yegenleriyle miras yuzunden kustu",
+      "url": "https://www.hurriyet.com.tr/kelebek/hayat/lale-belkistan-yegenleriyle-ilgili-miras-aciklamasi-43416257",
       "source": "hurriyet.com.tr",
       "source_role": "publisher",
       "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.096735+00:00",
+      "collected_at": "2026-12-16T21:20:26.843292+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
-        {
-          "source": "medyascope.tv",
-          "source_domain": "medyascope.tv",
-          "url": "https://medyascope.tv/2026/12/16/kurtlar-vadisinin-2-oyuncusu-gozaltinda-kasif-kozinoglu-sorusturmasi/",
-          "title": "Kaşif Kozinoğlu soruşturması: Kurtlar Vadisi’nin 2 oyuncusu gözaltına alındı"
-        },
         {
           "source": "hurriyet.com.tr",
           "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/gundem/kasif-kozinoglu-sorusturmasi-kurtlar-vadisi-pusu-dizisinde-oynayan-2-kisi-gozaltina-alindi-43415719",
-          "title": "Kaşif Kozinoğlu son dakika || Kurtlar Vadisi Pusu'da oynayan Erdem Ergüney ve Adnan Erdoğan gözaltına alındı!"
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/lale-belkistan-yegenleriyle-ilgili-miras-aciklamasi-43416257",
+          "title": "Vasiyetini açıklayan Lale Belkıs yeğenleriyle miras yüzünden küstü"
         },
         {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/kurtlar-vadisi-nin-iki-oyuncusu-gozaltina-alindi-p390038",
-          "title": "Kurtlar Vadisi'nin iki oyuncusu gözaltına alındı"
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/lale-belkis-tan-miras-itirafi-3935224",
+          "title": "Lale Belkıs'tan miras itirafı"
         }
       ],
       "publisher_domains": [
-        "hurriyet.com.tr",
-        "medyascope.tv",
-        "sozcu.com.tr"
-      ],
-      "publisher_count": 3,
-      "direct_article_count": 3,
-      "event_member_count": 3,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 30.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Hülya Avşar’ın kızı Zehra Çilingiroğlu'nun ehliyetine el konuldu",
-      "normalized_title": "hulya avsar in kizi zehra cilingiroglu nun ehliyetine el konuldu",
-      "url": "https://t24.com.tr/magazin/hulya-avsarin-kizi-zehra-cilingiroglunun-ehliyetine-el-konuldu,1364600",
-      "source": "t24.com.tr",
-      "source_role": "publisher",
-      "source_domain": "t24.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.095201+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [
-        {
-          "source": "sozcu.com.tr",
-          "source_role": "publisher",
-          "source_domain": "sozcu.com.tr",
-          "title": "Hülya Avşar’ın kızı Zehra Çilingiroğlu’nun ehliyetine el konuldu",
-          "url": "https://www.sozcu.com.tr/hulya-avsar-in-kizi-zehra-cilingiroglu-nun-ehliyetine-el-konuldu-p390172",
-          "published_at": null
-        }
-      ],
-      "source_articles": [
-        {
-          "source": "t24.com.tr",
-          "source_domain": "t24.com.tr",
-          "url": "https://t24.com.tr/magazin/hulya-avsarin-kizi-zehra-cilingiroglunun-ehliyetine-el-konuldu,1364600",
-          "title": "Hülya Avşar’ın kızı Zehra Çilingiroğlu'nun ehliyetine el konuldu"
-        },
-        {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/hulya-avsar-in-kizi-zehra-cilingiroglu-nun-ehliyetine-el-konuldu-p390172",
-          "title": "Hülya Avşar’ın kızı Zehra Çilingiroğlu’nun ehliyetine el konuldu"
-        }
-      ],
-      "publisher_domains": [
-        "sozcu.com.tr",
-        "t24.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": true,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "88 yaşındaki Lale Belkıs’ın son hali şaşırttı! Güzellik sırrını açıkladı, vasiyeti gündem oldu",
-      "normalized_title": "88 yasindaki lale belkis in son hali sasirtti guzellik sirrini acikladi vasiyeti gundem oldu",
-      "url": "https://www.takvim.com.tr/galeri/magazin/88-yasindaki-lale-belkisin-son-hali-guzellik-sirri-ve-vasiyeti",
-      "source": "takvim.com.tr",
-      "source_role": "publisher",
-      "source_domain": "takvim.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.095508+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "takvim.com.tr",
-          "source_domain": "takvim.com.tr",
-          "url": "https://www.takvim.com.tr/galeri/magazin/88-yasindaki-lale-belkisin-son-hali-guzellik-sirri-ve-vasiyeti",
-          "title": "88 yaşındaki Lale Belkıs’ın son hali şaşırttı! Güzellik sırrını açıkladı, vasiyeti gündem oldu"
-        },
-        {
-          "source": "ahaber.com.tr",
-          "source_domain": "ahaber.com.tr",
-          "url": "https://www.ahaber.com.tr/galeri/magazin/88-yasindaki-lale-belkisin-genclik-sirri-ortaya-cikti",
-          "title": "Yeşilçam'ın yıldızı Lale Belkıs'ın son hali! Estetik ve güzellik açıklaması şaşırttı"
-        }
-      ],
-      "publisher_domains": [
-        "ahaber.com.tr",
-        "takvim.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Ömür Gedik'in acı günü: Emekli öğretmen babası hayatını kaybetti",
-      "normalized_title": "omur gedik in aci gunu emekli ogretmen babasi hayatini kaybetti",
-      "url": "https://www.sozcu.com.tr/omur-gedik-in-aci-gunu-emekli-ogretmen-babasi-hayatini-kaybetti-p390176",
-      "source": "sozcu.com.tr",
-      "source_role": "publisher",
-      "source_domain": "sozcu.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.096880+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "kucuksaat.com",
-          "source_domain": "kucuksaat.com",
-          "url": "https://www.kucuksaat.com/menderes-samancilarin-aci-gunu-agabeyi-kadir-samancilar-hayatini-kaybetti-57361h.htm",
-          "title": "Menderes Samancılar’ın acı günü: Ağabeyi Kadir Samancılar hayatını kaybetti"
-        },
-        {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/omur-gedik-in-aci-gunu-emekli-ogretmen-babasi-hayatini-kaybetti-p390176",
-          "title": "Ömür Gedik'in acı günü: Emekli öğretmen babası hayatını kaybetti"
-        }
-      ],
-      "publisher_domains": [
-        "kucuksaat.com",
-        "sozcu.com.tr"
+        "haberturk.com",
+        "hurriyet.com.tr"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -359,7 +195,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.096016+00:00",
+      "collected_at": "2026-12-16T21:20:26.844026+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -403,7 +239,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.096843+00:00",
+      "collected_at": "2026-12-16T21:20:26.844747+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -415,15 +251,59 @@
           "title": "Ömür Gedik'in acı günü: Sosyal medya hesabından duyurdu"
         },
         {
-          "source": "nefes.com.tr",
-          "source_domain": "nefes.com.tr",
-          "url": "https://www.nefes.com.tr/omur-gedikin-aci-gunu-veda-sozleri-yurek-yakti-171561",
-          "title": "Ömür Gedik'in acı günü. Veda sözleri yürek yaktı"
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/omur-gedik-in-aci-gunu-3935524",
+          "title": "Ömür Gedik'in acı günü"
         }
       ],
       "publisher_domains": [
         "cumhuriyet.com.tr",
-        "nefes.com.tr"
+        "haberturk.com"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Ömür Gedik'in acı günü: Emekli öğretmen babası hayatını kaybetti",
+      "normalized_title": "omur gedik in aci gunu emekli ogretmen babasi hayatini kaybetti",
+      "url": "https://www.sozcu.com.tr/omur-gedik-in-aci-gunu-emekli-ogretmen-babasi-hayatini-kaybetti-p390176",
+      "source": "sozcu.com.tr",
+      "source_role": "publisher",
+      "source_domain": "sozcu.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T21:20:26.844817+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/omur-gedik-in-aci-gunu-emekli-ogretmen-babasi-hayatini-kaybetti-p390176",
+          "title": "Ömür Gedik'in acı günü: Emekli öğretmen babası hayatını kaybetti"
+        },
+        {
+          "source": "odatv.com",
+          "source_domain": "odatv.com",
+          "url": "https://www.odatv.com/guncel/omur-gedikin-aci-gunu-abdullah-timur-ulkuer-hayatini-kaybetti-120175671",
+          "title": "Ömür Gedik'in acı günü: Abdullah Timur Ülküer hayatını kaybetti"
+        }
+      ],
+      "publisher_domains": [
+        "odatv.com",
+        "sozcu.com.tr"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -447,7 +327,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.097081+00:00",
+      "collected_at": "2026-12-16T21:20:26.845198+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -491,7 +371,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.097192+00:00",
+      "collected_at": "2026-12-16T21:20:26.845650+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -526,35 +406,123 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Tuzlu Kahve Gökhan geldi mi? Tuzlu Kahve'nin Gökhan'ı kim olacak?",
-      "normalized_title": "tuzlu kahve gokhan geldi mi tuzlu kahve nin gokhan i kim olacak",
-      "url": "https://www.cumhuriyet.com.tr/tv-rehberi/tuzlu-kahve-gokhan-geldi-mi-tuzlu-kahve-nin-gokhan-i-kim-olacak-2565409",
-      "source": "cumhuriyet.com.tr",
+      "title": "Kaşif Kozinoğlu soruşturması: Kurtlar Vadisi’nin 2 oyuncusu gözaltına alındı",
+      "normalized_title": "kasif kozinoglu sorusturmasi kurtlar vadisi nin 2 oyuncusu gozaltina alindi",
+      "url": "https://medyascope.tv/2026/12/16/kurtlar-vadisinin-2-oyuncusu-gozaltinda-kasif-kozinoglu-sorusturmasi/",
+      "source": "medyascope.tv",
       "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
+      "source_domain": "medyascope.tv",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.097229+00:00",
+      "collected_at": "2026-12-16T21:20:26.846155+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/tv-rehberi/tuzlu-kahve-gokhan-geldi-mi-tuzlu-kahve-nin-gokhan-i-kim-olacak-2565409",
-          "title": "Tuzlu Kahve Gökhan geldi mi? Tuzlu Kahve'nin Gökhan'ı kim olacak?"
+          "source": "medyascope.tv",
+          "source_domain": "medyascope.tv",
+          "url": "https://medyascope.tv/2026/12/16/kurtlar-vadisinin-2-oyuncusu-gozaltinda-kasif-kozinoglu-sorusturmasi/",
+          "title": "Kaşif Kozinoğlu soruşturması: Kurtlar Vadisi’nin 2 oyuncusu gözaltına alındı"
+        },
+        {
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/kurtlar-vadisi-nin-iki-oyuncusu-gozaltina-alindi-p390038",
+          "title": "Kurtlar Vadisi'nin iki oyuncusu gözaltına alındı"
+        }
+      ],
+      "publisher_domains": [
+        "medyascope.tv",
+        "sozcu.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Serpil Gül: Susuz Yaz ismi çok değerli",
+      "normalized_title": "serpil gul susuz yaz ismi cok degerli",
+      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/serpil-gul-susuz-yaz-ismi-cok-degerli-43414450",
+      "source": "hurriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "hurriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T21:20:26.846744+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/serpil-gul-susuz-yaz-ismi-cok-degerli-43414450",
+          "title": "Serpil Gül: Susuz Yaz ismi çok değerli"
+        },
+        {
+          "source": "dha.com.tr",
+          "source_domain": "dha.com.tr",
+          "url": "https://www.dha.com.tr/kultur-sanat/susuz-yaz-ismi-cok-degerli-video-3001272",
+          "title": "‘Susuz Yaz ismi çok değerli’"
+        }
+      ],
+      "publisher_domains": [
+        "dha.com.tr",
+        "hurriyet.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Ayça Ayşin Turan'ın siyah elbisesi dikkat çekti! Davet tarzına beğeni yağdı",
+      "normalized_title": "ayca aysin turan in siyah elbisesi dikkat cekti davet tarzina begeni yagdi",
+      "url": "https://www.cnnturk.com/magazin/galeri/ayca-aysin-turanin-siyah-elbisesi-dikkat-cekti-davet-tarzina-begeni-yagdi-3505122",
+      "source": "cnnturk.com",
+      "source_role": "publisher",
+      "source_domain": "cnnturk.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T21:20:26.847124+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cnnturk.com",
+          "source_domain": "cnnturk.com",
+          "url": "https://www.cnnturk.com/magazin/galeri/ayca-aysin-turanin-siyah-elbisesi-dikkat-cekti-davet-tarzina-begeni-yagdi-3505122",
+          "title": "Ayça Ayşin Turan'ın siyah elbisesi dikkat çekti! Davet tarzına beğeni yağdı"
         },
         {
           "source": "milliyet.com.tr",
           "source_domain": "milliyet.com.tr",
-          "url": "https://www.milliyet.com.tr/bilgi-rehberi/tuzlu-kahve-gokhan-kim-tuzlu-kahve-gokhan-geldi-mi-tuzlu-kahvenin-gokhani-kim-olacak-7722193",
-          "title": "TUZLU KAHVE GÖKHAN KİM? Tuzlu Kahve Gökhan geldi mi? Tuzlu Kahve'nin Gökhan'ı kim olacak?"
+          "url": "https://www.milliyet.com.tr/magazin/ayca-aysin-turanin-siyah-tarzi-bakan-bir-daha-bakti-7718829",
+          "title": "Ayça Ayşin Turan'ın siyah tarzı! Bakan bir daha baktı"
         }
       ],
       "publisher_domains": [
-        "cumhuriyet.com.tr",
+        "cnnturk.com",
         "milliyet.com.tr"
       ],
       "publisher_count": 2,
@@ -570,16 +538,16 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Sedef Avcı’nın InStyle 20 gecesindeki görünümünü yeniden yaratın",
-      "normalized_title": "sedef avci nin instyle 20 gecesindeki gorunumunu yeniden yaratin",
-      "url": "https://www.instyle.com.tr/moda/sedef-avcinin-instyle-20-gecesindeki-gorunumunu-yeniden-yaratin/",
+      "title": "Ayça Ayşin Turan’ın InStyle 20 gecesindeki görünümünü yeniden yaratın",
+      "normalized_title": "ayca aysin turan in instyle 20 gecesindeki gorunumunu yeniden yaratin",
+      "url": "https://www.instyle.com.tr/moda/ayca-aysin-turanin-instyle-20-gecesindeki-gorunumunu-yeniden-yaratin/",
       "source": "instyle.com.tr",
       "source_role": "publisher",
       "source_domain": "instyle.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.096648+00:00",
+      "collected_at": "2026-12-16T21:20:26.847050+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -587,17 +555,17 @@
         {
           "source": "instyle.com.tr",
           "source_domain": "instyle.com.tr",
-          "url": "https://www.instyle.com.tr/moda/hafsanur-sancaktutanin-instyle-20-gecesindeki-gorunumunu-yeniden-yaratin/",
-          "title": "Hafsanur Sancaktutan’ın InStyle 20 gecesindeki görünümünü yeniden yaratın"
+          "url": "https://www.instyle.com.tr/moda/ayca-aysin-turanin-instyle-20-gecesindeki-gorunumunu-yeniden-yaratin/",
+          "title": "Ayça Ayşin Turan’ın InStyle 20 gecesindeki görünümünü yeniden yaratın"
         }
       ],
       "publisher_domains": [
         "instyle.com.tr"
       ],
       "publisher_count": 1,
-      "direct_article_count": 4,
+      "direct_article_count": 1,
       "event_member_count": 5,
-      "discovery_item_count": 1,
+      "discovery_item_count": 4,
       "latest_published_at": null,
       "age_hours": 48.0,
       "popularity_score": 12.0,
@@ -607,29 +575,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Zehra Çilingiroğlu trafik çevirmesine takıldı! Ehliyeti gitti",
-      "normalized_title": "zehra cilingiroglu trafik cevirmesine takildi ehliyeti gitti",
-      "url": "https://www.haberler.com/magazin/zehra-cilingiroglu-trafik-cevirmesine-takildi-20531912-haberi/",
-      "source": "haberler.com",
+      "title": "Hülya Avşar’ın kızı Zehra Çilingiroğlu'nun ehliyetine el konuldu",
+      "normalized_title": "hulya avsar in kizi zehra cilingiroglu nun ehliyetine el konuldu",
+      "url": "https://t24.com.tr/magazin/hulya-avsarin-kizi-zehra-cilingiroglunun-ehliyetine-el-konuldu,1364600",
+      "source": "t24.com.tr",
       "source_role": "publisher",
-      "source_domain": "haberler.com",
+      "source_domain": "t24.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.095324+00:00",
+      "collected_at": "2026-12-16T21:20:26.842732+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "haberler.com",
-          "source_domain": "haberler.com",
-          "url": "https://www.haberler.com/magazin/zehra-cilingiroglu-trafik-cevirmesine-takildi-20531912-haberi/",
-          "title": "Zehra Çilingiroğlu trafik çevirmesine takıldı! Ehliyeti gitti"
+          "source": "t24.com.tr",
+          "source_domain": "t24.com.tr",
+          "url": "https://t24.com.tr/magazin/hulya-avsarin-kizi-zehra-cilingiroglunun-ehliyetine-el-konuldu,1364600",
+          "title": "Hülya Avşar’ın kızı Zehra Çilingiroğlu'nun ehliyetine el konuldu"
         }
       ],
       "publisher_domains": [
-        "haberler.com"
+        "t24.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -644,29 +612,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Hülya Avşar'ın kızına polis şoku: İşlem başlatıldı",
-      "normalized_title": "hulya avsar in kizina polis soku islem baslatildi",
-      "url": "https://halktv.com.tr/magazin/hulya-avsarin-kizina-polis-soku-islem-baslatildi-1064941h",
-      "source": "halktv.com.tr",
+      "title": "Ödül töreninde ünlü oyunculara saygısızlık!",
+      "normalized_title": "odul toreninde unlu oyunculara saygisizlik",
+      "url": "https://m.youtube.com/shorts/KQWH7HIS-mI",
+      "source": "m.youtube.com",
       "source_role": "publisher",
-      "source_domain": "halktv.com.tr",
+      "source_domain": "m.youtube.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.095365+00:00",
+      "collected_at": "2026-12-16T21:20:26.842831+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "halktv.com.tr",
-          "source_domain": "halktv.com.tr",
-          "url": "https://halktv.com.tr/magazin/hulya-avsarin-kizina-polis-soku-islem-baslatildi-1064941h",
-          "title": "Hülya Avşar'ın kızına polis şoku: İşlem başlatıldı"
+          "source": "m.youtube.com",
+          "source_domain": "m.youtube.com",
+          "url": "https://m.youtube.com/shorts/KQWH7HIS-mI",
+          "title": "Ödül töreninde ünlü oyunculara saygısızlık!"
         }
       ],
       "publisher_domains": [
-        "halktv.com.tr"
+        "m.youtube.com"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -681,16 +649,16 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Vasiyetini açıklayan Lale Belkıs yeğenleriyle miras yüzünden küstü",
-      "normalized_title": "vasiyetini aciklayan lale belkis yegenleriyle miras yuzunden kustu",
-      "url": "https://www.hurriyet.com.tr/kelebek/hayat/lale-belkistan-yegenleriyle-ilgili-miras-aciklamasi-43416257",
+      "title": "Genç bir oyuncuya bu yapılır mı? | Orkun Ün Köşe Yazısı",
+      "normalized_title": "genc bir oyuncuya bu yapilir mi orkun un kose yazisi",
+      "url": "https://www.hurriyet.com.tr/yazarlar/orkun-un/genc-bir-oyuncuya-bu-yapilir-mi-43415469",
       "source": "hurriyet.com.tr",
       "source_role": "publisher",
       "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.095409+00:00",
+      "collected_at": "2026-12-16T21:20:26.842915+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -698,8 +666,8 @@
         {
           "source": "hurriyet.com.tr",
           "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/lale-belkistan-yegenleriyle-ilgili-miras-aciklamasi-43416257",
-          "title": "Vasiyetini açıklayan Lale Belkıs yeğenleriyle miras yüzünden küstü"
+          "url": "https://www.hurriyet.com.tr/yazarlar/orkun-un/genc-bir-oyuncuya-bu-yapilir-mi-43415469",
+          "title": "Genç bir oyuncuya bu yapılır mı? | Orkun Ün Köşe Yazısı"
         }
       ],
       "publisher_domains": [
@@ -718,29 +686,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Yeşilçam yıldızı miras yüzünden kriz yaşıyor! Vasiyetini açıkladı...",
-      "normalized_title": "yesilcam yildizi miras yuzunden kriz yasiyor vasiyetini acikladi",
-      "url": "https://www.yeniasir.com.tr/magazin/2026/12/16/yesilcam-yildizi-miras-yuzunden-kriz-yasiyor-vasiyetini-acikladi",
-      "source": "yeniasir.com.tr",
+      "title": "Sunucu Ümit Erdim'den Daha 17 oyuncuları Helin Elveren ve Ata Yaşat'a ilişkin açıklama: Basit bir iki şaka biraz ayağıma dolandı ama önemsemedim",
+      "normalized_title": "sunucu umit erdim den daha 17 oyunculari helin elveren ve ata yasat a iliskin aciklama basit bir iki saka biraz ayagima dolandi ama onemsemedim",
+      "url": "https://t24.com.tr/magazin/esprileri-tepki-cekmisti-sunucu-umit-erdimden-daha-17-oyunculari-helin-elveren-ve-ata-yasata-iliskin-aciklama-kardeslerim-zaten,1364610",
+      "source": "t24.com.tr",
       "source_role": "publisher",
-      "source_domain": "yeniasir.com.tr",
+      "source_domain": "t24.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.095453+00:00",
+      "collected_at": "2026-12-16T21:20:26.843031+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "yeniasir.com.tr",
-          "source_domain": "yeniasir.com.tr",
-          "url": "https://www.yeniasir.com.tr/magazin/2026/12/16/yesilcam-yildizi-miras-yuzunden-kriz-yasiyor-vasiyetini-acikladi",
-          "title": "Yeşilçam yıldızı miras yüzünden kriz yaşıyor! Vasiyetini açıkladı..."
+          "source": "t24.com.tr",
+          "source_domain": "t24.com.tr",
+          "url": "https://t24.com.tr/magazin/esprileri-tepki-cekmisti-sunucu-umit-erdimden-daha-17-oyunculari-helin-elveren-ve-ata-yasata-iliskin-aciklama-kardeslerim-zaten,1364610",
+          "title": "Sunucu Ümit Erdim'den Daha 17 oyuncuları Helin Elveren ve Ata Yaşat'a ilişkin açıklama: Basit bir iki şaka biraz ayağıma dolandı ama önemsemedim"
         }
       ],
       "publisher_domains": [
-        "yeniasir.com.tr"
+        "t24.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -755,103 +723,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Oyuncu Serra Pirinç'in ayağı kırıldı",
-      "normalized_title": "oyuncu serra pirinc in ayagi kirildi",
-      "url": "https://www.haberturk.com/magazin/serra-pirinc-in-ayak-bilegi-kirildi-3934936",
-      "source": "haberturk.com",
+      "title": "Ödül töreni skandala dönüştü! İrem Derici'den 'Daha 17' oyuncuları Helin Elveren ve Ata Yaşat'a övgü dolu sözler",
+      "normalized_title": "odul toreni skandala donustu irem derici den daha 17 oyunculari helin elveren ve ata yasat a ovgu dolu sozler",
+      "url": "https://www.milliyet.com.tr/magazin/odul-toreni-skandala-donustu-irem-dericiden-daha-17-oyunculari-helin-elveren-ve-ata-yasata-ovgu-dolu-sozler-7722486",
+      "source": "milliyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "haberturk.com",
+      "source_domain": "milliyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.095591+00:00",
+      "collected_at": "2026-12-16T21:20:26.843131+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/serra-pirinc-in-ayak-bilegi-kirildi-3934936",
-          "title": "Oyuncu Serra Pirinç'in ayağı kırıldı"
+          "source": "milliyet.com.tr",
+          "source_domain": "milliyet.com.tr",
+          "url": "https://www.milliyet.com.tr/magazin/odul-toreni-skandala-donustu-irem-dericiden-daha-17-oyunculari-helin-elveren-ve-ata-yasata-ovgu-dolu-sozler-7722486",
+          "title": "Ödül töreni skandala dönüştü! İrem Derici'den 'Daha 17' oyuncuları Helin Elveren ve Ata Yaşat'a övgü dolu sözler"
         }
       ],
       "publisher_domains": [
-        "haberturk.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "TALİHSİZ KAZA! Ayak bileğini kıran Serra Pirinç, sağlık durumunu açıkladı",
-      "normalized_title": "talihsiz kaza ayak bilegini kiran serra pirinc saglik durumunu acikladi",
-      "url": "https://www.cnnturk.com/magazin/galeri/talihsiz-kaza-ayak-bilegini-kiran-serra-pirinc-saglik-durumunu-acikladi-3508114",
-      "source": "cnnturk.com",
-      "source_role": "publisher",
-      "source_domain": "cnnturk.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.095641+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "cnnturk.com",
-          "source_domain": "cnnturk.com",
-          "url": "https://www.cnnturk.com/magazin/galeri/talihsiz-kaza-ayak-bilegini-kiran-serra-pirinc-saglik-durumunu-acikladi-3508114",
-          "title": "TALİHSİZ KAZA! Ayak bileğini kıran Serra Pirinç, sağlık durumunu açıkladı"
-        }
-      ],
-      "publisher_domains": [
-        "cnnturk.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Serra Pirinç kimdir? Serra Pirinç kaç yaşında, nereli, boyu kaç, hangi dizi ve filmlerde oynadı ve son durumu nasıl?",
-      "normalized_title": "serra pirinc kimdir serra pirinc kac yasinda nereli boyu kac hangi dizi ve filmlerde oynadi ve son durumu nasil",
-      "url": "https://www.ilerigazetesi.com.tr/serra-pirinc-kimdir-serra-pirinc-kac-yasinda-nereli-boyu-kac-hangi-dizi-ve-filmlerde-oynadi-ve-son-durumu-nasil",
-      "source": "ilerigazetesi.com.tr",
-      "source_role": "publisher",
-      "source_domain": "ilerigazetesi.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.095695+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "ilerigazetesi.com.tr",
-          "source_domain": "ilerigazetesi.com.tr",
-          "url": "https://www.ilerigazetesi.com.tr/serra-pirinc-kimdir-serra-pirinc-kac-yasinda-nereli-boyu-kac-hangi-dizi-ve-filmlerde-oynadi-ve-son-durumu-nasil",
-          "title": "Serra Pirinç kimdir? Serra Pirinç kaç yaşında, nereli, boyu kaç, hangi dizi ve filmlerde oynadı ve son durumu nasıl?"
-        }
-      ],
-      "publisher_domains": [
-        "ilerigazetesi.com.tr"
+        "milliyet.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -875,7 +769,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.095733+00:00",
+      "collected_at": "2026-12-16T21:20:26.843211+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -903,6 +797,117 @@
       "coverage_label": "single_publisher"
     },
     {
+      "title": "Yeşilçam yıldızı miras yüzünden kriz yaşıyor! Vasiyetini açıkladı...",
+      "normalized_title": "yesilcam yildizi miras yuzunden kriz yasiyor vasiyetini acikladi",
+      "url": "https://www.yeniasir.com.tr/magazin/2026/12/16/yesilcam-yildizi-miras-yuzunden-kriz-yasiyor-vasiyetini-acikladi",
+      "source": "yeniasir.com.tr",
+      "source_role": "publisher",
+      "source_domain": "yeniasir.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T21:20:26.843369+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "yeniasir.com.tr",
+          "source_domain": "yeniasir.com.tr",
+          "url": "https://www.yeniasir.com.tr/magazin/2026/12/16/yesilcam-yildizi-miras-yuzunden-kriz-yasiyor-vasiyetini-acikladi",
+          "title": "Yeşilçam yıldızı miras yüzünden kriz yaşıyor! Vasiyetini açıkladı..."
+        }
+      ],
+      "publisher_domains": [
+        "yeniasir.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "88 yaşındaki Lale Belkıs’ın son hali şaşırttı! Güzellik sırrını açıkladı, vasiyeti gündem oldu",
+      "normalized_title": "88 yasindaki lale belkis in son hali sasirtti guzellik sirrini acikladi vasiyeti gundem oldu",
+      "url": "https://www.takvim.com.tr/galeri/magazin/88-yasindaki-lale-belkisin-son-hali-guzellik-sirri-ve-vasiyeti",
+      "source": "takvim.com.tr",
+      "source_role": "publisher",
+      "source_domain": "takvim.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T21:20:26.843456+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "takvim.com.tr",
+          "source_domain": "takvim.com.tr",
+          "url": "https://www.takvim.com.tr/galeri/magazin/88-yasindaki-lale-belkisin-son-hali-guzellik-sirri-ve-vasiyeti",
+          "title": "88 yaşındaki Lale Belkıs’ın son hali şaşırttı! Güzellik sırrını açıkladı, vasiyeti gündem oldu"
+        }
+      ],
+      "publisher_domains": [
+        "takvim.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Menderes Samancılar'ın acı günü",
+      "normalized_title": "menderes samancilar in aci gunu",
+      "url": "https://www.cumhuriyet.com.tr/yasam/menderes-samancilar-in-aci-gunu-2565113",
+      "source": "cumhuriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "cumhuriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T21:20:26.843595+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/yasam/menderes-samancilar-in-aci-gunu-2565113",
+          "title": "Menderes Samancılar'ın acı günü"
+        }
+      ],
+      "publisher_domains": [
+        "cumhuriyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
       "title": "Mick Jagger ve Bruce Springsteen’den sürpriz düet",
       "normalized_title": "mick jagger ve bruce springsteen den surpriz duet",
       "url": "https://www.cumhuriyet.com.tr/kultur-sanat/mick-jagger-ve-bruce-springsteen-den-surpriz-duet-2565417",
@@ -912,7 +917,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.095768+00:00",
+      "collected_at": "2026-12-16T21:20:26.843658+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -949,7 +954,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.095815+00:00",
+      "collected_at": "2026-12-16T21:20:26.843739+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -986,7 +991,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.095886+00:00",
+      "collected_at": "2026-12-16T21:20:26.843791+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1023,7 +1028,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.095972+00:00",
+      "collected_at": "2026-12-16T21:20:26.843947+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1051,154 +1056,6 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Serpil Gül: Susuz Yaz ismi çok değerli",
-      "normalized_title": "serpil gul susuz yaz ismi cok degerli",
-      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/serpil-gul-susuz-yaz-ismi-cok-degerli-43414450",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.096048+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/serpil-gul-susuz-yaz-ismi-cok-degerli-43414450",
-          "title": "Serpil Gül: Susuz Yaz ismi çok değerli"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Susuz Yaz'da nefesler tutuldu... Osman yıllar sonra döndü!",
-      "normalized_title": "susuz yaz da nefesler tutuldu osman yillar sonra dondu",
-      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/susuz-yazda-buyuk-sok-osman-yillar-sonra-dondu-43415573",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.096084+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/susuz-yazda-buyuk-sok-osman-yillar-sonra-dondu-43415573",
-          "title": "Susuz Yaz'da nefesler tutuldu... Osman yıllar sonra döndü!"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Susuz Yaz'dan üstatlara selam! Çarlak Köyü'ne 'Bahar' geliyor",
-      "normalized_title": "susuz yaz dan ustatlara selam carlak koyu ne bahar geliyor",
-      "url": "https://www.milliyet.com.tr/magazin/susuz-yazdan-ustatlara-selam-carlak-koyune-bahar-geliyor-7722962",
-      "source": "milliyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "milliyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.096120+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "milliyet.com.tr",
-          "source_domain": "milliyet.com.tr",
-          "url": "https://www.milliyet.com.tr/magazin/susuz-yazdan-ustatlara-selam-carlak-koyune-bahar-geliyor-7722962",
-          "title": "Susuz Yaz'dan üstatlara selam! Çarlak Köyü'ne 'Bahar' geliyor"
-        }
-      ],
-      "publisher_domains": [
-        "milliyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Susuz Yaz dizisinin yeni bölümü ne zaman yayımlanacak? Susuz Yaz dizisinin konusu ne, oyuncuları kim?",
-      "normalized_title": "susuz yaz dizisinin yeni bolumu ne zaman yayimlanacak susuz yaz dizisinin konusu ne oyunculari kim",
-      "url": "https://www.cumhuriyet.com.tr/tv-rehberi/susuz-yaz-dizisinin-yeni-bolumu-ne-zaman-yayimlanacak-susuz-yaz-dizisinin-konusu-ne-oyunculari-kim-2565057",
-      "source": "cumhuriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.096166+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/tv-rehberi/susuz-yaz-dizisinin-yeni-bolumu-ne-zaman-yayimlanacak-susuz-yaz-dizisinin-konusu-ne-oyunculari-kim-2565057",
-          "title": "Susuz Yaz dizisinin yeni bölümü ne zaman yayımlanacak? Susuz Yaz dizisinin konusu ne, oyuncuları kim?"
-        }
-      ],
-      "publisher_domains": [
-        "cumhuriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
       "title": "Ali Ağaoğlu 6. kez baba oldu",
       "normalized_title": "ali agaoglu 6 kez baba oldu",
       "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ali-agaoglu-6-kez-baba-oldu-43413761",
@@ -1208,7 +1065,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.096196+00:00",
+      "collected_at": "2026-12-16T21:20:26.844083+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1245,7 +1102,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.096234+00:00",
+      "collected_at": "2026-12-16T21:20:26.844152+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1282,7 +1139,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.096271+00:00",
+      "collected_at": "2026-12-16T21:20:26.844224+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1319,7 +1176,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T17:27:26.096315+00:00",
+      "collected_at": "2026-12-16T21:20:26.844307+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1333,6 +1190,117 @@
       ],
       "publisher_domains": [
         "haberler.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Hailey Bieber ve Kendall Jenner Onayladı: Gösterişli Kolların Tam Zamanı",
+      "normalized_title": "hailey bieber ve kendall jenner onayladi gosterisli kollarin tam zamani",
+      "url": "https://vogue.com.tr/unlu-stili/hailey-bieber-ve-kendall-jenner-onayladi-gosterisli-kollarin-tam-zamani",
+      "source": "vogue.com.tr",
+      "source_role": "publisher",
+      "source_domain": "vogue.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T21:20:26.844380+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "vogue.com.tr",
+          "source_domain": "vogue.com.tr",
+          "url": "https://vogue.com.tr/unlu-stili/hailey-bieber-ve-kendall-jenner-onayladi-gosterisli-kollarin-tam-zamani",
+          "title": "Hailey Bieber ve Kendall Jenner Onayladı: Gösterişli Kolların Tam Zamanı"
+        }
+      ],
+      "publisher_domains": [
+        "vogue.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Ekin Türkmen: Bizden indirim istemek sektörü kurtarmaz",
+      "normalized_title": "ekin turkmen bizden indirim istemek sektoru kurtarmaz",
+      "url": "https://www.hurriyet.com.tr/kelebek/hayat/ekin-turkmen-bizden-indirim-istemek-sektoru-kurtarmaz-43415528",
+      "source": "hurriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "hurriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T21:20:26.844443+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/ekin-turkmen-bizden-indirim-istemek-sektoru-kurtarmaz-43415528",
+          "title": "Ekin Türkmen: Bizden indirim istemek sektörü kurtarmaz"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Dizi sektörünün acımasız yönü: Poğaçayla kahvaltı",
+      "normalized_title": "dizi sektorunun acimasiz yonu pogacayla kahvalti",
+      "url": "https://notbir.com.tr/aktuel/dizi-sektorunun-acimasiz-yonu-pogacayla-kahvalti",
+      "source": "notbir.com.tr",
+      "source_role": "publisher",
+      "source_domain": "notbir.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T21:20:26.844522+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "notbir.com.tr",
+          "source_domain": "notbir.com.tr",
+          "url": "https://notbir.com.tr/aktuel/dizi-sektorunun-acimasiz-yonu-pogacayla-kahvalti",
+          "title": "Dizi sektörünün acımasız yönü: Poğaçayla kahvaltı"
+        }
+      ],
+      "publisher_domains": [
+        "notbir.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
