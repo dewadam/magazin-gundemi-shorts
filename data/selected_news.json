@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T21:21:23.142283+00:00",
-  "candidate_count": 48,
-  "event_group_count": 40,
-  "multi_publisher_event_count": 7,
+  "generated_at": "2026-12-16T02:30:45.493927+00:00",
+  "candidate_count": 35,
+  "event_group_count": 31,
+  "multi_publisher_event_count": 4,
   "selection_count": 3,
   "target_count": 3,
   "note": "Trend score is a heuristic proxy based on distinct publisher coverage, discovery-feed repetition and recency; it is not a measured view/share count. Selected items still require verification and visual-rights review.",
@@ -17,7 +17,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.052730+00:00",
+      "collected_at": "2026-12-16T02:30:24.230183+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -52,139 +52,81 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "'Thriller' ceketine rekor fiyat: Michael Jackson’ın 1983’te yayımlanan “Thriller” klibinde giydiği kırmızı ve siyah deri ceket, Julien’s Auctions’ın 7 Aralık’ta Abu Dabi’de düzenlediği müzayedede komisyon dahil 13 milyon 330 bin dolara satıldı",
-      "normalized_title": "thriller ceketine rekor fiyat michael jackson in 1983 te yayimlanan thriller klibinde giydigi kirmizi ve siyah deri ceket julien s auctions in 7 aralik ta abu dabi de duzenledigi muzayedede komisyon dahil 13 milyon 330 bin dolara satildi",
-      "url": "https://aposto.com/s/6b2009c25fc5aa00071f4b81",
-      "source": "aposto.com",
+      "title": "Zeytin Dalı’nda Müge İplikçi’nin yeni konuğu Yekta Kopan",
+      "normalized_title": "zeytin dali nda muge iplikci nin yeni konugu yekta kopan",
+      "url": "https://www.edebiyathaber.net/zeytin-dalinda-muge-iplikcinin-yeni-konugu-yekta-kopan-2/",
+      "source": "edebiyathaber.net",
       "source_role": "publisher",
-      "source_domain": "aposto.com",
+      "source_domain": "edebiyathaber.net",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.055595+00:00",
+      "collected_at": "2026-12-16T02:30:24.229731+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "medyascope.tv",
-          "source_domain": "medyascope.tv",
-          "url": "https://medyascope.tv/2026/12/09/michael-jacksonin-thriller-ceketi-133-milyon-dolara-satildi/",
-          "title": "Michael Jackson’ın “Thriller” ceketi 13,3 milyon dolara satıldı"
-        },
-        {
-          "source": "aposto.com",
-          "source_domain": "aposto.com",
-          "url": "https://aposto.com/s/6b2009c25fc5aa00071f4b81",
-          "title": "'Thriller' ceketine rekor fiyat: Michael Jackson’ın 1983’te yayımlanan “Thriller” klibinde giydiği kırmızı ve siyah deri ceket, Julien’s Auctions’ın 7 Aralık’ta Abu Dabi’de düzenlediği müzayedede komisyon dahil 13 milyon 330 bin dolara satıldı"
+          "source": "edebiyathaber.net",
+          "source_domain": "edebiyathaber.net",
+          "url": "https://www.edebiyathaber.net/zeytin-dalinda-muge-iplikcinin-yeni-konugu-yekta-kopan-2/",
+          "title": "Zeytin Dalı’nda Müge İplikçi’nin yeni konuğu Yekta Kopan"
         }
       ],
       "publisher_domains": [
-        "aposto.com",
-        "medyascope.tv"
+        "edebiyathaber.net"
       ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
       "discovery_item_count": 0,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 20.0,
+      "popularity_score": 10.0,
       "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
-      "coverage_label": "multi_publisher"
+      "coverage_label": "single_publisher"
     },
     {
-      "title": "Lee Majors 87 yaşında hayatını kaybetti: 'L'Homme qui valait trois milliards'ın yıldızıydı",
-      "normalized_title": "lee majors 87 yasinda hayatini kaybetti l homme qui valait trois milliards in yildiziydi",
-      "url": "https://tr.euronews.com/2026/12/14/lee-majors-87-yasinda-hayatini-kaybetti-lhomme-qui-valait-trois-milliardsin-yildiziydi",
-      "source": "tr.euronews.com",
+      "title": "Menderes Samancılar'ın acı günü",
+      "normalized_title": "menderes samancilar in aci gunu",
+      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/menderes-samancilarin-aci-gunu-43414856",
+      "source": "hurriyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "tr.euronews.com",
+      "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.055747+00:00",
+      "collected_at": "2026-12-16T02:30:24.229824+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/turkiye/abd-li-oyuncu-lee-majors-87-yasinda-hayatini-kaybetti-2564610",
-          "title": "ABD'li oyuncu Lee Majors 87 yaşında hayatını kaybetti"
-        },
-        {
-          "source": "tr.euronews.com",
-          "source_domain": "tr.euronews.com",
-          "url": "https://tr.euronews.com/2026/12/14/lee-majors-87-yasinda-hayatini-kaybetti-lhomme-qui-valait-trois-milliardsin-yildiziydi",
-          "title": "Lee Majors 87 yaşında hayatını kaybetti: 'L'Homme qui valait trois milliards'ın yıldızıydı"
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/menderes-samancilarin-aci-gunu-43414856",
+          "title": "Menderes Samancılar'ın acı günü"
         }
       ],
       "publisher_domains": [
-        "cumhuriyet.com.tr",
-        "tr.euronews.com"
+        "hurriyet.com.tr"
       ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
       "discovery_item_count": 0,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 20.0,
+      "popularity_score": 10.0,
       "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
-      "coverage_label": "multi_publisher"
+      "coverage_label": "single_publisher"
     }
   ],
   "event_groups_preview": [
-    {
-      "title": "Teoman'dan aşk itirafı: O defteri kapattım!",
-      "normalized_title": "teoman dan ask itirafi o defteri kapattim",
-      "url": "https://www.yasemin.com/magazin/haber/3066755-teomandan-ask-itirafi-o-defteri-kapattim",
-      "source": "yasemin.com",
-      "source_role": "publisher",
-      "source_domain": "yasemin.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.052730+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/teoman-ask-defterini-kapattim-43414453",
-          "title": "Teoman: Aşk defterini kapattım"
-        },
-        {
-          "source": "yasemin.com",
-          "source_domain": "yasemin.com",
-          "url": "https://www.yasemin.com/magazin/haber/3066755-teomandan-ask-itirafi-o-defteri-kapattim",
-          "title": "Teoman'dan aşk itirafı: O defteri kapattım!"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr",
-        "yasemin.com"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
     {
       "title": "72 yaşındaki Ali Ağaoğlu 6. kez baba oldu: Bebeğe verilen isim dikkat çekti",
       "normalized_title": "72 yasindaki ali agaoglu 6 kez baba oldu bebege verilen isim dikkat cekti",
@@ -195,7 +137,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.052973+00:00",
+      "collected_at": "2026-12-16T02:30:24.229934+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -230,6 +172,50 @@
       "coverage_label": "multi_publisher"
     },
     {
+      "title": "Teoman'dan aşk itirafı: O defteri kapattım!",
+      "normalized_title": "teoman dan ask itirafi o defteri kapattim",
+      "url": "https://www.yasemin.com/magazin/haber/3066755-teomandan-ask-itirafi-o-defteri-kapattim",
+      "source": "yasemin.com",
+      "source_role": "publisher",
+      "source_domain": "yasemin.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T02:30:24.230183+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/teoman-ask-defterini-kapattim-43414453",
+          "title": "Teoman: Aşk defterini kapattım"
+        },
+        {
+          "source": "yasemin.com",
+          "source_domain": "yasemin.com",
+          "url": "https://www.yasemin.com/magazin/haber/3066755-teomandan-ask-itirafi-o-defteri-kapattim",
+          "title": "Teoman'dan aşk itirafı: O defteri kapattım!"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr",
+        "yasemin.com"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
       "title": "Necati Arıcı'dan duygulandıran paylaşım: İyi ki seni sevmişim Şimal'im",
       "normalized_title": "necati arici dan duygulandiran paylasim iyi ki seni sevmisim simal im",
       "url": "https://www.hurriyet.com.tr/kelebek/hayat/necati-aricidan-duygulandiran-paylasim-iyi-ki-seni-sevmisim-simalim-43413791",
@@ -239,7 +225,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.053228+00:00",
+      "collected_at": "2026-12-16T02:30:24.230274+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -274,94 +260,6 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Gotye, Doechii'nin Grammy ödüllü şarkısı 'Anxiety' için dava açtı",
-      "normalized_title": "gotye doechii nin grammy odullu sarkisi anxiety icin dava acti",
-      "url": "https://www.diken.com.tr/gotye-doechiinin-grammy-odullu-sarkisi-anxiety-icin-dava-acti/",
-      "source": "diken.com.tr",
-      "source_role": "publisher",
-      "source_domain": "diken.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.054222+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "tr.euronews.com",
-          "source_domain": "tr.euronews.com",
-          "url": "https://tr.euronews.com/2026/12/13/doechiinin-grammy-odullu-anxiety-sarkisi-mahkemelik-oldu",
-          "title": "Doechii'nin Grammy ödüllü 'Anxiety' şarkısı mahkemelik oldu"
-        },
-        {
-          "source": "diken.com.tr",
-          "source_domain": "diken.com.tr",
-          "url": "https://www.diken.com.tr/gotye-doechiinin-grammy-odullu-sarkisi-anxiety-icin-dava-acti/",
-          "title": "Gotye, Doechii'nin Grammy ödüllü şarkısı 'Anxiety' için dava açtı"
-        }
-      ],
-      "publisher_domains": [
-        "diken.com.tr",
-        "tr.euronews.com"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Gotye'den Doechii'ye 10 milyon dolarlık 'Somebody That I Used to Know' davası",
-      "normalized_title": "gotye den doechii ye 10 milyon dolarlik somebody that i used to know davasi",
-      "url": "https://t24.com.tr/kultur-sanat/gotyeden-doechiiye-10-milyon-dolarlik-somebody-that-i-used-to-know-davasi,1363898",
-      "source": "t24.com.tr",
-      "source_role": "publisher",
-      "source_domain": "t24.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.054297+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "t24.com.tr",
-          "source_domain": "t24.com.tr",
-          "url": "https://t24.com.tr/kultur-sanat/gotyeden-doechiiye-10-milyon-dolarlik-somebody-that-i-used-to-know-davasi,1363898",
-          "title": "Gotye'den Doechii'ye 10 milyon dolarlık 'Somebody That I Used to Know' davası"
-        },
-        {
-          "source": "mansethaber.com",
-          "source_domain": "mansethaber.com",
-          "url": "https://mansethaber.com/news/gotyeden-doechiiye-telif-davasi-10-milyon-dolar",
-          "title": "Gotye'den Doechii'ye telif davası: 10 milyon dolar"
-        }
-      ],
-      "publisher_domains": [
-        "mansethaber.com",
-        "t24.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
       "title": "'Thriller' ceketine rekor fiyat: Michael Jackson’ın 1983’te yayımlanan “Thriller” klibinde giydiği kırmızı ve siyah deri ceket, Julien’s Auctions’ın 7 Aralık’ta Abu Dabi’de düzenlediği müzayedede komisyon dahil 13 milyon 330 bin dolara satıldı",
       "normalized_title": "thriller ceketine rekor fiyat michael jackson in 1983 te yayimlanan thriller klibinde giydigi kirmizi ve siyah deri ceket julien s auctions in 7 aralik ta abu dabi de duzenledigi muzayedede komisyon dahil 13 milyon 330 bin dolara satildi",
       "url": "https://aposto.com/s/6b2009c25fc5aa00071f4b81",
@@ -371,7 +269,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.055595+00:00",
+      "collected_at": "2026-12-16T02:30:24.231395+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -406,81 +304,37 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Lee Majors 87 yaşında hayatını kaybetti: 'L'Homme qui valait trois milliards'ın yıldızıydı",
-      "normalized_title": "lee majors 87 yasinda hayatini kaybetti l homme qui valait trois milliards in yildiziydi",
-      "url": "https://tr.euronews.com/2026/12/14/lee-majors-87-yasinda-hayatini-kaybetti-lhomme-qui-valait-trois-milliardsin-yildiziydi",
-      "source": "tr.euronews.com",
+      "title": "Zeytin Dalı’nda Müge İplikçi’nin yeni konuğu Yekta Kopan",
+      "normalized_title": "zeytin dali nda muge iplikci nin yeni konugu yekta kopan",
+      "url": "https://www.edebiyathaber.net/zeytin-dalinda-muge-iplikcinin-yeni-konugu-yekta-kopan-2/",
+      "source": "edebiyathaber.net",
       "source_role": "publisher",
-      "source_domain": "tr.euronews.com",
+      "source_domain": "edebiyathaber.net",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.055747+00:00",
+      "collected_at": "2026-12-16T02:30:24.229731+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/turkiye/abd-li-oyuncu-lee-majors-87-yasinda-hayatini-kaybetti-2564610",
-          "title": "ABD'li oyuncu Lee Majors 87 yaşında hayatını kaybetti"
-        },
-        {
-          "source": "tr.euronews.com",
-          "source_domain": "tr.euronews.com",
-          "url": "https://tr.euronews.com/2026/12/14/lee-majors-87-yasinda-hayatini-kaybetti-lhomme-qui-valait-trois-milliardsin-yildiziydi",
-          "title": "Lee Majors 87 yaşında hayatını kaybetti: 'L'Homme qui valait trois milliards'ın yıldızıydı"
+          "source": "edebiyathaber.net",
+          "source_domain": "edebiyathaber.net",
+          "url": "https://www.edebiyathaber.net/zeytin-dalinda-muge-iplikcinin-yeni-konugu-yekta-kopan-2/",
+          "title": "Zeytin Dalı’nda Müge İplikçi’nin yeni konuğu Yekta Kopan"
         }
       ],
       "publisher_domains": [
-        "cumhuriyet.com.tr",
-        "tr.euronews.com"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Yeni Kuşak Müzisyenler: Can Oflaz",
-      "normalized_title": "yeni kusak muzisyenler can oflaz",
-      "url": "https://vogue.com.tr/muzik/yeni-kusak-muzisyenler-can-oflaz",
-      "source": "vogue.com.tr",
-      "source_role": "publisher",
-      "source_domain": "vogue.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.054883+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "vogue.com.tr",
-          "source_domain": "vogue.com.tr",
-          "url": "https://vogue.com.tr/muzik/yeni-kusak-muzisyenler-can-oflaz",
-          "title": "Yeni Kuşak Müzisyenler: Can Oflaz"
-        }
-      ],
-      "publisher_domains": [
-        "vogue.com.tr"
+        "edebiyathaber.net"
       ],
       "publisher_count": 1,
-      "direct_article_count": 2,
-      "event_member_count": 2,
+      "direct_article_count": 1,
+      "event_member_count": 1,
       "discovery_item_count": 0,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 10.5,
+      "popularity_score": 10.0,
       "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
@@ -496,7 +350,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.052480+00:00",
+      "collected_at": "2026-12-16T02:30:24.229824+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -524,80 +378,6 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Teoman'dan yıllar sonra gelen itiraf: 'O defterleri kapattım'",
-      "normalized_title": "teoman dan yillar sonra gelen itiraf o defterleri kapattim",
-      "url": "https://www.cumhuriyet.com.tr/yasam/teoman-dan-yillar-sonra-gelen-itiraf-o-defterleri-kapattim-2565035",
-      "source": "cumhuriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.052662+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/yasam/teoman-dan-yillar-sonra-gelen-itiraf-o-defterleri-kapattim-2565035",
-          "title": "Teoman'dan yıllar sonra gelen itiraf: 'O defterleri kapattım'"
-        }
-      ],
-      "publisher_domains": [
-        "cumhuriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Teoman, 20 Yıldır Aşk Şarkısı Yazmıyorum Dedi",
-      "normalized_title": "teoman 20 yildir ask sarkisi yazmiyorum dedi",
-      "url": "https://www.haberaktuel.com/teoman-20-yildir-ask-sarkisi-yazmiyorum-dedi-3545758",
-      "source": "haberaktuel.com",
-      "source_role": "publisher",
-      "source_domain": "haberaktuel.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.052798+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "haberaktuel.com",
-          "source_domain": "haberaktuel.com",
-          "url": "https://www.haberaktuel.com/teoman-20-yildir-ask-sarkisi-yazmiyorum-dedi-3545758",
-          "title": "Teoman, 20 Yıldır Aşk Şarkısı Yazmıyorum Dedi"
-        }
-      ],
-      "publisher_domains": [
-        "haberaktuel.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
       "title": "Ali Ağaoğlu 6'ncı kez baba oldu: Eşi Bige Yıldırımer'e lüks doğum hediyesi",
       "normalized_title": "ali agaoglu 6 nci kez baba oldu esi bige yildirimer e luks dogum hediyesi",
       "url": "https://www.haberturk.com/magazin/foto/ali-agaoglu-6-nci-kez-baba-oldu-3934825",
@@ -607,7 +387,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.053061+00:00",
+      "collected_at": "2026-12-16T02:30:24.229987+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -644,7 +424,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.053149+00:00",
+      "collected_at": "2026-12-16T02:30:24.230046+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -672,6 +452,80 @@
       "coverage_label": "single_publisher"
     },
     {
+      "title": "Teoman'dan yıllar sonra gelen itiraf: 'O defterleri kapattım'",
+      "normalized_title": "teoman dan yillar sonra gelen itiraf o defterleri kapattim",
+      "url": "https://www.cumhuriyet.com.tr/yasam/teoman-dan-yillar-sonra-gelen-itiraf-o-defterleri-kapattim-2565035",
+      "source": "cumhuriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "cumhuriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T02:30:24.230144+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/yasam/teoman-dan-yillar-sonra-gelen-itiraf-o-defterleri-kapattim-2565035",
+          "title": "Teoman'dan yıllar sonra gelen itiraf: 'O defterleri kapattım'"
+        }
+      ],
+      "publisher_domains": [
+        "cumhuriyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Teoman, 20 Yıldır Aşk Şarkısı Yazmıyorum Dedi",
+      "normalized_title": "teoman 20 yildir ask sarkisi yazmiyorum dedi",
+      "url": "https://www.haberaktuel.com/teoman-20-yildir-ask-sarkisi-yazmiyorum-dedi-3545758",
+      "source": "haberaktuel.com",
+      "source_role": "publisher",
+      "source_domain": "haberaktuel.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T02:30:24.230223+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "haberaktuel.com",
+          "source_domain": "haberaktuel.com",
+          "url": "https://www.haberaktuel.com/teoman-20-yildir-ask-sarkisi-yazmiyorum-dedi-3545758",
+          "title": "Teoman, 20 Yıldır Aşk Şarkısı Yazmıyorum Dedi"
+        }
+      ],
+      "publisher_domains": [
+        "haberaktuel.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
       "title": "Şimal’in eşi Necati Arıcı kimdir, nereli? Necati Arıcı kaç yaşında?",
       "normalized_title": "simal in esi necati arici kimdir nereli necati arici kac yasinda",
       "url": "https://www.hurriyet.com.tr/bilgi/necati-arici-kimdir-nereli-simalin-esi-necati-arici-kac-yasinda-43414244",
@@ -681,7 +535,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.053306+00:00",
+      "collected_at": "2026-12-16T02:30:24.230323+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -718,7 +572,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.053382+00:00",
+      "collected_at": "2026-12-16T02:30:24.230372+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -755,7 +609,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.053521+00:00",
+      "collected_at": "2026-12-16T02:30:24.230462+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -783,43 +637,6 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Müge İplikçi ile Zeytin Dalı | Kadir İnanır: Yeşilçam’ın ötesinde bir hayat | Filmleri, fikirleri ve mücadelesi",
-      "normalized_title": "muge iplikci ile zeytin dali kadir inanir yesilcam in otesinde bir hayat filmleri fikirleri ve mucadelesi",
-      "url": "https://medyascope.tv/2026/12/14/kadir-inanir-yesilcamin-otesinde-bir-hayat-filmleri-fikirleri-ve-mucadelesi/",
-      "source": "medyascope.tv",
-      "source_role": "publisher",
-      "source_domain": "medyascope.tv",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.053617+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "medyascope.tv",
-          "source_domain": "medyascope.tv",
-          "url": "https://medyascope.tv/2026/12/14/kadir-inanir-yesilcamin-otesinde-bir-hayat-filmleri-fikirleri-ve-mucadelesi/",
-          "title": "Müge İplikçi ile Zeytin Dalı | Kadir İnanır: Yeşilçam’ın ötesinde bir hayat | Filmleri, fikirleri ve mücadelesi"
-        }
-      ],
-      "publisher_domains": [
-        "medyascope.tv"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
       "title": "Derin Beşikçioğlu: Kaan Abi çocukluğumu bilir",
       "normalized_title": "derin besikcioglu kaan abi cocuklugumu bilir",
       "url": "https://www.hurriyet.com.tr/kelebek/hayat/derin-besikcioglu-kaan-abi-cocuklugumu-bilir-43413372",
@@ -829,7 +646,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.053679+00:00",
+      "collected_at": "2026-12-16T02:30:24.230501+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -866,7 +683,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.053758+00:00",
+      "collected_at": "2026-12-16T02:30:24.230553+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -903,7 +720,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.053827+00:00",
+      "collected_at": "2026-12-16T02:30:24.230598+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -940,7 +757,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.053881+00:00",
+      "collected_at": "2026-12-16T02:30:24.230632+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -977,7 +794,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.053943+00:00",
+      "collected_at": "2026-12-16T02:30:24.230662+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1005,117 +822,6 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Hande Erçel'in ablası Gamze Erçel ikinci kez anne oldu",
-      "normalized_title": "hande ercel in ablasi gamze ercel ikinci kez anne oldu",
-      "url": "https://www.hurriyet.com.tr/galeri-hande-ercelin-ablasi-gamze-ercel-ikinci-kez-anne-oldu-43412597",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.054017+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/galeri-hande-ercelin-ablasi-gamze-ercel-ikinci-kez-anne-oldu-43412597",
-          "title": "Hande Erçel'in ablası Gamze Erçel ikinci kez anne oldu"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Serpil Gül: Susuz Yaz ismi çok değerli",
-      "normalized_title": "serpil gul susuz yaz ismi cok degerli",
-      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/serpil-gul-susuz-yaz-ismi-cok-degerli-43414450",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.054084+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/serpil-gul-susuz-yaz-ismi-cok-degerli-43414450",
-          "title": "Serpil Gül: Susuz Yaz ismi çok değerli"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Abdullah Kiğılı son yolculuğuna uğurlandı",
-      "normalized_title": "abdullah kigili son yolculuguna ugurlandi",
-      "url": "https://www.trtspor.com.tr/haber/futbol/abdullah-kigili-son-yolculuguna-ugurlandi-34527169",
-      "source": "trtspor.com.tr",
-      "source_role": "publisher",
-      "source_domain": "trtspor.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.054419+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "trtspor.com.tr",
-          "source_domain": "trtspor.com.tr",
-          "url": "https://www.trtspor.com.tr/haber/futbol/abdullah-kigili-son-yolculuguna-ugurlandi-34527169",
-          "title": "Abdullah Kiğılı son yolculuğuna uğurlandı"
-        }
-      ],
-      "publisher_domains": [
-        "trtspor.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
       "title": "Binnaz Saktanber | Zeynep Bastık, 6 Mart’ta Royal Albert Hall’da konser verecek: “Müziğimiz, en az dizilerimiz kadar yurt dışında ilgi görebilir”",
       "normalized_title": "binnaz saktanber zeynep bastik 6 mart ta royal albert hall da konser verecek muzigimiz en az dizilerimiz kadar yurt disinda ilgi gorebilir",
       "url": "https://t24.com.tr/yazarlar/binnaz-saktanber/zeynep-bastik-6-martta-royal-albert-hallda-konser-verecek-muzigimiz-en-az-dizilerimiz-kadar-yurt-disinda-ilgi-gorebilir,60337",
@@ -1125,7 +831,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.054530+00:00",
+      "collected_at": "2026-12-16T02:30:24.230739+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1162,7 +868,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.054593+00:00",
+      "collected_at": "2026-12-16T02:30:24.230779+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1199,7 +905,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.054666+00:00",
+      "collected_at": "2026-12-16T02:30:24.230840+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1236,7 +942,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.054745+00:00",
+      "collected_at": "2026-12-16T02:30:24.230895+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1273,7 +979,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-15T21:20:54.054824+00:00",
+      "collected_at": "2026-12-16T02:30:24.230946+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1287,6 +993,265 @@
       ],
       "publisher_domains": [
         "izmirdesondakika.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Serpil Gül: Susuz Yaz ismi çok değerli",
+      "normalized_title": "serpil gul susuz yaz ismi cok degerli",
+      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/serpil-gul-susuz-yaz-ismi-cok-degerli-43414450",
+      "source": "hurriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "hurriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T02:30:24.230986+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/serpil-gul-susuz-yaz-ismi-cok-degerli-43414450",
+          "title": "Serpil Gül: Susuz Yaz ismi çok değerli"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Yeni Kuşak Müzisyenler: Tuana",
+      "normalized_title": "yeni kusak muzisyenler tuana",
+      "url": "https://vogue.com.tr/muzik/yeni-kusak-muzisyenler-tuana",
+      "source": "vogue.com.tr",
+      "source_role": "publisher",
+      "source_domain": "vogue.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T02:30:24.231019+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "vogue.com.tr",
+          "source_domain": "vogue.com.tr",
+          "url": "https://vogue.com.tr/muzik/yeni-kusak-muzisyenler-tuana",
+          "title": "Yeni Kuşak Müzisyenler: Tuana"
+        }
+      ],
+      "publisher_domains": [
+        "vogue.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Pascal Nouma hüngür hüngür ağladı: Çocuklarından duygulandıran sürpriz",
+      "normalized_title": "pascal nouma hungur hungur agladi cocuklarindan duygulandiran surpriz",
+      "url": "https://www.sozcu.com.tr/pascal-nouma-hungur-hungur-agladi-cocuklarindan-duygulandiran-surpriz-p389422",
+      "source": "sozcu.com.tr",
+      "source_role": "publisher",
+      "source_domain": "sozcu.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T02:30:24.231065+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/pascal-nouma-hungur-hungur-agladi-cocuklarindan-duygulandiran-surpriz-p389422",
+          "title": "Pascal Nouma hüngür hüngür ağladı: Çocuklarından duygulandıran sürpriz"
+        }
+      ],
+      "publisher_domains": [
+        "sozcu.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Pascal Nouma çocuklarının sürprizi karşısında ağladı",
+      "normalized_title": "pascal nouma cocuklarinin surprizi karsisinda agladi",
+      "url": "https://www.habergundemim.com/pascal-nouma-cocuklarinin-surprizi-karsisinda-agladi-7994563",
+      "source": "habergundemim.com",
+      "source_role": "publisher",
+      "source_domain": "habergundemim.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T02:30:24.231106+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "habergundemim.com",
+          "source_domain": "habergundemim.com",
+          "url": "https://www.habergundemim.com/pascal-nouma-cocuklarinin-surprizi-karsisinda-agladi-7994563",
+          "title": "Pascal Nouma çocuklarının sürprizi karşısında ağladı"
+        }
+      ],
+      "publisher_domains": [
+        "habergundemim.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Pascal Nouma’yı iki göz iki çeşme ağlatan sürpriz! Çocuklarının mesajı yüreğine dokundu…",
+      "normalized_title": "pascal nouma yi iki goz iki cesme aglatan surpriz cocuklarinin mesaji yuregine dokundu",
+      "url": "https://www.sabah.com.tr/trend/galeri/magazin/pascal-noumayi-iki-goz-iki-cesme-aglatan-surpriz-cocuklarinin-mesaji-yuregine-dokundu",
+      "source": "sabah.com.tr",
+      "source_role": "publisher",
+      "source_domain": "sabah.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T02:30:24.231166+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "sabah.com.tr",
+          "source_domain": "sabah.com.tr",
+          "url": "https://www.sabah.com.tr/trend/galeri/magazin/pascal-noumayi-iki-goz-iki-cesme-aglatan-surpriz-cocuklarinin-mesaji-yuregine-dokundu",
+          "title": "Pascal Nouma’yı iki göz iki çeşme ağlatan sürpriz! Çocuklarının mesajı yüreğine dokundu…"
+        }
+      ],
+      "publisher_domains": [
+        "sabah.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Pop tarihinin en pahalı ceketi",
+      "normalized_title": "pop tarihinin en pahali ceketi",
+      "url": "https://www.odatv.com/kultur-sanat/michael-jacksonin-thriller-ceketi-133-milyon-dolara-satildi-120174595",
+      "source": "odatv.com",
+      "source_role": "publisher",
+      "source_domain": "odatv.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T02:30:24.231247+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "odatv.com",
+          "source_domain": "odatv.com",
+          "url": "https://www.odatv.com/kultur-sanat/michael-jacksonin-thriller-ceketi-133-milyon-dolara-satildi-120174595",
+          "title": "Pop tarihinin en pahalı ceketi"
+        }
+      ],
+      "publisher_domains": [
+        "odatv.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Cekete verilen değer insanlığa verilseydi...",
+      "normalized_title": "cekete verilen deger insanliga verilseydi",
+      "url": "https://www.agazete.com.tr/yazarlar/makbule-mazi-206/cekete-verilen-deger-insanliga-verilseydi-9638",
+      "source": "agazete.com.tr",
+      "source_role": "publisher",
+      "source_domain": "agazete.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T02:30:24.231284+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "agazete.com.tr",
+          "source_domain": "agazete.com.tr",
+          "url": "https://www.agazete.com.tr/yazarlar/makbule-mazi-206/cekete-verilen-deger-insanliga-verilseydi-9638",
+          "title": "Cekete verilen değer insanlığa verilseydi..."
+        }
+      ],
+      "publisher_domains": [
+        "agazete.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
