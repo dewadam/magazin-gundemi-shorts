@@ -1,216 +1,38 @@
 {
-  "generated_at": "2026-12-16T06:05:36.722812+00:00",
-  "candidate_count": 46,
-  "event_group_count": 34,
-  "multi_publisher_event_count": 7,
+  "generated_at": "2026-12-16T13:16:54.797031+00:00",
+  "candidate_count": 66,
+  "event_group_count": 39,
+  "multi_publisher_event_count": 5,
   "selection_count": 3,
   "target_count": 3,
   "note": "Trend score is a heuristic proxy based on distinct publisher coverage, discovery-feed repetition and recency; it is not a measured view/share count. Selected items still require verification and visual-rights review.",
   "items": [
     {
-      "title": "Melis Sezen'den 5 yıl sonra yine aynı sözler; Çok uzun zamandır söylemiyordum...",
-      "normalized_title": "melis sezen den 5 yil sonra yine ayni sozler cok uzun zamandir soylemiyordum",
-      "url": "https://t24.com.tr/magazin/melis-sezenden-5-yil-sonra-yine-ayni-sozler-cok-uzun-zamandir-soylemiyordum,1364414",
-      "source": "t24.com.tr",
+      "title": "Menderes Utku kimdir, eşi kim? Yeşilçam'ın yıldızı 64 yaşında baba olmaya hazırlanıyor!",
+      "normalized_title": "menderes utku kimdir esi kim yesilcam in yildizi 64 yasinda baba olmaya hazirlaniyor",
+      "url": "https://www.hurriyet.com.tr/bilgi/galeri/menderes-utku-kimdir-esi-kim-yesilcamin-yildizi-64-yasinda-baba-olmaya-hazirlaniyor-43416216",
+      "source": "hurriyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "t24.com.tr",
+      "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.044321+00:00",
+      "collected_at": "2026-12-16T13:16:20.900323+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
-        {
-          "source": "t24.com.tr",
-          "source_domain": "t24.com.tr",
-          "url": "https://t24.com.tr/magazin/melis-sezenden-5-yil-sonra-yine-ayni-sozler-cok-uzun-zamandir-soylemiyordum,1364414",
-          "title": "Melis Sezen'den 5 yıl sonra yine aynı sözler; Çok uzun zamandır söylemiyordum..."
-        },
-        {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/galeri-melis-sezen-viral-olan-sozlerini-yillar-sonra-tekrarladi-cok-uzun-zamandir-soylemiyordum-1755668",
-          "title": "Melis Sezen viral olan sözlerini yıllar sonra tekrarladı. \"Çok uzun zamandır söylemiyordum\""
-        }
-      ],
-      "publisher_domains": [
-        "ntv.com.tr",
-        "t24.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Teoman'dan aşk itirafı: O defteri kapattım!",
-      "normalized_title": "teoman dan ask itirafi o defteri kapattim",
-      "url": "https://www.yasemin.com/magazin/haber/3066755-teomandan-ask-itirafi-o-defteri-kapattim",
-      "source": "yasemin.com",
-      "source_role": "publisher",
-      "source_domain": "yasemin.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.044819+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/teoman-ask-defterini-kapattim-43414453",
-          "title": "Teoman: Aşk defterini kapattım"
-        },
-        {
-          "source": "yasemin.com",
-          "source_domain": "yasemin.com",
-          "url": "https://www.yasemin.com/magazin/haber/3066755-teomandan-ask-itirafi-o-defteri-kapattim",
-          "title": "Teoman'dan aşk itirafı: O defteri kapattım!"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr",
-        "yasemin.com"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Zeynep Bastık, Sezen Aksu'nun ardından Londra'daki Royal Albert Hall'da konser verecek ikinci Türk kadın sanatçı olacak",
-      "normalized_title": "zeynep bastik sezen aksu nun ardindan londra daki royal albert hall da konser verecek ikinci turk kadin sanatci olacak",
-      "url": "https://www.patronlardunyasi.com/zeynep-bastik-sezen-aksunun-ardindan-londradaki-royal-albert-hallda-konser-verecek-ikinci-turk-kadin-sanatci-olacak",
-      "source": "patronlardunyasi.com",
-      "source_role": "publisher",
-      "source_domain": "patronlardunyasi.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.045263+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "milliyet.com.tr",
-          "source_domain": "milliyet.com.tr",
-          "url": "https://www.milliyet.com.tr/magazin/royalin-ikinci-turk-kadini-olacak-7722634",
-          "title": "Royal’in ikinci Türk kadını olacak"
-        },
-        {
-          "source": "patronlardunyasi.com",
-          "source_domain": "patronlardunyasi.com",
-          "url": "https://www.patronlardunyasi.com/zeynep-bastik-sezen-aksunun-ardindan-londradaki-royal-albert-hallda-konser-verecek-ikinci-turk-kadin-sanatci-olacak",
-          "title": "Zeynep Bastık, Sezen Aksu'nun ardından Londra'daki Royal Albert Hall'da konser verecek ikinci Türk kadın sanatçı olacak"
-        }
-      ],
-      "publisher_domains": [
-        "milliyet.com.tr",
-        "patronlardunyasi.com"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    }
-  ],
-  "event_groups_preview": [
-    {
-      "title": "Melis Sezen'den 5 yıl sonra yine aynı sözler; Çok uzun zamandır söylemiyordum...",
-      "normalized_title": "melis sezen den 5 yil sonra yine ayni sozler cok uzun zamandir soylemiyordum",
-      "url": "https://t24.com.tr/magazin/melis-sezenden-5-yil-sonra-yine-ayni-sozler-cok-uzun-zamandir-soylemiyordum,1364414",
-      "source": "t24.com.tr",
-      "source_role": "publisher",
-      "source_domain": "t24.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.044321+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "t24.com.tr",
-          "source_domain": "t24.com.tr",
-          "url": "https://t24.com.tr/magazin/melis-sezenden-5-yil-sonra-yine-ayni-sozler-cok-uzun-zamandir-soylemiyordum,1364414",
-          "title": "Melis Sezen'den 5 yıl sonra yine aynı sözler; Çok uzun zamandır söylemiyordum..."
-        },
-        {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/galeri-melis-sezen-viral-olan-sozlerini-yillar-sonra-tekrarladi-cok-uzun-zamandir-soylemiyordum-1755668",
-          "title": "Melis Sezen viral olan sözlerini yıllar sonra tekrarladı. \"Çok uzun zamandır söylemiyordum\""
-        }
-      ],
-      "publisher_domains": [
-        "ntv.com.tr",
-        "t24.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "72 yaşındaki Ali Ağaoğlu 6. kez baba oldu: Bebeğe verilen isim dikkat çekti",
-      "normalized_title": "72 yasindaki ali agaoglu 6 kez baba oldu bebege verilen isim dikkat cekti",
-      "url": "https://www.sozcu.com.tr/72-yasindaki-ali-agaoglu-6-kez-baba-oldu-bebege-verilen-isim-dikkat-cekti-p389585",
-      "source": "sozcu.com.tr",
-      "source_role": "publisher",
-      "source_domain": "sozcu.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.044631+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ali-agaoglu-6-kez-baba-oldu-43413761",
-          "title": "Ali Ağaoğlu 6. kez baba oldu"
-        },
         {
           "source": "sozcu.com.tr",
           "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/72-yasindaki-ali-agaoglu-6-kez-baba-oldu-bebege-verilen-isim-dikkat-cekti-p389585",
-          "title": "72 yaşındaki Ali Ağaoğlu 6. kez baba oldu: Bebeğe verilen isim dikkat çekti"
+          "url": "https://www.sozcu.com.tr/yesilcam-in-cocuk-yildizi-64-yasinda-baba-olmaya-hazirlaniyor-p389992",
+          "title": "Yeşilçam'ın çocuk yıldızı 64 yaşında baba olmaya hazırlanıyor"
+        },
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/bilgi/galeri/menderes-utku-kimdir-esi-kim-yesilcamin-yildizi-64-yasinda-baba-olmaya-hazirlaniyor-43416216",
+          "title": "Menderes Utku kimdir, eşi kim? Yeşilçam'ın yıldızı 64 yaşında baba olmaya hazırlanıyor!"
         }
       ],
       "publisher_domains": [
@@ -230,6 +52,50 @@
       "coverage_label": "multi_publisher"
     },
     {
+      "title": "Ayça Ayşin Turan'ın siyah elbisesi dikkat çekti! Davet tarzına beğeni yağdı",
+      "normalized_title": "ayca aysin turan in siyah elbisesi dikkat cekti davet tarzina begeni yagdi",
+      "url": "https://www.cnnturk.com/magazin/galeri/ayca-aysin-turanin-siyah-elbisesi-dikkat-cekti-davet-tarzina-begeni-yagdi-3505122",
+      "source": "cnnturk.com",
+      "source_role": "publisher",
+      "source_domain": "cnnturk.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T13:16:20.902576+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cnnturk.com",
+          "source_domain": "cnnturk.com",
+          "url": "https://www.cnnturk.com/magazin/galeri/ayca-aysin-turanin-siyah-elbisesi-dikkat-cekti-davet-tarzina-begeni-yagdi-3505122",
+          "title": "Ayça Ayşin Turan'ın siyah elbisesi dikkat çekti! Davet tarzına beğeni yağdı"
+        },
+        {
+          "source": "milliyet.com.tr",
+          "source_domain": "milliyet.com.tr",
+          "url": "https://www.milliyet.com.tr/magazin/ayca-aysin-turanin-siyah-tarzi-bakan-bir-daha-bakti-7718829",
+          "title": "Ayça Ayşin Turan'ın siyah tarzı! Bakan bir daha baktı"
+        }
+      ],
+      "publisher_domains": [
+        "cnnturk.com",
+        "milliyet.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
       "title": "Teoman'dan aşk itirafı: O defteri kapattım!",
       "normalized_title": "teoman dan ask itirafi o defteri kapattim",
       "url": "https://www.yasemin.com/magazin/haber/3066755-teomandan-ask-itirafi-o-defteri-kapattim",
@@ -239,7 +105,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.044819+00:00",
+      "collected_at": "2026-12-16T13:16:20.903209+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -272,6 +138,52 @@
       "verification_status": "manual_review_required",
       "publication_approved": false,
       "coverage_label": "multi_publisher"
+    }
+  ],
+  "event_groups_preview": [
+    {
+      "title": "Menderes Utku kimdir, eşi kim? Yeşilçam'ın yıldızı 64 yaşında baba olmaya hazırlanıyor!",
+      "normalized_title": "menderes utku kimdir esi kim yesilcam in yildizi 64 yasinda baba olmaya hazirlaniyor",
+      "url": "https://www.hurriyet.com.tr/bilgi/galeri/menderes-utku-kimdir-esi-kim-yesilcamin-yildizi-64-yasinda-baba-olmaya-hazirlaniyor-43416216",
+      "source": "hurriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "hurriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T13:16:20.900323+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/yesilcam-in-cocuk-yildizi-64-yasinda-baba-olmaya-hazirlaniyor-p389992",
+          "title": "Yeşilçam'ın çocuk yıldızı 64 yaşında baba olmaya hazırlanıyor"
+        },
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/bilgi/galeri/menderes-utku-kimdir-esi-kim-yesilcamin-yildizi-64-yasinda-baba-olmaya-hazirlaniyor-43416216",
+          "title": "Menderes Utku kimdir, eşi kim? Yeşilçam'ın yıldızı 64 yaşında baba olmaya hazırlanıyor!"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr",
+        "sozcu.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
     },
     {
       "title": "Zeynep Bastık, Sezen Aksu'nun ardından Londra'daki Royal Albert Hall'da konser verecek ikinci Türk kadın sanatçı olacak",
@@ -283,7 +195,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.045263+00:00",
+      "collected_at": "2026-12-16T13:16:20.901832+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -327,7 +239,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.045684+00:00",
+      "collected_at": "2026-12-16T13:16:20.902576+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -362,16 +274,16 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Necati Arıcı'dan duygulandıran paylaşım: İyi ki seni sevmişim Şimal'im",
-      "normalized_title": "necati arici dan duygulandiran paylasim iyi ki seni sevmisim simal im",
-      "url": "https://www.hurriyet.com.tr/kelebek/hayat/necati-aricidan-duygulandiran-paylasim-iyi-ki-seni-sevmisim-simalim-43413791",
-      "source": "hurriyet.com.tr",
+      "title": "Teoman'dan aşk itirafı: O defteri kapattım!",
+      "normalized_title": "teoman dan ask itirafi o defteri kapattim",
+      "url": "https://www.yasemin.com/magazin/haber/3066755-teomandan-ask-itirafi-o-defteri-kapattim",
+      "source": "yasemin.com",
       "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
+      "source_domain": "yasemin.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.045858+00:00",
+      "collected_at": "2026-12-16T13:16:20.903209+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -379,19 +291,19 @@
         {
           "source": "hurriyet.com.tr",
           "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/necati-aricidan-duygulandiran-paylasim-iyi-ki-seni-sevmisim-simalim-43413791",
-          "title": "Necati Arıcı'dan duygulandıran paylaşım: İyi ki seni sevmişim Şimal'im"
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/teoman-ask-defterini-kapattim-43414453",
+          "title": "Teoman: Aşk defterini kapattım"
         },
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/necati-arici-iyi-ki-seni-sevmisim-simal-im-3934883",
-          "title": "Necati Arıcı: İyi ki seni sevmişim Şimal'im"
+          "source": "yasemin.com",
+          "source_domain": "yasemin.com",
+          "url": "https://www.yasemin.com/magazin/haber/3066755-teomandan-ask-itirafi-o-defteri-kapattim",
+          "title": "Teoman'dan aşk itirafı: O defteri kapattım!"
         }
       ],
       "publisher_domains": [
-        "haberturk.com",
-        "hurriyet.com.tr"
+        "hurriyet.com.tr",
+        "yasemin.com"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -406,36 +318,36 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "'Thriller' ceketine rekor fiyat: Michael Jackson’ın 1983’te yayımlanan “Thriller” klibinde giydiği kırmızı ve siyah deri ceket, Julien’s Auctions’ın 7 Aralık’ta Abu Dabi’de düzenlediği müzayedede komisyon dahil 13 milyon 330 bin dolara satıldı",
-      "normalized_title": "thriller ceketine rekor fiyat michael jackson in 1983 te yayimlanan thriller klibinde giydigi kirmizi ve siyah deri ceket julien s auctions in 7 aralik ta abu dabi de duzenledigi muzayedede komisyon dahil 13 milyon 330 bin dolara satildi",
-      "url": "https://aposto.com/s/6b2009c25fc5aa00071f4b81",
-      "source": "aposto.com",
+      "title": "Teoman'dan yıllar sonra gelen itiraf: 'O defterleri kapattım' - İzmir Haber - İzmir Son Dakika Haberleri",
+      "normalized_title": "teoman dan yillar sonra gelen itiraf o defterleri kapattim izmir haber izmir son dakika haberleri",
+      "url": "https://www.egedesonsoz.com/teomandan-yillar-sonra-gelen-itiraf-o-defterleri-kapattim",
+      "source": "egedesonsoz.com",
       "source_role": "publisher",
-      "source_domain": "aposto.com",
+      "source_domain": "egedesonsoz.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.046341+00:00",
+      "collected_at": "2026-12-16T13:16:20.903157+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "medyascope.tv",
-          "source_domain": "medyascope.tv",
-          "url": "https://medyascope.tv/2026/12/09/michael-jacksonin-thriller-ceketi-133-milyon-dolara-satildi/",
-          "title": "Michael Jackson’ın “Thriller” ceketi 13,3 milyon dolara satıldı"
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/yasam/teoman-dan-yillar-sonra-gelen-itiraf-o-defterleri-kapattim-2565035",
+          "title": "Teoman'dan yıllar sonra gelen itiraf: 'O defterleri kapattım'"
         },
         {
-          "source": "aposto.com",
-          "source_domain": "aposto.com",
-          "url": "https://aposto.com/s/6b2009c25fc5aa00071f4b81",
-          "title": "'Thriller' ceketine rekor fiyat: Michael Jackson’ın 1983’te yayımlanan “Thriller” klibinde giydiği kırmızı ve siyah deri ceket, Julien’s Auctions’ın 7 Aralık’ta Abu Dabi’de düzenlediği müzayedede komisyon dahil 13 milyon 330 bin dolara satıldı"
+          "source": "egedesonsoz.com",
+          "source_domain": "egedesonsoz.com",
+          "url": "https://www.egedesonsoz.com/teomandan-yillar-sonra-gelen-itiraf-o-defterleri-kapattim",
+          "title": "Teoman'dan yıllar sonra gelen itiraf: 'O defterleri kapattım' - İzmir Haber - İzmir Son Dakika Haberleri"
         }
       ],
       "publisher_domains": [
-        "aposto.com",
-        "medyascope.tv"
+        "cumhuriyet.com.tr",
+        "egedesonsoz.com"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -459,7 +371,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.045498+00:00",
+      "collected_at": "2026-12-16T13:16:20.901602+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -487,6 +399,117 @@
       "coverage_label": "single_publisher"
     },
     {
+      "title": "Yeşilçam'ın yıldızı Lale Belkıs'ın son hali! Estetik ve güzellik açıklaması şaşırttı",
+      "normalized_title": "yesilcam in yildizi lale belkis in son hali estetik ve guzellik aciklamasi sasirtti",
+      "url": "https://www.ahaber.com.tr/galeri/magazin/88-yasindaki-lale-belkisin-genclik-sirri-ortaya-cikti",
+      "source": "ahaber.com.tr",
+      "source_role": "publisher",
+      "source_domain": "ahaber.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T13:16:20.900018+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "ahaber.com.tr",
+          "source_domain": "ahaber.com.tr",
+          "url": "https://www.ahaber.com.tr/galeri/magazin/88-yasindaki-lale-belkisin-genclik-sirri-ortaya-cikti",
+          "title": "Yeşilçam'ın yıldızı Lale Belkıs'ın son hali! Estetik ve güzellik açıklaması şaşırttı"
+        }
+      ],
+      "publisher_domains": [
+        "ahaber.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 2,
+      "discovery_item_count": 1,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.5,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Menderes Utku 64 yaşında ikinci kez baba oluyor! Bebeğin cinsiyeti belli oldu",
+      "normalized_title": "menderes utku 64 yasinda ikinci kez baba oluyor bebegin cinsiyeti belli oldu",
+      "url": "https://www.yeniasir.com.tr/magazin/2026/12/16/menderes-utku-64-yasinda-ikinci-kez-baba-oluyor-bebegin-cinsiyeti-belli-oldu",
+      "source": "yeniasir.com.tr",
+      "source_role": "publisher",
+      "source_domain": "yeniasir.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T13:16:20.900441+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "yeniasir.com.tr",
+          "source_domain": "yeniasir.com.tr",
+          "url": "https://www.yeniasir.com.tr/magazin/2026/12/16/menderes-utku-64-yasinda-ikinci-kez-baba-oluyor-bebegin-cinsiyeti-belli-oldu",
+          "title": "Menderes Utku 64 yaşında ikinci kez baba oluyor! Bebeğin cinsiyeti belli oldu"
+        }
+      ],
+      "publisher_domains": [
+        "yeniasir.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 2,
+      "discovery_item_count": 1,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.5,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Melis Sezen viral olan sözlerini yıllar sonra tekrarladı. \"Çok uzun zamandır söylemiyordum\"",
+      "normalized_title": "melis sezen viral olan sozlerini yillar sonra tekrarladi cok uzun zamandir soylemiyordum",
+      "url": "https://www.ntv.com.tr/yasam/galeri-melis-sezen-viral-olan-sozlerini-yillar-sonra-tekrarladi-cok-uzun-zamandir-soylemiyordum-1755668",
+      "source": "ntv.com.tr",
+      "source_role": "publisher",
+      "source_domain": "ntv.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T13:16:20.900610+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "ntv.com.tr",
+          "source_domain": "ntv.com.tr",
+          "url": "https://www.ntv.com.tr/yasam/galeri-melis-sezen-viral-olan-sozlerini-yillar-sonra-tekrarladi-cok-uzun-zamandir-soylemiyordum-1755668",
+          "title": "Melis Sezen viral olan sözlerini yıllar sonra tekrarladı. \"Çok uzun zamandır söylemiyordum\""
+        }
+      ],
+      "publisher_domains": [
+        "ntv.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 2,
+      "discovery_item_count": 1,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.5,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
       "title": "Yeni Kuşak Müzisyenler: Can Ozan",
       "normalized_title": "yeni kusak muzisyenler can ozan",
       "url": "https://vogue.com.tr/muzik/yeni-kusak-muzisyenler-can-ozan",
@@ -496,7 +519,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.045535+00:00",
+      "collected_at": "2026-12-16T13:16:20.902446+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -512,9 +535,9 @@
         "vogue.com.tr"
       ],
       "publisher_count": 1,
-      "direct_article_count": 2,
+      "direct_article_count": 1,
       "event_member_count": 2,
-      "discovery_item_count": 0,
+      "discovery_item_count": 1,
       "latest_published_at": null,
       "age_hours": 48.0,
       "popularity_score": 10.5,
@@ -524,29 +547,66 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Yeşilçam'ın çocuk yıldızı 64 yaşında baba olmaya hazırlanıyor",
-      "normalized_title": "yesilcam in cocuk yildizi 64 yasinda baba olmaya hazirlaniyor",
-      "url": "https://www.sozcu.com.tr/yesilcam-in-cocuk-yildizi-64-yasinda-baba-olmaya-hazirlaniyor-p389992",
-      "source": "sozcu.com.tr",
+      "title": "Necati Arıcı'dan duygulandıran paylaşım: İyi ki seni sevmişim Şimal'im",
+      "normalized_title": "necati arici dan duygulandiran paylasim iyi ki seni sevmisim simal im",
+      "url": "https://www.hurriyet.com.tr/kelebek/hayat/necati-aricidan-duygulandiran-paylasim-iyi-ki-seni-sevmisim-simalim-43413791",
+      "source": "hurriyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "sozcu.com.tr",
+      "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.044129+00:00",
+      "collected_at": "2026-12-16T13:16:20.902798+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/yesilcam-in-cocuk-yildizi-64-yasinda-baba-olmaya-hazirlaniyor-p389992",
-          "title": "Yeşilçam'ın çocuk yıldızı 64 yaşında baba olmaya hazırlanıyor"
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/necati-aricidan-duygulandiran-paylasim-iyi-ki-seni-sevmisim-simalim-43413791",
+          "title": "Necati Arıcı'dan duygulandıran paylaşım: İyi ki seni sevmişim Şimal'im"
         }
       ],
       "publisher_domains": [
-        "sozcu.com.tr"
+        "hurriyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 2,
+      "discovery_item_count": 1,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.5,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Ekranların güzel oyuncusu Serra Pirinç hastanelik oldu!",
+      "normalized_title": "ekranlarin guzel oyuncusu serra pirinc hastanelik oldu",
+      "url": "https://www.haber3.com/foto-galeri/magazin/ekranlarin-guzel-oyuncusu-serra-pirinc-hastanelik-oldu-galeri-6270997",
+      "source": "haber3.com",
+      "source_role": "publisher",
+      "source_domain": "haber3.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T13:16:20.899727+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "haber3.com",
+          "source_domain": "haber3.com",
+          "url": "https://www.haber3.com/foto-galeri/magazin/ekranlarin-guzel-oyuncusu-serra-pirinc-hastanelik-oldu-galeri-6270997",
+          "title": "Ekranların güzel oyuncusu Serra Pirinç hastanelik oldu!"
+        }
+      ],
+      "publisher_domains": [
+        "haber3.com"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -561,29 +621,140 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Zeytin Dalı’nda Müge İplikçi’nin yeni konuğu Yekta Kopan",
-      "normalized_title": "zeytin dali nda muge iplikci nin yeni konugu yekta kopan",
-      "url": "https://www.edebiyathaber.net/zeytin-dalinda-muge-iplikcinin-yeni-konugu-yekta-kopan-2/",
-      "source": "edebiyathaber.net",
+      "title": "Serra Pirinç'ten üzen haber! 'Senenin son sürprizi' diyerek paylaştı",
+      "normalized_title": "serra pirinc ten uzen haber senenin son surprizi diyerek paylasti",
+      "url": "https://m.aksam.com.tr/venus/serra-pirincten-uzen-senenin-son-surprizi-diyerek-paylasti/haber-1722945",
+      "source": "m.aksam.com.tr",
       "source_role": "publisher",
-      "source_domain": "edebiyathaber.net",
+      "source_domain": "m.aksam.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.044212+00:00",
+      "collected_at": "2026-12-16T13:16:20.899799+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "edebiyathaber.net",
-          "source_domain": "edebiyathaber.net",
-          "url": "https://www.edebiyathaber.net/zeytin-dalinda-muge-iplikcinin-yeni-konugu-yekta-kopan-2/",
-          "title": "Zeytin Dalı’nda Müge İplikçi’nin yeni konuğu Yekta Kopan"
+          "source": "m.aksam.com.tr",
+          "source_domain": "m.aksam.com.tr",
+          "url": "https://m.aksam.com.tr/venus/serra-pirincten-uzen-senenin-son-surprizi-diyerek-paylasti/haber-1722945",
+          "title": "Serra Pirinç'ten üzen haber! 'Senenin son sürprizi' diyerek paylaştı"
         }
       ],
       "publisher_domains": [
-        "edebiyathaber.net"
+        "m.aksam.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Yeşilçam yıldızı miras yüzünden kriz yaşıyor! Vasiyetini açıkladı...",
+      "normalized_title": "yesilcam yildizi miras yuzunden kriz yasiyor vasiyetini acikladi",
+      "url": "https://www.yeniasir.com.tr/magazin/2026/12/16/yesilcam-yildizi-miras-yuzunden-kriz-yasiyor-vasiyetini-acikladi",
+      "source": "yeniasir.com.tr",
+      "source_role": "publisher",
+      "source_domain": "yeniasir.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T13:16:20.899937+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "yeniasir.com.tr",
+          "source_domain": "yeniasir.com.tr",
+          "url": "https://www.yeniasir.com.tr/magazin/2026/12/16/yesilcam-yildizi-miras-yuzunden-kriz-yasiyor-vasiyetini-acikladi",
+          "title": "Yeşilçam yıldızı miras yüzünden kriz yaşıyor! Vasiyetini açıkladı..."
+        }
+      ],
+      "publisher_domains": [
+        "yeniasir.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Brooklyn Müzesi’nden Arrakis’e: Zendaya’nın Iris van Herpen Elbisesinin Ardındaki Hikaye",
+      "normalized_title": "brooklyn muzesi nden arrakis e zendaya nin iris van herpen elbisesinin ardindaki hikaye",
+      "url": "https://vogue.com.tr/unlu-stili/brooklyn-muzesinden-arrakise-zendayanin-iris-van-herpen-elbisesinin-ardindaki-hikaye",
+      "source": "vogue.com.tr",
+      "source_role": "publisher",
+      "source_domain": "vogue.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T13:16:20.900190+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "vogue.com.tr",
+          "source_domain": "vogue.com.tr",
+          "url": "https://vogue.com.tr/unlu-stili/brooklyn-muzesinden-arrakise-zendayanin-iris-van-herpen-elbisesinin-ardindaki-hikaye",
+          "title": "Brooklyn Müzesi’nden Arrakis’e: Zendaya’nın Iris van Herpen Elbisesinin Ardındaki Hikaye"
+        }
+      ],
+      "publisher_domains": [
+        "vogue.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Menderes Samancılar'ın acı günü",
+      "normalized_title": "menderes samancilar in aci gunu",
+      "url": "https://www.cumhuriyet.com.tr/yasam/menderes-samancilar-in-aci-gunu-2565113",
+      "source": "cumhuriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "cumhuriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T13:16:20.900491+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/yasam/menderes-samancilar-in-aci-gunu-2565113",
+          "title": "Menderes Samancılar'ın acı günü"
+        }
+      ],
+      "publisher_domains": [
+        "cumhuriyet.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -607,7 +778,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.044260+00:00",
+      "collected_at": "2026-12-16T13:16:20.900536+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -644,7 +815,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.044434+00:00",
+      "collected_at": "2026-12-16T13:16:20.900681+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -672,29 +843,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Menderes Samancılar'ın acı günü",
-      "normalized_title": "menderes samancilar in aci gunu",
-      "url": "https://www.cumhuriyet.com.tr/yasam/menderes-samancilar-in-aci-gunu-2565113",
-      "source": "cumhuriyet.com.tr",
+      "title": "Ali Ağaoğlu 6. kez baba oldu",
+      "normalized_title": "ali agaoglu 6 kez baba oldu",
+      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ali-agaoglu-6-kez-baba-oldu-43413761",
+      "source": "hurriyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
+      "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.044485+00:00",
+      "collected_at": "2026-12-16T13:16:20.900806+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/yasam/menderes-samancilar-in-aci-gunu-2565113",
-          "title": "Menderes Samancılar'ın acı günü"
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ali-agaoglu-6-kez-baba-oldu-43413761",
+          "title": "Ali Ağaoğlu 6. kez baba oldu"
         }
       ],
       "publisher_domains": [
-        "cumhuriyet.com.tr"
+        "hurriyet.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -718,7 +889,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.044577+00:00",
+      "collected_at": "2026-12-16T13:16:20.900866+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -755,7 +926,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.044693+00:00",
+      "collected_at": "2026-12-16T13:16:20.900929+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -783,29 +954,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Teoman'dan yıllar sonra gelen itiraf: 'O defterleri kapattım'",
-      "normalized_title": "teoman dan yillar sonra gelen itiraf o defterleri kapattim",
-      "url": "https://www.cumhuriyet.com.tr/yasam/teoman-dan-yillar-sonra-gelen-itiraf-o-defterleri-kapattim-2565035",
-      "source": "cumhuriyet.com.tr",
+      "title": "Ali Ağaoğlu çocukları kim, anneleri kim? Ali Ağaoğlu'nun kaç çocuğu, kaç torunu var?",
+      "normalized_title": "ali agaoglu cocuklari kim anneleri kim ali agaoglu nun kac cocugu kac torunu var",
+      "url": "https://www.haberler.com/haber/ali-agaoglu-cocuklari-kim-anneleri-kim-ali-20524442-haberi/",
+      "source": "haberler.com",
       "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
+      "source_domain": "haberler.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.044778+00:00",
+      "collected_at": "2026-12-16T13:16:20.901001+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/yasam/teoman-dan-yillar-sonra-gelen-itiraf-o-defterleri-kapattim-2565035",
-          "title": "Teoman'dan yıllar sonra gelen itiraf: 'O defterleri kapattım'"
+          "source": "haberler.com",
+          "source_domain": "haberler.com",
+          "url": "https://www.haberler.com/haber/ali-agaoglu-cocuklari-kim-anneleri-kim-ali-20524442-haberi/",
+          "title": "Ali Ağaoğlu çocukları kim, anneleri kim? Ali Ağaoğlu'nun kaç çocuğu, kaç torunu var?"
         }
       ],
       "publisher_domains": [
-        "cumhuriyet.com.tr"
+        "haberler.com"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -820,29 +991,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Teoman, 20 Yıldır Aşk Şarkısı Yazmıyorum Dedi",
-      "normalized_title": "teoman 20 yildir ask sarkisi yazmiyorum dedi",
-      "url": "https://www.haberaktuel.com/teoman-20-yildir-ask-sarkisi-yazmiyorum-dedi-3545758",
-      "source": "haberaktuel.com",
+      "title": "Dizi sektörünün acımasız yönü: Poğaçayla kahvaltı",
+      "normalized_title": "dizi sektorunun acimasiz yonu pogacayla kahvalti",
+      "url": "https://notbir.com.tr/aktuel/dizi-sektorunun-acimasiz-yonu-pogacayla-kahvalti",
+      "source": "notbir.com.tr",
       "source_role": "publisher",
-      "source_domain": "haberaktuel.com",
+      "source_domain": "notbir.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.044861+00:00",
+      "collected_at": "2026-12-16T13:16:20.901133+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "haberaktuel.com",
-          "source_domain": "haberaktuel.com",
-          "url": "https://www.haberaktuel.com/teoman-20-yildir-ask-sarkisi-yazmiyorum-dedi-3545758",
-          "title": "Teoman, 20 Yıldır Aşk Şarkısı Yazmıyorum Dedi"
+          "source": "notbir.com.tr",
+          "source_domain": "notbir.com.tr",
+          "url": "https://notbir.com.tr/aktuel/dizi-sektorunun-acimasiz-yonu-pogacayla-kahvalti",
+          "title": "Dizi sektörünün acımasız yönü: Poğaçayla kahvaltı"
         }
       ],
       "publisher_domains": [
-        "haberaktuel.com"
+        "notbir.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -857,140 +1028,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Hailey Bieber ve Kendall Jenner Onayladı: Gösterişli Kolların Tam Zamanı",
-      "normalized_title": "hailey bieber ve kendall jenner onayladi gosterisli kollarin tam zamani",
-      "url": "https://vogue.com.tr/unlu-stili/hailey-bieber-ve-kendall-jenner-onayladi-gosterisli-kollarin-tam-zamani",
-      "source": "vogue.com.tr",
+      "title": "Ekin Türkmen ekrana dönüş şartını koydu! Teknik ekibin kahvaltısına tepki gösterdi",
+      "normalized_title": "ekin turkmen ekrana donus sartini koydu teknik ekibin kahvaltisina tepki gosterdi",
+      "url": "https://www.sondakika.com/haber/haber-ekin-turkmen-ekrana-donus-sartini-koydu-teknik-20518928/",
+      "source": "sondakika.com",
       "source_role": "publisher",
-      "source_domain": "vogue.com.tr",
+      "source_domain": "sondakika.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.044910+00:00",
+      "collected_at": "2026-12-16T13:16:20.901202+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "vogue.com.tr",
-          "source_domain": "vogue.com.tr",
-          "url": "https://vogue.com.tr/unlu-stili/hailey-bieber-ve-kendall-jenner-onayladi-gosterisli-kollarin-tam-zamani",
-          "title": "Hailey Bieber ve Kendall Jenner Onayladı: Gösterişli Kolların Tam Zamanı"
+          "source": "sondakika.com",
+          "source_domain": "sondakika.com",
+          "url": "https://www.sondakika.com/haber/haber-ekin-turkmen-ekrana-donus-sartini-koydu-teknik-20518928/",
+          "title": "Ekin Türkmen ekrana dönüş şartını koydu! Teknik ekibin kahvaltısına tepki gösterdi"
         }
       ],
       "publisher_domains": [
-        "vogue.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Derin Beşikçioğlu: Kaan Abi çocukluğumu bilir",
-      "normalized_title": "derin besikcioglu kaan abi cocuklugumu bilir",
-      "url": "https://www.hurriyet.com.tr/kelebek/hayat/derin-besikcioglu-kaan-abi-cocuklugumu-bilir-43413372",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.044950+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/derin-besikcioglu-kaan-abi-cocuklugumu-bilir-43413372",
-          "title": "Derin Beşikçioğlu: Kaan Abi çocukluğumu bilir"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Derin Beşikçioğlu'ndan Kaan Urgancıoğlu itirafı! “3 yaşımdan beri tanışıyoruz”",
-      "normalized_title": "derin besikcioglu ndan kaan urgancioglu itirafi 3 yasimdan beri tanisiyoruz",
-      "url": "https://www.cnnturk.com/magazin/derin-besikcioglundan-kaan-urgancioglu-itirafi-3-yasimdan-beri-tanisiyoruz-3506686",
-      "source": "cnnturk.com",
-      "source_role": "publisher",
-      "source_domain": "cnnturk.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.045004+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "cnnturk.com",
-          "source_domain": "cnnturk.com",
-          "url": "https://www.cnnturk.com/magazin/derin-besikcioglundan-kaan-urgancioglu-itirafi-3-yasimdan-beri-tanisiyoruz-3506686",
-          "title": "Derin Beşikçioğlu'ndan Kaan Urgancıoğlu itirafı! “3 yaşımdan beri tanışıyoruz”"
-        }
-      ],
-      "publisher_domains": [
-        "cnnturk.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Beşikçioğlu’nun prömiyerinde duygusal anlar ve notun gücü",
-      "normalized_title": "besikcioglu nun promiyerinde duygusal anlar ve notun gucu",
-      "url": "https://etvturkiye.com/besikcioglunun-promiyerinde-duygusal-anlar-ve-notun-gucu/12609",
-      "source": "etvturkiye.com",
-      "source_role": "publisher",
-      "source_domain": "etvturkiye.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.045049+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "etvturkiye.com",
-          "source_domain": "etvturkiye.com",
-          "url": "https://etvturkiye.com/besikcioglunun-promiyerinde-duygusal-anlar-ve-notun-gucu/12609",
-          "title": "Beşikçioğlu’nun prömiyerinde duygusal anlar ve notun gücü"
-        }
-      ],
-      "publisher_domains": [
-        "etvturkiye.com"
+        "sondakika.com"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -1014,7 +1074,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.045084+00:00",
+      "collected_at": "2026-12-16T13:16:20.901304+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1042,6 +1102,43 @@
       "coverage_label": "single_publisher"
     },
     {
+      "title": "Hailey Bieber ve Kendall Jenner Onayladı: Gösterişli Kolların Tam Zamanı",
+      "normalized_title": "hailey bieber ve kendall jenner onayladi gosterisli kollarin tam zamani",
+      "url": "https://vogue.com.tr/unlu-stili/hailey-bieber-ve-kendall-jenner-onayladi-gosterisli-kollarin-tam-zamani",
+      "source": "vogue.com.tr",
+      "source_role": "publisher",
+      "source_domain": "vogue.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-16T13:16:20.901366+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "vogue.com.tr",
+          "source_domain": "vogue.com.tr",
+          "url": "https://vogue.com.tr/unlu-stili/hailey-bieber-ve-kendall-jenner-onayladi-gosterisli-kollarin-tam-zamani",
+          "title": "Hailey Bieber ve Kendall Jenner Onayladı: Gösterişli Kolların Tam Zamanı"
+        }
+      ],
+      "publisher_domains": [
+        "vogue.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
       "title": "Binnaz Saktanber | Zeynep Bastık, 6 Mart’ta Royal Albert Hall’da konser verecek: “Müziğimiz, en az dizilerimiz kadar yurt dışında ilgi görebilir”",
       "normalized_title": "binnaz saktanber zeynep bastik 6 mart ta royal albert hall da konser verecek muzigimiz en az dizilerimiz kadar yurt disinda ilgi gorebilir",
       "url": "https://t24.com.tr/yazarlar/binnaz-saktanber/zeynep-bastik-6-martta-royal-albert-hallda-konser-verecek-muzigimiz-en-az-dizilerimiz-kadar-yurt-disinda-ilgi-gorebilir,60337",
@@ -1051,7 +1148,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.045161+00:00",
+      "collected_at": "2026-12-16T13:16:20.901701+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1088,7 +1185,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.045311+00:00",
+      "collected_at": "2026-12-16T13:16:20.901893+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1116,16 +1213,16 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Serpil Gül: Susuz Yaz ismi çok değerli",
-      "normalized_title": "serpil gul susuz yaz ismi cok degerli",
-      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/serpil-gul-susuz-yaz-ismi-cok-degerli-43414450",
+      "title": "Burcu Biricik'in kızı Luna ile orman hayali",
+      "normalized_title": "burcu biricik in kizi luna ile orman hayali",
+      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/burcu-biricikin-kizi-luna-ile-orman-hayali-43415735",
       "source": "hurriyet.com.tr",
       "source_role": "publisher",
       "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.045573+00:00",
+      "collected_at": "2026-12-16T13:16:20.901943+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1133,8 +1230,8 @@
         {
           "source": "hurriyet.com.tr",
           "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/serpil-gul-susuz-yaz-ismi-cok-degerli-43414450",
-          "title": "Serpil Gül: Susuz Yaz ismi çok değerli"
+          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/burcu-biricikin-kizi-luna-ile-orman-hayali-43415735",
+          "title": "Burcu Biricik'in kızı Luna ile orman hayali"
         }
       ],
       "publisher_domains": [
@@ -1153,140 +1250,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Ayça Ayşin Turan gecenin en güzeli oldu! Siyahlar içinde tam not aldı",
-      "normalized_title": "ayca aysin turan gecenin en guzeli oldu siyahlar icinde tam not aldi",
-      "url": "https://www.gazetegercek.com.tr/ayca-aysin-turan-gecenin-en-guzeli-oldu-siyahlar-icinde-tam-not-aldi/246824",
-      "source": "gazetegercek.com.tr",
+      "title": "1 otomobil, 10 fidan ile ağaçlandırma seferberliğinde 1,4 milyon fidana ulaşıldı",
+      "normalized_title": "1 otomobil 10 fidan ile agaclandirma seferberliginde 1 4 milyon fidana ulasildi",
+      "url": "https://yerel-haberler.haberturk.com/bursa-haberleri/1-otomobil-10-fidan-ile-agaclandirma-seferberliginde-1-4-milyon-fidana-ulasildi-119552277",
+      "source": "yerel-haberler.haberturk.com",
       "source_role": "publisher",
-      "source_domain": "gazetegercek.com.tr",
+      "source_domain": "yerel-haberler.haberturk.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.045775+00:00",
+      "collected_at": "2026-12-16T13:16:20.902009+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "gazetegercek.com.tr",
-          "source_domain": "gazetegercek.com.tr",
-          "url": "https://www.gazetegercek.com.tr/ayca-aysin-turan-gecenin-en-guzeli-oldu-siyahlar-icinde-tam-not-aldi/246824",
-          "title": "Ayça Ayşin Turan gecenin en güzeli oldu! Siyahlar içinde tam not aldı"
+          "source": "yerel-haberler.haberturk.com",
+          "source_domain": "yerel-haberler.haberturk.com",
+          "url": "https://yerel-haberler.haberturk.com/bursa-haberleri/1-otomobil-10-fidan-ile-agaclandirma-seferberliginde-1-4-milyon-fidana-ulasildi-119552277",
+          "title": "1 otomobil, 10 fidan ile ağaçlandırma seferberliğinde 1,4 milyon fidana ulaşıldı"
         }
       ],
       "publisher_domains": [
-        "gazetegercek.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Şimal’in eşi Necati Arıcı kimdir, nereli? Necati Arıcı kaç yaşında?",
-      "normalized_title": "simal in esi necati arici kimdir nereli necati arici kac yasinda",
-      "url": "https://www.hurriyet.com.tr/bilgi/necati-arici-kimdir-nereli-simalin-esi-necati-arici-kac-yasinda-43414244",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.045907+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/bilgi/necati-arici-kimdir-nereli-simalin-esi-necati-arici-kac-yasinda-43414244",
-          "title": "Şimal’in eşi Necati Arıcı kimdir, nereli? Necati Arıcı kaç yaşında?"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Şarkıcı Şimal 39 yaşında hayatını kaybetmişti: Eşinin sözleri yürek burktu",
-      "normalized_title": "sarkici simal 39 yasinda hayatini kaybetmisti esinin sozleri yurek burktu",
-      "url": "https://www.sozcu.com.tr/sarkici-simal-39-yasinda-hayatini-kaybetmisti-esinin-sozleri-yurek-burktu-p389712",
-      "source": "sozcu.com.tr",
-      "source_role": "publisher",
-      "source_domain": "sozcu.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.045955+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/sarkici-simal-39-yasinda-hayatini-kaybetmisti-esinin-sozleri-yurek-burktu-p389712",
-          "title": "Şarkıcı Şimal 39 yaşında hayatını kaybetmişti: Eşinin sözleri yürek burktu"
-        }
-      ],
-      "publisher_domains": [
-        "sozcu.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Pascal Nouma hüngür hüngür ağladı: Çocuklarından duygulandıran sürpriz",
-      "normalized_title": "pascal nouma hungur hungur agladi cocuklarindan duygulandiran surpriz",
-      "url": "https://www.sozcu.com.tr/pascal-nouma-hungur-hungur-agladi-cocuklarindan-duygulandiran-surpriz-p389422",
-      "source": "sozcu.com.tr",
-      "source_role": "publisher",
-      "source_domain": "sozcu.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-16T06:05:10.046042+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/pascal-nouma-hungur-hungur-agladi-cocuklarindan-duygulandiran-surpriz-p389422",
-          "title": "Pascal Nouma hüngür hüngür ağladı: Çocuklarından duygulandıran sürpriz"
-        }
-      ],
-      "publisher_domains": [
-        "sozcu.com.tr"
+        "yerel-haberler.haberturk.com"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
