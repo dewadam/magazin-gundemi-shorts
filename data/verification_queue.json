@@ -1,247 +1,55 @@
 {
-  "generated_at": "2026-12-17T13:36:47.909978+00:00",
+  "generated_at": "2026-12-17T18:01:21.532007+00:00",
   "checked_count": 3,
   "publication_approved_count": 0,
   "note": "Başlık ve özet benzerliği geniş bir manuel inceleme aday listesi üretir. Adaylar haber doğrulaması, bağımsız teyit veya yayın onayı değildir.",
   "items": [
     {
-      "title": "New York Times, yılın komedi performanslarını seçti: 'Otoriterliğe en iyi yanıt' Deniz Göktaş'tan",
-      "normalized_title": "new york times yilin komedi performanslarini secti otoriterlige en iyi yanit deniz goktas tan",
-      "url": "https://gazeteoksijen.com/turkiye/new-york-times-yilin-komedi-performanslarini-secti-otoriterlige-en-iyi-yanit-deniz-goktastan-299743",
-      "source": "gazeteoksijen.com",
+      "title": "Kadir İnanır'ın Vasiyeti Açıklandı, Mirasını Kimse Bıraktı? Ailesinden İtiraz",
+      "normalized_title": "kadir inanir in vasiyeti aciklandi mirasini kimse birakti ailesinden itiraz",
+      "url": "https://www.memurlar.net/album/28584/kadir-inanir-in-vasiyeti-aciklandi-mirasini-kimse-birakti-ailesinden-itiraz.html",
+      "source": "memurlar.net",
       "source_role": "publisher",
-      "source_domain": "gazeteoksijen.com",
+      "source_domain": "memurlar.net",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-17T13:36:10.688301+00:00",
+      "collected_at": "2026-12-17T18:00:43.083165+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "tr.euronews.com",
-          "source_domain": "tr.euronews.com",
-          "url": "https://tr.euronews.com/2026/12/17/deniz-goktas-new-york-timesin-2026-komedi-seckisinde-otoriterlige-en-iyi-yanit",
-          "title": "Deniz Göktaş, NYT'nin komedi seçkisinde: 'Otoriterliğe en iyi yanıt'"
-        },
-        {
-          "source": "gazeteoksijen.com",
-          "source_domain": "gazeteoksijen.com",
-          "url": "https://gazeteoksijen.com/turkiye/new-york-times-yilin-komedi-performanslarini-secti-otoriterlige-en-iyi-yanit-deniz-goktastan-299743",
-          "title": "New York Times, yılın komedi performanslarını seçti: 'Otoriterliğe en iyi yanıt' Deniz Göktaş'tan"
-        },
-        {
-          "source": "diken.com.tr",
-          "source_domain": "diken.com.tr",
-          "url": "https://www.diken.com.tr/deniz-goktas-new-york-timesin-yilin-komedileri-seckisinde-otoriterlige-en-iyi-yanit/",
-          "title": "Deniz Göktaş New York Times'ın 'yılın komedileri' seçkisinde: Otoriterliğe en iyi yanıt"
-        }
-      ],
-      "publisher_domains": [
-        "diken.com.tr",
-        "gazeteoksijen.com",
-        "tr.euronews.com"
-      ],
-      "publisher_count": 3,
-      "direct_article_count": 3,
-      "event_member_count": 3,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 30.0,
-      "possible_syndication": false,
-      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher",
-      "source_page_check": {
-        "reachable": false,
-        "http_status": 403,
-        "page_title": "",
-        "og_title": "",
-        "description": "",
-        "error": "HTTP 403"
-      },
-      "independent_source_matches": [
-        {
-          "source": "tr.euronews.com",
-          "source_domain": "tr.euronews.com",
-          "title": "Deniz Göktaş, NYT'nin komedi seçkisinde: 'Otoriterliğe en iyi yanıt'",
-          "summary": "",
-          "url": "https://tr.euronews.com/2026/12/17/deniz-goktas-new-york-timesin-2026-komedi-seckisinde-otoriterlige-en-iyi-yanit",
-          "match_score": 0.52,
-          "shared_keywords": [
-            "deniz",
-            "goktas",
-            "iyi",
-            "komedi",
-            "otoriterlige",
-            "yan"
-          ],
-          "match_basis": "title_and_context",
-          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
-        },
-        {
-          "source": "diken.com.tr",
-          "source_domain": "diken.com.tr",
-          "title": "Deniz Göktaş New York Times'ın 'yılın komedileri' seçkisinde: Otoriterliğe en iyi yanıt",
-          "summary": "",
-          "url": "https://www.diken.com.tr/deniz-goktas-new-york-timesin-yilin-komedileri-seckisinde-otoriterlige-en-iyi-yanit/",
-          "match_score": 0.65,
-          "shared_keywords": [
-            "deniz",
-            "goktas",
-            "iyi",
-            "new",
-            "otoriterlige",
-            "times",
-            "yan",
-            "york"
-          ],
-          "match_basis": "title_and_context",
-          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
-        }
-      ],
-      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
-    },
-    {
-      "title": "Pelin Karahan'dan Kavak Yelleri İtirafı! \"Hala Aslı Diye Sesleniyorlar, Duygulanıyorum\"",
-      "normalized_title": "pelin karahan dan kavak yelleri itirafi hala asli diye sesleniyorlar duygulaniyorum",
-      "url": "https://www.gecce.com.tr/haber/pelin-karahandan-kavak-yelleri-itirafi-hala-asli-diye-sesleniyorlar-duygulaniyorum-334559.html",
-      "source": "gecce.com.tr",
-      "source_role": "publisher",
-      "source_domain": "gecce.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-17T13:36:10.689098+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "sabah.com.tr",
-          "source_domain": "sabah.com.tr",
-          "url": "https://www.sabah.com.tr/trend/galeri/magazin/pelin-karahandan-yillar-sonra-gelen-kavak-yelleri-itirafi-hala-duygulaniyorum",
-          "title": "Pelin Karahan’dan yıllar sonra gelen Kavak Yelleri itirafı: Hala duygulanıyorum!"
-        },
-        {
-          "source": "gecce.com.tr",
-          "source_domain": "gecce.com.tr",
-          "url": "https://www.gecce.com.tr/haber/pelin-karahandan-kavak-yelleri-itirafi-hala-asli-diye-sesleniyorlar-duygulaniyorum-334559.html",
-          "title": "Pelin Karahan'dan Kavak Yelleri İtirafı! \"Hala Aslı Diye Sesleniyorlar, Duygulanıyorum\""
-        },
-        {
-          "source": "izgazete.net",
-          "source_domain": "izgazete.net",
-          "url": "https://www.izgazete.net/oyuncu-pelin-karahandan-kavak-yelleri-itirafi",
-          "title": "Oyuncu Pelin Karahan'dan 'Kavak Yelleri' itirafı!"
-        }
-      ],
-      "publisher_domains": [
-        "gecce.com.tr",
-        "izgazete.net",
-        "sabah.com.tr"
-      ],
-      "publisher_count": 3,
-      "direct_article_count": 3,
-      "event_member_count": 3,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 30.0,
-      "possible_syndication": false,
-      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher",
-      "source_page_check": {
-        "reachable": true,
-        "http_status": 200,
-        "page_title": "Pelin Karahan'dan Kavak Yelleri İtirafı! \"Hala Aslı Diye Sesleniyorlar, Duygulanıyorum\" - Gecce Magazin Haberleri",
-        "og_title": "Pelin Karahan'dan Kavak Yelleri İtirafı! \"Hala Aslı Diye Sesleniyorlar, Duygulanıyorum\"",
-        "description": "Katıldığı etkinlikte konuşan Pelin Karahan, Kavak Yelleri dizisindeki Aslı karakterini hatırlatarak \"Hala Aslı diye sesleniyorlar, duygulanıyorum\" dedi.",
-        "error": null
-      },
-      "independent_source_matches": [
-        {
-          "source": "sabah.com.tr",
-          "source_domain": "sabah.com.tr",
-          "title": "Pelin Karahan’dan yıllar sonra gelen Kavak Yelleri itirafı: Hala duygulanıyorum!",
-          "summary": "",
-          "url": "https://www.sabah.com.tr/trend/galeri/magazin/pelin-karahandan-yillar-sonra-gelen-kavak-yelleri-itirafi-hala-duygulaniyorum",
-          "match_score": 0.67,
-          "shared_keywords": [
-            "duygulan",
-            "hala",
-            "itiraf",
-            "karahan",
-            "kavak",
-            "pelin",
-            "yelleri",
-            "yorum"
-          ],
-          "match_basis": "title_and_context",
-          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
-        },
-        {
-          "source": "izgazete.net",
-          "source_domain": "izgazete.net",
-          "title": "Oyuncu Pelin Karahan'dan 'Kavak Yelleri' itirafı!",
-          "summary": "",
-          "url": "https://www.izgazete.net/oyuncu-pelin-karahandan-kavak-yelleri-itirafi",
-          "match_score": 0.74,
-          "shared_keywords": [
-            "itiraf",
-            "karahan",
-            "kavak",
-            "pelin",
-            "yelleri"
-          ],
-          "match_basis": "title_and_context",
-          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
-        }
-      ],
-      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
-    },
-    {
-      "title": "Kadir İnanır'ın vasiyeti açıklandı, mirasını kime bıraktı? Ailesinden itiraz",
-      "normalized_title": "kadir inanir in vasiyeti aciklandi mirasini kime birakti ailesinden itiraz",
-      "url": "https://www.ntv.com.tr/yasam/galeri-kadir-inanirin-vasiyeti-aciklandi-mirasini-kime-birakti-ailesinden-itiraz-1755935",
-      "source": "ntv.com.tr",
-      "source_role": "publisher",
-      "source_domain": "ntv.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-17T13:36:10.688592+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/galeri-kadir-inanirin-vasiyeti-aciklandi-mirasini-kime-birakti-ailesinden-itiraz-1755935",
-          "title": "Kadir İnanır'ın vasiyeti açıklandı, mirasını kime bıraktı? Ailesinden itiraz"
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/kadir-inanirin-vasiyeti-aciklandi-43417074",
+          "title": "Kadir İnanır'ın vasiyeti açıklandı!"
         },
         {
           "source": "milliyet.com.tr",
           "source_domain": "milliyet.com.tr",
           "url": "https://www.milliyet.com.tr/magazin/son-dakika-kadir-inanirin-mirasini-kime-biraktigi-belli-oldu-7723477",
           "title": "KADİR İNANIR VASİYETİ: Kadir İnanır'ın mirasını kime bıraktığı belli oldu"
+        },
+        {
+          "source": "memurlar.net",
+          "source_domain": "memurlar.net",
+          "url": "https://www.memurlar.net/album/28584/kadir-inanir-in-vasiyeti-aciklandi-mirasini-kimse-birakti-ailesinden-itiraz.html",
+          "title": "Kadir İnanır'ın Vasiyeti Açıklandı, Mirasını Kimse Bıraktı? Ailesinden İtiraz"
         }
       ],
       "publisher_domains": [
-        "milliyet.com.tr",
-        "ntv.com.tr"
+        "hurriyet.com.tr",
+        "memurlar.net",
+        "milliyet.com.tr"
       ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
+      "publisher_count": 3,
+      "direct_article_count": 3,
       "event_member_count": 3,
-      "discovery_item_count": 1,
+      "discovery_item_count": 0,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 20.5,
+      "popularity_score": 30.0,
       "possible_syndication": false,
       "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
       "publication_approved": false,
@@ -249,26 +57,180 @@
       "source_page_check": {
         "reachable": true,
         "http_status": 200,
-        "page_title": "Kadir İnanır'ın vasiyeti açıklandı. Kadir İnanır mirasını kime bıraktı, mal varlığı ne kadar?  | NTV Haber",
-        "og_title": "Kadir İnanır'ın vasiyeti açıklandı. Kadir İnanır mirasını kime bıraktı, mal varlığı ne kadar?  | NTV Haber",
-        "description": "Türk sinemasının efsane ismi Kadir İnanır'ın vefatının ardından aylardır merakla beklenen vasiyetnamesi, Beykoz Adliyesi'nde görülen duruşmada açıldı. Usta sanatçının yaklaşık 1 milyar lira değerindeki tüm gayrimenkullerini, banka birikimlerini, araçlarını ve telif haklarını 27 yıllık hayat arkadaşı Jülide Kural'a bıraktığı ortaya çıktı. Kararın okunmasının ardından adliye çıkışında konuşan yasal mirasçılar ise vasiyetnameye itiraz ederek iptal davası açacaklarını duyurdu.",
+        "page_title": "Kadir İnanır'ın Vasiyeti Açıklandı, Mirasını Kimse Bıraktı? Ailesinden İtiraz - Foto Galeri - Memurlar.Net",
+        "og_title": "Kadir İnanır'ın vasiyeti açıklandı, mirasını kimse bıraktı? Ailesinden itiraz",
+        "description": "Yeşilçam'ın usta ismi Kadir İnanır'ın tartışmalı vasiyeti açıklandı. 77 yaşında hayatını kaybeden İnanır?ın vasiyetnamesi Beykoz Adliyesi?nde görülen duruşmada okundu.",
         "error": null
       },
       "independent_source_matches": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "title": "Kadir İnanır'ın vasiyeti açıklandı!",
+          "summary": "",
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/kadir-inanirin-vasiyeti-aciklandi-43417074",
+          "match_score": 0.73,
+          "shared_keywords": [
+            "inan",
+            "kadir",
+            "kland",
+            "vasiyeti"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        },
         {
           "source": "milliyet.com.tr",
           "source_domain": "milliyet.com.tr",
           "title": "KADİR İNANIR VASİYETİ: Kadir İnanır'ın mirasını kime bıraktığı belli oldu",
           "summary": "",
           "url": "https://www.milliyet.com.tr/magazin/son-dakika-kadir-inanirin-mirasini-kime-biraktigi-belli-oldu-7723477",
-          "match_score": 0.59,
+          "match_score": 0.49,
           "shared_keywords": [
             "inan",
             "kadir",
-            "kime",
             "miras",
             "rakt",
             "vasiyeti"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        }
+      ],
+      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
+    },
+    {
+      "title": "Babaya en acı veda: Ferhat Göçer, Ömür Gedik'in gözyaşlarına ortak oldu",
+      "normalized_title": "babaya en aci veda ferhat gocer omur gedik in gozyaslarina ortak oldu",
+      "url": "https://www.sozcu.com.tr/babaya-en-aci-veda-ferhat-gocer-omur-gedik-in-gozyaslarina-ortak-oldu-p390445",
+      "source": "sozcu.com.tr",
+      "source_role": "publisher",
+      "source_domain": "sozcu.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-17T18:00:43.083316+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/babaya-en-aci-veda-ferhat-gocer-omur-gedik-in-gozyaslarina-ortak-oldu-p390445",
+          "title": "Babaya en acı veda: Ferhat Göçer, Ömür Gedik'in gözyaşlarına ortak oldu"
+        },
+        {
+          "source": "kralmuzik.com.tr",
+          "source_domain": "kralmuzik.com.tr",
+          "url": "https://www.kralmuzik.com.tr/haberler/omur-gedikin-aci-gunu",
+          "title": "ÖMÜR GEDİK'İN ACI GÜNÜ..."
+        }
+      ],
+      "publisher_domains": [
+        "kralmuzik.com.tr",
+        "sozcu.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher",
+      "source_page_check": {
+        "reachable": true,
+        "http_status": 200,
+        "page_title": "Babaya en acı veda: Ferhat Göçer, Ömür Gedik'in gözyaşlarına ortak oldu - Sözcü",
+        "og_title": "Babaya en acı veda: Ferhat Göçer, Ömür Gedik'in gözyaşlarına ortak oldu - Sözcü Gazetesi",
+        "description": "Şarkıcı Ömür Gedik, babası Abdullah Timur Ülküer'in vefatıyla büyük üzüntü yaşadı. Acılı günde Gedik'i yalnız bırakmayan hayat arkadaşı Ferhat Göçer'in de törende gözyaşlarına hakim olamadığı görüldü.",
+        "error": null
+      },
+      "independent_source_matches": [
+        {
+          "source": "kralmuzik.com.tr",
+          "source_domain": "kralmuzik.com.tr",
+          "title": "ÖMÜR GEDİK'İN ACI GÜNÜ...",
+          "summary": "",
+          "url": "https://www.kralmuzik.com.tr/haberler/omur-gedikin-aci-gunu",
+          "match_score": 0.36,
+          "shared_keywords": [
+            "gedik",
+            "omur"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        }
+      ],
+      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
+    },
+    {
+      "title": "Tuba Ünsal: Ciddi bir hastalığım var",
+      "normalized_title": "tuba unsal ciddi bir hastaligim var",
+      "url": "https://www.haberturk.com/magazin/tuba-unsal-ciddi-bir-hastaligim-var-3935292",
+      "source": "haberturk.com",
+      "source_role": "publisher",
+      "source_domain": "haberturk.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-17T18:00:43.083807+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ciddi-bir-hastaligim-var-43417113",
+          "title": "Ciddi bir hastalığım var"
+        },
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/tuba-unsal-ciddi-bir-hastaligim-var-3935292",
+          "title": "Tuba Ünsal: Ciddi bir hastalığım var"
+        }
+      ],
+      "publisher_domains": [
+        "haberturk.com",
+        "hurriyet.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher",
+      "source_page_check": {
+        "reachable": true,
+        "http_status": 200,
+        "page_title": "Tuba Ünsal: Ciddi bir hastalığım var - Magazin Haberleri - Habertürk",
+        "og_title": "Tuba Ünsal: Ciddi bir hastalığım var",
+        "description": "18 yıldır Ailevi Akdeniz Ateşi (FMF) ile mücadele eden ve geçtiğimiz haftalarda katıldığı bir festivalde atak geçiren oyuncu Tuba Ünsal, \"Ciddi bir hastalığım var\" diyerek rahatsızlığı hakkında konuştu",
+        "error": null
+      },
+      "independent_source_matches": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "title": "Ciddi bir hastalığım var",
+          "summary": "",
+          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ciddi-bir-hastaligim-var-43417113",
+          "match_score": 0.72,
+          "shared_keywords": [
+            "ciddi",
+            "hastal",
+            "var"
           ],
           "match_basis": "title_and_context",
           "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
