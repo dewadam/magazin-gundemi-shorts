@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-20T12:43:56.901459+00:00",
-  "candidate_count": 59,
-  "event_group_count": 50,
-  "multi_publisher_event_count": 4,
+  "generated_at": "2026-12-20T17:29:50.307620+00:00",
+  "candidate_count": 60,
+  "event_group_count": 48,
+  "multi_publisher_event_count": 7,
   "selection_count": 3,
   "target_count": 3,
   "note": "Trend score is a heuristic proxy based on distinct publisher coverage, discovery-feed repetition and recency; it is not a measured view/share count. Selected items still require verification and visual-rights review.",
   "items": [
     {
-      "title": "Hülya Avşar ile Murat Dalkılıç arasında \"Kanlı Nigar\" krizi; yapımcı Onurcan Taş: Herkesin taşın altına elini koyması gerekiyor",
-      "normalized_title": "hulya avsar ile murat dalkilic arasinda kanli nigar krizi yapimci onurcan tas herkesin tasin altina elini koymasi gerekiyor",
-      "url": "https://t24.com.tr/magazin/hulya-avsar-ile-murat-dalkilic-arasinda-kanli-nigar-krizi-yapimci-onurcan-tas-herkesin-tasin-altina-elini-koymasi-gerekiyor,1365174",
-      "source": "t24.com.tr",
+      "title": "Bülent Ersoy, Diyarbakır'da halay başı oldu Ersoy'dan Diyarbakır'a övgü: \"Ne kadar modern bir yer\"",
+      "normalized_title": "bulent ersoy diyarbakir da halay basi oldu ersoy dan diyarbakir a ovgu ne kadar modern bir yer",
+      "url": "https://yerel-haberler.haberturk.com/diyarbakir-haberleri/bulent-ersoy-diyarbakirda-halay-basi-oldu-ersoydan-diyarbakira-ovgu-ne-kadar-modern-bir-119556979",
+      "source": "yerel-haberler.haberturk.com",
       "source_role": "publisher",
-      "source_domain": "t24.com.tr",
+      "source_domain": "yerel-haberler.haberturk.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.177818+00:00",
+      "collected_at": "2026-12-20T17:29:15.498203+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/yasam/hulya-avsar-ve-murat-dalkilic-tan-aciklama-kanli-nigar-oyunu-durduruldu-2566223",
-          "title": "Hülya Avşar ve Murat Dalkılıç'tan açıklama: Kanlı Nigar oyunu durduruldu"
+          "source": "yerel-haberler.haberturk.com",
+          "source_domain": "yerel-haberler.haberturk.com",
+          "url": "https://yerel-haberler.haberturk.com/diyarbakir-haberleri/bulent-ersoy-diyarbakirda-halay-basi-oldu-ersoydan-diyarbakira-ovgu-ne-kadar-modern-bir-119556979",
+          "title": "Bülent Ersoy, Diyarbakır'da halay başı oldu Ersoy'dan Diyarbakır'a övgü: \"Ne kadar modern bir yer\""
         },
         {
-          "source": "t24.com.tr",
-          "source_domain": "t24.com.tr",
-          "url": "https://t24.com.tr/magazin/hulya-avsar-ile-murat-dalkilic-arasinda-kanli-nigar-krizi-yapimci-onurcan-tas-herkesin-tasin-altina-elini-koymasi-gerekiyor,1365174",
-          "title": "Hülya Avşar ile Murat Dalkılıç arasında \"Kanlı Nigar\" krizi; yapımcı Onurcan Taş: Herkesin taşın altına elini koyması gerekiyor"
+          "source": "odatv.com",
+          "source_domain": "odatv.com",
+          "url": "https://www.odatv.com/magazin/bulent-ersoy-diyarbakirda-halaybasi-oldu-sozleri-geceye-damga-vurdu-120176133",
+          "title": "Bülent Ersoy Diyarbakır'da halaybaşı oldu: Sözleri geceye damga vurdu"
         }
       ],
       "publisher_domains": [
-        "cumhuriyet.com.tr",
-        "t24.com.tr"
+        "odatv.com",
+        "yerel-haberler.haberturk.com"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -52,78 +52,92 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Özcan Deniz: Borç batağı içindeyim, 30 yıllık birikimimi kaybettim",
-      "normalized_title": "ozcan deniz borc batagi icindeyim 30 yillik birikimimi kaybettim",
-      "url": "https://www.ntv.com.tr/yasam/galeri-ozcan-deniz-borc-batagi-icindeyim-30-yillik-birikimimi-kaybettim-1756394",
-      "source": "ntv.com.tr",
+      "title": "Scarlett Johansson: Robert Pattinson'la birlikte çalışmak istediğim için bu filmdeyim",
+      "normalized_title": "scarlett johansson robert pattinson la birlikte calismak istedigim icin bu filmdeyim",
+      "url": "https://www.haberturk.com/magazin/scarlett-johansson-robert-pattinson-la-birlikte-calismak-istedigim-icin-bu-filmdeyim-3936420",
+      "source": "haberturk.com",
       "source_role": "publisher",
-      "source_domain": "ntv.com.tr",
+      "source_domain": "haberturk.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.175312+00:00",
+      "collected_at": "2026-12-20T17:29:15.499424+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/galeri-ozcan-deniz-borc-batagi-icindeyim-30-yillik-birikimimi-kaybettim-1756394",
-          "title": "Özcan Deniz: Borç batağı içindeyim, 30 yıllık birikimimi kaybettim"
+          "source": "indyturk.com",
+          "source_domain": "indyturk.com",
+          "url": "https://www.indyturk.com/node/786672/k%C3%BClt%C3%BCr/scarlett-johanssondan-robert-pattinson-itiraf%C4%B1",
+          "title": "Scarlett Johansson'dan Robert Pattinson itirafı"
+        },
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/scarlett-johansson-robert-pattinson-la-birlikte-calismak-istedigim-icin-bu-filmdeyim-3936420",
+          "title": "Scarlett Johansson: Robert Pattinson'la birlikte çalışmak istediğim için bu filmdeyim"
         }
       ],
       "publisher_domains": [
-        "ntv.com.tr"
+        "haberturk.com",
+        "indyturk.com"
       ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
       "discovery_item_count": 0,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 10.0,
+      "popularity_score": 20.0,
       "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
-      "coverage_label": "single_publisher"
+      "coverage_label": "multi_publisher"
     },
     {
-      "title": "Özcan Deniz’in 30 yıllık birikimi böyle eridi: “O cümleyi kurduğum an kıyamet koptu”",
-      "normalized_title": "ozcan deniz in 30 yillik birikimi boyle eridi o cumleyi kurdugum an kiyamet koptu",
-      "url": "https://www.sozcu.com.tr/ozcan-deniz-in-30-yillik-birikimi-boyle-eridi-o-cumleyi-kurdugum-an-kiyamet-koptu-p392123",
-      "source": "sozcu.com.tr",
+      "title": "Scarlett Johansson \"The Batman Part II\" Kadrosuna Neden Katıldı? Beklenmedik Robert Pattinson İtirafı!",
+      "normalized_title": "scarlett johansson the batman part ii kadrosuna neden katildi beklenmedik robert pattinson itirafi",
+      "url": "https://www.beyazperde.com/haberler/filmler/haberler-1000238115/",
+      "source": "beyazperde.com",
       "source_role": "publisher",
-      "source_domain": "sozcu.com.tr",
+      "source_domain": "beyazperde.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.175412+00:00",
+      "collected_at": "2026-12-20T17:29:15.499477+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/ozcan-deniz-in-30-yillik-birikimi-boyle-eridi-o-cumleyi-kurdugum-an-kiyamet-koptu-p392123",
-          "title": "Özcan Deniz’in 30 yıllık birikimi böyle eridi: “O cümleyi kurduğum an kıyamet koptu”"
+          "source": "beyazperde.com",
+          "source_domain": "beyazperde.com",
+          "url": "https://www.beyazperde.com/haberler/filmler/haberler-1000238115/",
+          "title": "Scarlett Johansson \"The Batman Part II\" Kadrosuna Neden Katıldı? Beklenmedik Robert Pattinson İtirafı!"
+        },
+        {
+          "source": "merlininkazani.com",
+          "source_domain": "merlininkazani.com",
+          "url": "https://www.merlininkazani.com/scarlett-johansson-the-batman-part-ii-rolu-hakkinda-sessizligini-bozdu-sinema-265156",
+          "title": "Scarlett Johansson The Batman: Part II Rolü Hakkında Sessizliğini Bozdu"
         }
       ],
       "publisher_domains": [
-        "sozcu.com.tr"
+        "beyazperde.com",
+        "merlininkazani.com"
       ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
       "discovery_item_count": 0,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 10.0,
+      "popularity_score": 20.0,
       "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
-      "coverage_label": "single_publisher"
+      "coverage_label": "multi_publisher"
     }
   ],
   "event_groups_preview": [
@@ -137,7 +151,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.177313+00:00",
+      "collected_at": "2026-12-20T17:29:15.499795+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -179,6 +193,50 @@
       "coverage_label": "multi_publisher"
     },
     {
+      "title": "Bülent Ersoy, Diyarbakır'da halay başı oldu Ersoy'dan Diyarbakır'a övgü: \"Ne kadar modern bir yer\"",
+      "normalized_title": "bulent ersoy diyarbakir da halay basi oldu ersoy dan diyarbakir a ovgu ne kadar modern bir yer",
+      "url": "https://yerel-haberler.haberturk.com/diyarbakir-haberleri/bulent-ersoy-diyarbakirda-halay-basi-oldu-ersoydan-diyarbakira-ovgu-ne-kadar-modern-bir-119556979",
+      "source": "yerel-haberler.haberturk.com",
+      "source_role": "publisher",
+      "source_domain": "yerel-haberler.haberturk.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-20T17:29:15.498203+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "yerel-haberler.haberturk.com",
+          "source_domain": "yerel-haberler.haberturk.com",
+          "url": "https://yerel-haberler.haberturk.com/diyarbakir-haberleri/bulent-ersoy-diyarbakirda-halay-basi-oldu-ersoydan-diyarbakira-ovgu-ne-kadar-modern-bir-119556979",
+          "title": "Bülent Ersoy, Diyarbakır'da halay başı oldu Ersoy'dan Diyarbakır'a övgü: \"Ne kadar modern bir yer\""
+        },
+        {
+          "source": "odatv.com",
+          "source_domain": "odatv.com",
+          "url": "https://www.odatv.com/magazin/bulent-ersoy-diyarbakirda-halaybasi-oldu-sozleri-geceye-damga-vurdu-120176133",
+          "title": "Bülent Ersoy Diyarbakır'da halaybaşı oldu: Sözleri geceye damga vurdu"
+        }
+      ],
+      "publisher_domains": [
+        "odatv.com",
+        "yerel-haberler.haberturk.com"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
       "title": "MHP Genel Başkanı Bahçeli’den vefat eden Nesrin Yaşar için taziye mesajı İhlas Haber Ajansı",
       "normalized_title": "mhp genel baskani bahceli den vefat eden nesrin yasar icin taziye mesaji ihlas haber ajansi",
       "url": "https://www.iha.com.tr/ankara-haberleri/mhp-genel-baskani-bahceliden-vefat-eden-nesrin-yasar-icin-taziye-mesaji-533812724",
@@ -188,7 +246,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.176012+00:00",
+      "collected_at": "2026-12-20T17:29:15.498685+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -223,6 +281,94 @@
       "coverage_label": "multi_publisher"
     },
     {
+      "title": "Scarlett Johansson: Robert Pattinson'la birlikte çalışmak istediğim için bu filmdeyim",
+      "normalized_title": "scarlett johansson robert pattinson la birlikte calismak istedigim icin bu filmdeyim",
+      "url": "https://www.haberturk.com/magazin/scarlett-johansson-robert-pattinson-la-birlikte-calismak-istedigim-icin-bu-filmdeyim-3936420",
+      "source": "haberturk.com",
+      "source_role": "publisher",
+      "source_domain": "haberturk.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-20T17:29:15.499424+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "indyturk.com",
+          "source_domain": "indyturk.com",
+          "url": "https://www.indyturk.com/node/786672/k%C3%BClt%C3%BCr/scarlett-johanssondan-robert-pattinson-itiraf%C4%B1",
+          "title": "Scarlett Johansson'dan Robert Pattinson itirafı"
+        },
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/scarlett-johansson-robert-pattinson-la-birlikte-calismak-istedigim-icin-bu-filmdeyim-3936420",
+          "title": "Scarlett Johansson: Robert Pattinson'la birlikte çalışmak istediğim için bu filmdeyim"
+        }
+      ],
+      "publisher_domains": [
+        "haberturk.com",
+        "indyturk.com"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Scarlett Johansson \"The Batman Part II\" Kadrosuna Neden Katıldı? Beklenmedik Robert Pattinson İtirafı!",
+      "normalized_title": "scarlett johansson the batman part ii kadrosuna neden katildi beklenmedik robert pattinson itirafi",
+      "url": "https://www.beyazperde.com/haberler/filmler/haberler-1000238115/",
+      "source": "beyazperde.com",
+      "source_role": "publisher",
+      "source_domain": "beyazperde.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-20T17:29:15.499477+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "beyazperde.com",
+          "source_domain": "beyazperde.com",
+          "url": "https://www.beyazperde.com/haberler/filmler/haberler-1000238115/",
+          "title": "Scarlett Johansson \"The Batman Part II\" Kadrosuna Neden Katıldı? Beklenmedik Robert Pattinson İtirafı!"
+        },
+        {
+          "source": "merlininkazani.com",
+          "source_domain": "merlininkazani.com",
+          "url": "https://www.merlininkazani.com/scarlett-johansson-the-batman-part-ii-rolu-hakkinda-sessizligini-bozdu-sinema-265156",
+          "title": "Scarlett Johansson The Batman: Part II Rolü Hakkında Sessizliğini Bozdu"
+        }
+      ],
+      "publisher_domains": [
+        "beyazperde.com",
+        "merlininkazani.com"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
       "title": "Bergüzar Korel ve Halit Ergenç, Afyonlu Şirketin Açılışına Katıldı!",
       "normalized_title": "berguzar korel ve halit ergenc afyonlu sirketin acilisina katildi",
       "url": "https://www.kocatepegazetesi.com/berguzar-korel-ve-halit-ergenc-afyonlu-sirketin-acilisina-katildi/414748/",
@@ -232,7 +378,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.177518+00:00",
+      "collected_at": "2026-12-20T17:29:15.500005+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -276,7 +422,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.177818+00:00",
+      "collected_at": "2026-12-20T17:29:15.500282+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -320,7 +466,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.176818+00:00",
+      "collected_at": "2026-12-20T17:29:15.499695+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -357,7 +503,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.175312+00:00",
+      "collected_at": "2026-12-20T17:29:15.497888+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -394,7 +540,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.175412+00:00",
+      "collected_at": "2026-12-20T17:29:15.497981+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -431,7 +577,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.175478+00:00",
+      "collected_at": "2026-12-20T17:29:15.498041+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -459,8 +605,8 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Özcan Deniz A Para'da konuştu! Aile içindeki ihanetin perde arkasını anlattı",
-      "normalized_title": "ozcan deniz a para da konustu aile icindeki ihanetin perde arkasini anlatti",
+      "title": "Özcan Deniz yaşadığı ihaneti A Para'da anlattı: \"30 yıllık birikimim gitti\"",
+      "normalized_title": "ozcan deniz yasadigi ihaneti a para da anlatti 30 yillik birikimim gitti",
       "url": "https://www.ahaber.com.tr/galeri/magazin/ozcan-deniz-yasadigi-ihaneti-a-parada-anlatti-30-yillik-birikimim-gitti",
       "source": "ahaber.com.tr",
       "source_role": "publisher",
@@ -468,7 +614,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.175535+00:00",
+      "collected_at": "2026-12-20T17:29:15.498092+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -477,11 +623,122 @@
           "source": "ahaber.com.tr",
           "source_domain": "ahaber.com.tr",
           "url": "https://www.ahaber.com.tr/galeri/magazin/ozcan-deniz-yasadigi-ihaneti-a-parada-anlatti-30-yillik-birikimim-gitti",
-          "title": "Özcan Deniz A Para'da konuştu! Aile içindeki ihanetin perde arkasını anlattı"
+          "title": "Özcan Deniz yaşadığı ihaneti A Para'da anlattı: \"30 yıllık birikimim gitti\""
         }
       ],
       "publisher_domains": [
         "ahaber.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Bülent Ersoy, halaybaşı oldu. Övgü dolu sözleri ilgiyle karşılandı",
+      "normalized_title": "bulent ersoy halaybasi oldu ovgu dolu sozleri ilgiyle karsilandi",
+      "url": "https://www.ntv.com.tr/yasam/galeri-bulent-ersoy-halaybasi-oldu-ovgu-dolu-sozleri-ilgiyle-karsilandi-1756362",
+      "source": "ntv.com.tr",
+      "source_role": "publisher",
+      "source_domain": "ntv.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-20T17:29:15.498140+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "ntv.com.tr",
+          "source_domain": "ntv.com.tr",
+          "url": "https://www.ntv.com.tr/yasam/galeri-bulent-ersoy-halaybasi-oldu-ovgu-dolu-sozleri-ilgiyle-karsilandi-1756362",
+          "title": "Bülent Ersoy, halaybaşı oldu. Övgü dolu sözleri ilgiyle karşılandı"
+        }
+      ],
+      "publisher_domains": [
+        "ntv.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Diyarbakır Hakkındaki Ön Yargısını İtiraf Eden Bülent Ersoy Sahneden Helallik İstedi",
+      "normalized_title": "diyarbakir hakkindaki on yargisini itiraf eden bulent ersoy sahneden helallik istedi",
+      "url": "https://onedio.com/haber/diyarbakir-hakkindaki-on-yargisini-itiraf-eden-bulent-ersoy-sahneden-helallik-istedi-1403942",
+      "source": "onedio.com",
+      "source_role": "publisher",
+      "source_domain": "onedio.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-20T17:29:15.498263+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "onedio.com",
+          "source_domain": "onedio.com",
+          "url": "https://onedio.com/haber/diyarbakir-hakkindaki-on-yargisini-itiraf-eden-bulent-ersoy-sahneden-helallik-istedi-1403942",
+          "title": "Diyarbakır Hakkındaki Ön Yargısını İtiraf Eden Bülent Ersoy Sahneden Helallik İstedi"
+        }
+      ],
+      "publisher_domains": [
+        "onedio.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Sıla: Zor günler geçirdim",
+      "normalized_title": "sila zor gunler gecirdim",
+      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/sila-zor-gunler-gecirdim-43420449",
+      "source": "hurriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "hurriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-20T17:29:15.498346+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/sila-zor-gunler-gecirdim-43420449",
+          "title": "Sıla: Zor günler geçirdim"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -505,7 +762,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.175582+00:00",
+      "collected_at": "2026-12-20T17:29:15.498384+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -542,7 +799,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.175628+00:00",
+      "collected_at": "2026-12-20T17:29:15.498421+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -579,7 +836,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.175687+00:00",
+      "collected_at": "2026-12-20T17:29:15.498464+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -616,7 +873,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.175730+00:00",
+      "collected_at": "2026-12-20T17:29:15.498498+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -653,7 +910,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.175787+00:00",
+      "collected_at": "2026-12-20T17:29:15.498547+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -681,29 +938,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Ebru Yaşar'ın acı günü. Nesrin Yaşar hayatını kaybetti",
-      "normalized_title": "ebru yasar in aci gunu nesrin yasar hayatini kaybetti",
-      "url": "https://www.ntv.com.tr/yasam/ebru-yasarin-aci-gunu-nesrin-yasar-hayatini-kaybetti-1756279",
-      "source": "ntv.com.tr",
+      "title": "Ebru Yaşar'ın annesi son yolculuğuna uğurlandı",
+      "normalized_title": "ebru yasar in annesi son yolculuguna ugurlandi",
+      "url": "https://www.hurriyet.com.tr/kelebek/hayat/ebru-yasarin-annesi-son-yolculuguna-ugurlandi-43420932",
+      "source": "hurriyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "ntv.com.tr",
+      "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.175885+00:00",
+      "collected_at": "2026-12-20T17:29:15.498629+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/ebru-yasarin-aci-gunu-nesrin-yasar-hayatini-kaybetti-1756279",
-          "title": "Ebru Yaşar'ın acı günü. Nesrin Yaşar hayatını kaybetti"
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/ebru-yasarin-annesi-son-yolculuguna-ugurlandi-43420932",
+          "title": "Ebru Yaşar'ın annesi son yolculuğuna uğurlandı"
         }
       ],
       "publisher_domains": [
-        "ntv.com.tr"
+        "hurriyet.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -727,7 +984,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.175952+00:00",
+      "collected_at": "2026-12-20T17:29:15.498733+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -764,7 +1021,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.176057+00:00",
+      "collected_at": "2026-12-20T17:29:15.498774+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -801,7 +1058,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.176093+00:00",
+      "collected_at": "2026-12-20T17:29:15.498807+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -838,7 +1095,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.176148+00:00",
+      "collected_at": "2026-12-20T17:29:15.498872+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -875,7 +1132,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.176202+00:00",
+      "collected_at": "2026-12-20T17:29:15.498924+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -912,7 +1169,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.176244+00:00",
+      "collected_at": "2026-12-20T17:29:15.498963+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -949,7 +1206,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.176299+00:00",
+      "collected_at": "2026-12-20T17:29:15.499006+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -986,7 +1243,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.176358+00:00",
+      "collected_at": "2026-12-20T17:29:15.499056+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1023,7 +1280,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.176402+00:00",
+      "collected_at": "2026-12-20T17:29:15.499097+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1037,228 +1294,6 @@
       ],
       "publisher_domains": [
         "ntv.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Hailey Bieber ve Kendall Jenner Onayladı: Gösterişli Kolların Tam Zamanı",
-      "normalized_title": "hailey bieber ve kendall jenner onayladi gosterisli kollarin tam zamani",
-      "url": "https://vogue.com.tr/unlu-stili/hailey-bieber-ve-kendall-jenner-onayladi-gosterisli-kollarin-tam-zamani",
-      "source": "vogue.com.tr",
-      "source_role": "publisher",
-      "source_domain": "vogue.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.176451+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "vogue.com.tr",
-          "source_domain": "vogue.com.tr",
-          "url": "https://vogue.com.tr/unlu-stili/hailey-bieber-ve-kendall-jenner-onayladi-gosterisli-kollarin-tam-zamani",
-          "title": "Hailey Bieber ve Kendall Jenner Onayladı: Gösterişli Kolların Tam Zamanı"
-        }
-      ],
-      "publisher_domains": [
-        "vogue.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Sefo Etiler’de gizemli kadınla yakalandı! Arkadaşım dedi, ’yenge’ çıkışı kafaları karıştırdı...",
-      "normalized_title": "sefo etiler de gizemli kadinla yakalandi arkadasim dedi yenge cikisi kafalari karistirdi",
-      "url": "https://www.sabah.com.tr/trend/galeri/magazin/sefo-etilerde-gizemli-kadinla-yakalandi-arkadasim-dedi-yenge-cikisi-kafalari-karistirdi",
-      "source": "sabah.com.tr",
-      "source_role": "publisher",
-      "source_domain": "sabah.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.176509+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "sabah.com.tr",
-          "source_domain": "sabah.com.tr",
-          "url": "https://www.sabah.com.tr/trend/galeri/magazin/sefo-etilerde-gizemli-kadinla-yakalandi-arkadasim-dedi-yenge-cikisi-kafalari-karistirdi",
-          "title": "Sefo Etiler’de gizemli kadınla yakalandı! Arkadaşım dedi, ’yenge’ çıkışı kafaları karıştırdı..."
-        }
-      ],
-      "publisher_domains": [
-        "sabah.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Sefo gizemli arkadaşıyla gecelerde! 'Haydi yengem seni bekliyor'",
-      "normalized_title": "sefo gizemli arkadasiyla gecelerde haydi yengem seni bekliyor",
-      "url": "https://www.posta.com.tr/galeri/sefo-gizemli-arkadasiyla-gecelerde-haydi-yengem-seni-bekliyor-3077401",
-      "source": "posta.com.tr",
-      "source_role": "publisher",
-      "source_domain": "posta.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.176553+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "posta.com.tr",
-          "source_domain": "posta.com.tr",
-          "url": "https://www.posta.com.tr/galeri/sefo-gizemli-arkadasiyla-gecelerde-haydi-yengem-seni-bekliyor-3077401",
-          "title": "Sefo gizemli arkadaşıyla gecelerde! 'Haydi yengem seni bekliyor'"
-        }
-      ],
-      "publisher_domains": [
-        "posta.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Sefo: Size yakalandım",
-      "normalized_title": "sefo size yakalandim",
-      "url": "https://www.haberturk.com/magazin/foto/sefo-arkadasim-3936167",
-      "source": "haberturk.com",
-      "source_role": "publisher",
-      "source_domain": "haberturk.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.176584+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/foto/sefo-arkadasim-3936167",
-          "title": "Sefo: Size yakalandım"
-        }
-      ],
-      "publisher_domains": [
-        "haberturk.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Şevket Çoruh ve İlker Ayrık, Çine köftesi ve Madran ayranını tattı",
-      "normalized_title": "sevket coruh ve ilker ayrik cine koftesi ve madran ayranini tatti",
-      "url": "https://www.aydindenge.com.tr/efeler/18/12/2026/sevket-coruh-ve-ilker-ayrik-cine-koftesi-ve-madran-ayranini-tatti",
-      "source": "aydindenge.com.tr",
-      "source_role": "publisher",
-      "source_domain": "aydindenge.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.176634+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "aydindenge.com.tr",
-          "source_domain": "aydindenge.com.tr",
-          "url": "https://www.aydindenge.com.tr/efeler/18/12/2026/sevket-coruh-ve-ilker-ayrik-cine-koftesi-ve-madran-ayranini-tatti",
-          "title": "Şevket Çoruh ve İlker Ayrık, Çine köftesi ve Madran ayranını tattı"
-        }
-      ],
-      "publisher_domains": [
-        "aydindenge.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Sıla: Zor günler geçirdim",
-      "normalized_title": "sila zor gunler gecirdim",
-      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/sila-zor-gunler-gecirdim-43420449",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-20T12:43:22.176859+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/sila-zor-gunler-gecirdim-43420449",
-          "title": "Sıla: Zor günler geçirdim"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
