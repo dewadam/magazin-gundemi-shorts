@@ -1,142 +1,47 @@
 {
-  "generated_at": "2026-12-21T21:16:02.495371+00:00",
+  "generated_at": "2026-12-22T08:36:03.883511+00:00",
   "checked_count": 3,
   "publication_approved_count": 0,
   "note": "Başlık ve özet benzerliği geniş bir manuel inceleme aday listesi üretir. Adaylar haber doğrulaması, bağımsız teyit veya yayın onayı değildir.",
   "items": [
     {
-      "title": "Türk Sineması mı, Türkiye Sineması mı? Bülent Ersoy'a soruldu, sert çıktı",
-      "normalized_title": "turk sinemasi mi turkiye sinemasi mi bulent ersoy a soruldu sert cikti",
-      "url": "https://www.sondakika.com/magazin/haber-turk-sinemasi-mi-turkiye-sinemasi-mi-bulent-20545625/",
-      "source": "sondakika.com",
+      "title": "'Beyaz Kelebekler' müzik grubundan bir acı haber daha: Ülkü Üst Sarpkan hayatını kaybetti",
+      "normalized_title": "beyaz kelebekler muzik grubundan bir aci haber daha ulku ust sarpkan hayatini kaybetti",
+      "url": "https://www.sozcu.com.tr/beyaz-kelebekler-muzik-grubundan-bir-aci-haber-daha-ulku-ust-sarpkan-hayatini-kaybetti-p392485",
+      "source": "sozcu.com.tr",
       "source_role": "publisher",
-      "source_domain": "sondakika.com",
+      "source_domain": "sozcu.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-21T21:15:24.433773+00:00",
+      "collected_at": "2026-12-22T08:35:26.510772+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "t24.com.tr",
-          "source_domain": "t24.com.tr",
-          "url": "https://t24.com.tr/magazin/bulent-ersoy-turk-sinemasi-turkiye-sinemasi-da-ne-demek,1365244",
-          "title": "Bülent Ersoy: Türk sineması, Türkiye sineması da ne demek?"
-        },
-        {
-          "source": "sondakika.com",
-          "source_domain": "sondakika.com",
-          "url": "https://www.sondakika.com/magazin/haber-turk-sinemasi-mi-turkiye-sinemasi-mi-bulent-20545625/",
-          "title": "Türk Sineması mı, Türkiye Sineması mı? Bülent Ersoy'a soruldu, sert çıktı"
-        },
-        {
-          "source": "yeniankara.com.tr",
-          "source_domain": "yeniankara.com.tr",
-          "url": "https://www.yeniankara.com.tr/guncel/bulent-ersoy-haluk-bilginerin-turkiye-sinemasi-sozleri-icin-ne-dedi-194633",
-          "title": "Bülent Ersoy, Haluk Bilginer’in \"Türkiye sineması\" sözleri için ne dedi?"
-        }
-      ],
-      "publisher_domains": [
-        "sondakika.com",
-        "t24.com.tr",
-        "yeniankara.com.tr"
-      ],
-      "publisher_count": 3,
-      "direct_article_count": 3,
-      "event_member_count": 3,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 30.0,
-      "possible_syndication": false,
-      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher",
-      "source_page_check": {
-        "reachable": true,
-        "http_status": 200,
-        "page_title": "Türk sineması mı, Türkiye sineması mı? Bülent Ersoy'a soruldu, sert çıktı - Son Dakika",
-        "og_title": "Türk sineması mı, Türkiye sineması mı? Bülent Ersoy'a soruldu, sert çıktı",
-        "description": "Sanat dünyasında 'Türkiye sineması' ifadesi üzerinden başlayan tartışmaya Bülent Ersoy da katıldı. 'Türk sineması' ifadesinin kullanılmasını savunan Ersoy, Haluk Bilginer ve Halil Ergün'ün açıklamalarına ilişkin değerlendirmelerde bulundu. Diva, Yeşilçam'ın usta kadın oyuncularını da anarak 'Herkes haddini bilmeli' dedi.",
-        "error": null
-      },
-      "independent_source_matches": [
-        {
-          "source": "t24.com.tr",
-          "source_domain": "t24.com.tr",
-          "title": "Bülent Ersoy: Türk sineması, Türkiye sineması da ne demek?",
-          "summary": "",
-          "url": "https://t24.com.tr/magazin/bulent-ersoy-turk-sinemasi-turkiye-sinemasi-da-ne-demek,1365244",
-          "match_score": 0.64,
-          "shared_keywords": [
-            "bulent",
-            "ersoy",
-            "sinemas",
-            "turk",
-            "turkiye"
-          ],
-          "match_basis": "title_and_context",
-          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
-        },
-        {
-          "source": "yeniankara.com.tr",
-          "source_domain": "yeniankara.com.tr",
-          "title": "Bülent Ersoy, Haluk Bilginer’in \"Türkiye sineması\" sözleri için ne dedi?",
-          "summary": "",
-          "url": "https://www.yeniankara.com.tr/guncel/bulent-ersoy-haluk-bilginerin-turkiye-sinemasi-sozleri-icin-ne-dedi-194633",
-          "match_score": 0.45,
-          "shared_keywords": [
-            "bulent",
-            "ersoy",
-            "sinemas",
-            "turkiye"
-          ],
-          "match_basis": "title_and_context",
-          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
-        }
-      ],
-      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
-    },
-    {
-      "title": "Ebru Yaşar'dan zor veda. Annesi son yolculuğuna uğurlandı",
-      "normalized_title": "ebru yasar dan zor veda annesi son yolculuguna ugurlandi",
-      "url": "https://www.ntv.com.tr/yasam/galeri-ebru-yasardan-zor-veda-annesi-son-yolculuguna-ugurlandi-1756443",
-      "source": "ntv.com.tr",
-      "source_role": "publisher",
-      "source_domain": "ntv.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-21T21:15:24.434710+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/ebru-yasarin-annesi-son-yolculuguna-ugurlandi-43420932",
-          "title": "Ebru Yaşar'ın annesi son yolculuğuna uğurlandı"
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/beyaz-kelebekler-muzik-grubundan-bir-aci-haber-daha-ulku-ust-sarpkan-hayatini-kaybetti-p392485",
+          "title": "'Beyaz Kelebekler' müzik grubundan bir acı haber daha: Ülkü Üst Sarpkan hayatını kaybetti"
         },
         {
           "source": "haberturk.com",
           "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/ebru-yasar-in-annesi-nesrin-yasar-son-yolculuguna-ugurlandi-3936424",
-          "title": "Ebru Yaşar'ın annesi Nesrin Yaşar son yolculuğuna uğurlandı"
+          "url": "https://www.haberturk.com/magazin/sarkici-ulku-ust-sarpkan-vefat-etti-3936651",
+          "title": "'Beyaz Kelebekler'den bir acı haber daha: Şarkıcı Ülkü Üst Sarpkan vefat etti"
         },
         {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/galeri-ebru-yasardan-zor-veda-annesi-son-yolculuguna-ugurlandi-1756443",
-          "title": "Ebru Yaşar'dan zor veda. Annesi son yolculuğuna uğurlandı"
+          "source": "odatv.com",
+          "source_domain": "odatv.com",
+          "url": "https://www.odatv.com/guncel/beyaz-kelebeklerin-aci-kaybi-ender-akacandan-4gun-sonra-ulku-ust-sarpkan-yasamini-yitirdi-120176298",
+          "title": "'Beyaz Kelebekler'in acı kaybı... Ender Akacan'ın ardından Ülkü Üst Sarpkan"
         }
       ],
       "publisher_domains": [
         "haberturk.com",
-        "hurriyet.com.tr",
-        "ntv.com.tr"
+        "odatv.com",
+        "sozcu.com.tr"
       ],
       "publisher_count": 3,
       "direct_article_count": 3,
@@ -152,42 +57,43 @@
       "source_page_check": {
         "reachable": true,
         "http_status": 200,
-        "page_title": "Ebru Yaşar'dan zor veda. Annesi son yolculuğuna uğurlandı | NTV Haber",
-        "og_title": "Ebru Yaşar'dan zor veda. Annesi son yolculuğuna uğurlandı | NTV Haber",
-        "description": "Şarkıcı Ebru Yaşar, annesi Nesrin Yaşar'ı bugün son yolculuğuna uğurladı. ",
+        "page_title": "'Beyaz Kelebekler' müzik grubundan bir acı haber daha: Ülkü Üst Sarpkan hayatını kaybetti - Sözcü",
+        "og_title": "'Beyaz Kelebekler' müzik grubundan bir acı haber daha: Ülkü Üst Sarpkan hayatını kaybetti - Sözcü Gazetesi",
+        "description": "1970'li yıllara damga vuran Türk pop müzik grubu Beyaz Kelebekler'in solistlerinden Ülkü Üst Sarpkan'dan acı haber geldi. Geçtiğimiz günlerde grubun kurucu üyelerinden Ender Akacan'ı kaybeden müzik dünyası, Sarpkan'ın vefatıyla bir kez daha yasa boğuldu.",
         "error": null
       },
       "independent_source_matches": [
         {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "title": "Ebru Yaşar'ın annesi son yolculuğuna uğurlandı",
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "title": "'Beyaz Kelebekler'den bir acı haber daha: Şarkıcı Ülkü Üst Sarpkan vefat etti",
           "summary": "",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/ebru-yasarin-annesi-son-yolculuguna-ugurlandi-43420932",
-          "match_score": 0.83,
+          "url": "https://www.haberturk.com/magazin/sarkici-ulku-ust-sarpkan-vefat-etti-3936651",
+          "match_score": 0.67,
           "shared_keywords": [
-            "annesi",
-            "ebru",
-            "ugurland",
-            "yasar",
-            "yolculuguna"
+            "beyaz",
+            "haber",
+            "kelebekler",
+            "sarpkan",
+            "ulku",
+            "ust"
           ],
           "match_basis": "title_and_context",
           "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
         },
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "title": "Ebru Yaşar'ın annesi Nesrin Yaşar son yolculuğuna uğurlandı",
+          "source": "odatv.com",
+          "source_domain": "odatv.com",
+          "title": "'Beyaz Kelebekler'in acı kaybı... Ender Akacan'ın ardından Ülkü Üst Sarpkan",
           "summary": "",
-          "url": "https://www.haberturk.com/magazin/ebru-yasar-in-annesi-nesrin-yasar-son-yolculuguna-ugurlandi-3936424",
-          "match_score": 0.71,
+          "url": "https://www.odatv.com/guncel/beyaz-kelebeklerin-aci-kaybi-ender-akacandan-4gun-sonra-ulku-ust-sarpkan-yasamini-yitirdi-120176298",
+          "match_score": 0.47,
           "shared_keywords": [
-            "annesi",
-            "ebru",
-            "ugurland",
-            "yasar",
-            "yolculuguna"
+            "beyaz",
+            "kelebekler",
+            "sarpkan",
+            "ulku",
+            "ust"
           ],
           "match_basis": "title_and_context",
           "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
@@ -196,16 +102,107 @@
       "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
     },
     {
-      "title": "Murat Gülsoy ve Feride Çiçekoğlu okurlarıyla buluştu",
-      "normalized_title": "murat gulsoy ve feride cicekoglu okurlariyla bulustu",
-      "url": "https://www.cumhuriyet.com.tr/kultur-sanat/murat-gulsoy-ve-feride-cicekoglu-okurlariyla-bulustu-2566920",
+      "title": "Serhat Kılıç'ın anısına genç sanatçılar için burs fonu kuruldu",
+      "normalized_title": "serhat kilic in anisina genc sanatcilar icin burs fonu kuruldu",
+      "url": "https://t24.com.tr/kultur-sanat/serhat-kilicin-anisina-genc-sanatcilar-icin-burs-fonu-kuruldu,1365360",
+      "source": "t24.com.tr",
+      "source_role": "publisher",
+      "source_domain": "t24.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-22T08:35:26.511476+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/serhat-kilic-in-anisina-burs-fonu-3936731",
+          "title": "Serhat Kılıç'ın anısına burs fonu"
+        },
+        {
+          "source": "milliyet.com.tr",
+          "source_domain": "milliyet.com.tr",
+          "url": "https://www.milliyet.com.tr/kultur-sanat/serhat-kilic-anisina-burs-veriliyor-7726630",
+          "title": "Serhat Kılıç anısına burs veriliyor"
+        },
+        {
+          "source": "t24.com.tr",
+          "source_domain": "t24.com.tr",
+          "url": "https://t24.com.tr/kultur-sanat/serhat-kilicin-anisina-genc-sanatcilar-icin-burs-fonu-kuruldu,1365360",
+          "title": "Serhat Kılıç'ın anısına genç sanatçılar için burs fonu kuruldu"
+        }
+      ],
+      "publisher_domains": [
+        "haberturk.com",
+        "milliyet.com.tr",
+        "t24.com.tr"
+      ],
+      "publisher_count": 3,
+      "direct_article_count": 3,
+      "event_member_count": 3,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 30.0,
+      "possible_syndication": false,
+      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher",
+      "source_page_check": {
+        "reachable": true,
+        "http_status": 200,
+        "page_title": "Serhat Kılıç'ın anısına genç sanatçılar için burs fonu kuruldu",
+        "og_title": "Serhat Kılıç'ın anısına genç sanatçılar için burs fonu kuruldu | T24",
+        "description": "Türk Eğitim Vakfı bünyesinde oluşturulan fon, kamuoyunun katkılarına da açık olacak.",
+        "error": null
+      },
+      "independent_source_matches": [
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "title": "Serhat Kılıç'ın anısına burs fonu",
+          "summary": "",
+          "url": "https://www.haberturk.com/magazin/serhat-kilic-in-anisina-burs-fonu-3936731",
+          "match_score": 0.72,
+          "shared_keywords": [
+            "burs",
+            "fonu",
+            "serhat"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        },
+        {
+          "source": "milliyet.com.tr",
+          "source_domain": "milliyet.com.tr",
+          "title": "Serhat Kılıç anısına burs veriliyor",
+          "summary": "",
+          "url": "https://www.milliyet.com.tr/kultur-sanat/serhat-kilic-anisina-burs-veriliyor-7726630",
+          "match_score": 0.5,
+          "shared_keywords": [
+            "burs",
+            "serhat"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        }
+      ],
+      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
+    },
+    {
+      "title": "Karsu Dönmez'den oğlu Blues hakkında çift soyadı açıklaması",
+      "normalized_title": "karsu donmez den oglu blues hakkinda cift soyadi aciklamasi",
+      "url": "https://www.cumhuriyet.com.tr/magazin/karsu-donmez-den-oglu-blues-hakkinda-cift-soyadi-aciklamasi-2566722",
       "source": "cumhuriyet.com.tr",
       "source_role": "publisher",
       "source_domain": "cumhuriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-21T21:15:24.431050+00:00",
+      "collected_at": "2026-12-22T08:35:26.511023+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -213,33 +210,60 @@
         {
           "source": "cumhuriyet.com.tr",
           "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/kultur-sanat/murat-gulsoy-ve-feride-cicekoglu-okurlariyla-bulustu-2566920",
-          "title": "Murat Gülsoy ve Feride Çiçekoğlu okurlarıyla buluştu"
+          "url": "https://www.cumhuriyet.com.tr/magazin/karsu-donmez-den-oglu-blues-hakkinda-cift-soyadi-aciklamasi-2566722",
+          "title": "Karsu Dönmez'den oğlu Blues hakkında çift soyadı açıklaması"
+        },
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/foto/karsu-donmez-den-oglu-blues-ile-ilgili-cift-soyadi-aciklamasi-3936517",
+          "title": "Karsu Dönmez'den oğlu Blues ile ilgili çift soyadı açıklaması"
         }
       ],
       "publisher_domains": [
-        "cumhuriyet.com.tr"
+        "cumhuriyet.com.tr",
+        "haberturk.com"
       ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
       "discovery_item_count": 0,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 10.0,
+      "popularity_score": 20.0,
       "possible_syndication": false,
-      "verification_status": "source_page_reachable_no_second_source_match",
+      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
       "publication_approved": false,
-      "coverage_label": "single_publisher",
+      "coverage_label": "multi_publisher",
       "source_page_check": {
         "reachable": true,
         "http_status": 200,
-        "page_title": "Murat Gülsoy ve Feride Çiçekoğlu okurlarıyla buluştu - Son Dakika Kültür-Sanat Haberleri | Cumhuriyet",
-        "og_title": "Murat Gülsoy ve Feride Çiçekoğlu okurlarıyla buluştu",
-        "description": "Murat Gülsoy ve Feride Çiçekoğlu’nun birlikte diyalog halinde kaleme aldığı Halit ile Halet ve Başka Şeyler (Can Yay.) kitabı 18 Aralık’ta Jale Parla’ nın moderatörlüğünde Beyoğlu, Orient-Institut Istanbul’ da düzenlenen, aralarında yazar Oya Baydar, Nüket Esen’in de aralarında olduğu birçok akademisyen ve okurun katıldığı etkinlikte tanıtıldı.",
+        "page_title": "Karsu Dönmez'den oğlu Blues hakkında çift soyadı açıklaması - Son Dakika Magazin Haberleri | Cumhuriyet",
+        "og_title": "Karsu Dönmez'den oğlu Blues hakkında çift soyadı açıklaması",
+        "description": "Geçen yıl ilk kez anne olan şarkıcı Karsu Dönmez, oğlu Blues'un hem kendi hem de eşi Mike Schrama'nın soyadını taşıdığını açıkladı. Dönmez, bu kararın nasıl alındığını anlattı.",
         "error": null
       },
-      "independent_source_matches": [],
+      "independent_source_matches": [
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "title": "Karsu Dönmez'den oğlu Blues ile ilgili çift soyadı açıklaması",
+          "summary": "",
+          "url": "https://www.haberturk.com/magazin/foto/karsu-donmez-den-oglu-blues-ile-ilgili-cift-soyadi-aciklamasi-3936517",
+          "match_score": 0.73,
+          "shared_keywords": [
+            "blues",
+            "cift",
+            "donmez",
+            "karsu",
+            "klamas",
+            "oglu",
+            "soyad"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        }
+      ],
       "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
     }
   ]
