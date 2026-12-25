@@ -1,131 +1,131 @@
 {
-  "generated_at": "2026-12-25T08:44:24.603013+00:00",
-  "candidate_count": 95,
-  "event_group_count": 51,
-  "multi_publisher_event_count": 8,
+  "generated_at": "2026-12-25T14:09:26.312952+00:00",
+  "candidate_count": 91,
+  "event_group_count": 44,
+  "multi_publisher_event_count": 9,
   "selection_count": 3,
   "target_count": 3,
   "note": "Trend score is a heuristic proxy based on distinct publisher coverage, discovery-feed repetition and recency; it is not a measured view/share count. Selected items still require verification and visual-rights review.",
   "items": [
     {
-      "title": "Yeşilçam efsanesi Ahmet Mekin'den haber var. İşte uzun yaşamının sırrı",
-      "normalized_title": "yesilcam efsanesi ahmet mekin den haber var iste uzun yasaminin sirri",
-      "url": "https://www.ntv.com.tr/yasam/galeri-yesilcam-efsanesi-ahmet-mekinden-haber-var-iste-uzun-yasaminin-sirri-1757163",
+      "title": "Türk sinemasının dev ismi Ahmet Mekin'den sevenlerine mesaj: 'Sağlığım çok iyi, beni merak etmeyin'",
+      "normalized_title": "turk sinemasinin dev ismi ahmet mekin den sevenlerine mesaj sagligim cok iyi beni merak etmeyin",
+      "url": "https://www.cumhuriyet.com.tr/kultur-sanat/turk-sinemasinin-dev-ismi-ahmet-mekin-den-sevenlerine-mesaj-sagligim-cok-iyi-beni-merak-etmeyin-2567961",
+      "source": "cumhuriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "cumhuriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-25T14:08:51.406893+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/kultur-sanat/turk-sinemasinin-dev-ismi-ahmet-mekin-den-sevenlerine-mesaj-sagligim-cok-iyi-beni-merak-etmeyin-2567961",
+          "title": "Türk sinemasının dev ismi Ahmet Mekin'den sevenlerine mesaj: 'Sağlığım çok iyi, beni merak etmeyin'"
+        },
+        {
+          "source": "t24.com.tr",
+          "source_domain": "t24.com.tr",
+          "url": "https://t24.com.tr/magazin/95-yasindaki-yesilcam-efsanesi-ahmet-mekinden-iyi-haber-geldi-sagligim-cok-iyi-merak-etmeyin,1366048",
+          "title": "95 Yaşındaki Yeşilçam Efsanesi Ahmet Mekin'den iyi haber geldi: Sağlığım çok iyi, merak etmeyin"
+        }
+      ],
+      "publisher_domains": [
+        "cumhuriyet.com.tr",
+        "t24.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Kubilay Aka'dan Empati'de Samimi Aile İtirafı! \"Babam Seni Seviyorum Demezdi\"",
+      "normalized_title": "kubilay aka dan empati de samimi aile itirafi babam seni seviyorum demezdi",
+      "url": "https://www.gecce.com.tr/haber/kubilay-akadan-empatide-samimi-aile-itirafi-babam-seni-seviyorum-demezdi-334752.html",
+      "source": "gecce.com.tr",
+      "source_role": "publisher",
+      "source_domain": "gecce.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-25T14:08:51.408684+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/kubilay-akadan-sohret-itirafi-kibirlenmeye-basladim-43426212",
+          "title": "Kubilay Aka’dan şöhret itirafı: Kibirlenmeye başladım"
+        },
+        {
+          "source": "gecce.com.tr",
+          "source_domain": "gecce.com.tr",
+          "url": "https://www.gecce.com.tr/haber/kubilay-akadan-empatide-samimi-aile-itirafi-babam-seni-seviyorum-demezdi-334752.html",
+          "title": "Kubilay Aka'dan Empati'de Samimi Aile İtirafı! \"Babam Seni Seviyorum Demezdi\""
+        }
+      ],
+      "publisher_domains": [
+        "gecce.com.tr",
+        "hurriyet.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Özgür Çevik'in anne acısı. \"Başka alemlerde kavuşmak dileğiyle canım annem\"",
+      "normalized_title": "ozgur cevik in anne acisi baska alemlerde kavusmak dilegiyle canim annem",
+      "url": "https://www.ntv.com.tr/yasam/ozgur-cevikin-anne-acisi-baska-alemlerde-kavusmak-dilegiyle-canim-annem-1756779",
       "source": "ntv.com.tr",
       "source_role": "publisher",
       "source_domain": "ntv.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.700934+00:00",
+      "collected_at": "2026-12-25T14:08:51.410137+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
-        {
-          "source": "milliyet.com.tr",
-          "source_domain": "milliyet.com.tr",
-          "url": "https://www.milliyet.com.tr/magazin/95-yasinda-hala-dinc-ahmet-mekinde-uzun-yasamin-3-sirri-7774577",
-          "title": "95 yaşında hala dinç! Ahmet Mekin'de uzun yaşamın 3 sırrı"
-        },
         {
           "source": "ntv.com.tr",
           "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/galeri-yesilcam-efsanesi-ahmet-mekinden-haber-var-iste-uzun-yasaminin-sirri-1757163",
-          "title": "Yeşilçam efsanesi Ahmet Mekin'den haber var. İşte uzun yaşamının sırrı"
+          "url": "https://www.ntv.com.tr/yasam/ozgur-cevikin-anne-acisi-baska-alemlerde-kavusmak-dilegiyle-canim-annem-1756779",
+          "title": "Özgür Çevik'in anne acısı. \"Başka alemlerde kavuşmak dileğiyle canım annem\""
+        },
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/ozgur-cevikin-anne-acisi-baska-alemlerde-kavusmak-dilegiyle-43423177",
+          "title": "Özgür Çevik'in anne acısı: Başka alemlerde kavuşmak dileğiyle..."
         }
       ],
       "publisher_domains": [
-        "milliyet.com.tr",
+        "hurriyet.com.tr",
         "ntv.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Boşandılar ama dostlukları bitmedi! Mehmet Aslantuğ ve eski eşi Arzum Onan bir arada: Her şey yolunda",
-      "normalized_title": "bosandilar ama dostluklari bitmedi mehmet aslantug ve eski esi arzum onan bir arada her sey yolunda",
-      "url": "https://www.sabah.com.tr/trend/galeri/magazin/bosanmislardi-ama-dostluklari-bitmedi-mehmet-aslantug-ve-eski-esi-arzum-onan-bir-arada",
-      "source": "sabah.com.tr",
-      "source_role": "publisher",
-      "source_domain": "sabah.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.702315+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "posta.com.tr",
-          "source_domain": "posta.com.tr",
-          "url": "https://www.posta.com.tr/magazin/arzum-onan-ile-mehmet-aslantug-ogullari-can-ile-yemekte-3080175",
-          "title": "Arzum Onan ile Mehmet Aslantuğ, oğulları Can ile yemekte!"
-        },
-        {
-          "source": "sabah.com.tr",
-          "source_domain": "sabah.com.tr",
-          "url": "https://www.sabah.com.tr/trend/galeri/magazin/bosanmislardi-ama-dostluklari-bitmedi-mehmet-aslantug-ve-eski-esi-arzum-onan-bir-arada",
-          "title": "Boşandılar ama dostlukları bitmedi! Mehmet Aslantuğ ve eski eşi Arzum Onan bir arada: Her şey yolunda"
-        }
-      ],
-      "publisher_domains": [
-        "posta.com.tr",
-        "sabah.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "New York Valisi Hochul, rapçi 50 Cent’i 32 yıl sonra affetti",
-      "normalized_title": "new york valisi hochul rapci 50 cent i 32 yil sonra affetti",
-      "url": "https://ilketv.com.tr/new-york-valisi-hochul-rapci-50-centi-32-yil-sonra-affetti/",
-      "source": "ilketv.com.tr",
-      "source_role": "publisher",
-      "source_domain": "ilketv.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.702767+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "ilketv.com.tr",
-          "source_domain": "ilketv.com.tr",
-          "url": "https://ilketv.com.tr/new-york-valisi-hochul-rapci-50-centi-32-yil-sonra-affetti/",
-          "title": "New York Valisi Hochul, rapçi 50 Cent’i 32 yıl sonra affetti"
-        },
-        {
-          "source": "odatv.com",
-          "source_domain": "odatv.com",
-          "url": "https://www.odatv.com/magazin/new-york-valisinden-50-cente-32-yil-sonra-af-cikti-120176677",
-          "title": "New York Valisi'nden 50 Cent'e 32 yıl sonra af çıktı"
-        }
-      ],
-      "publisher_domains": [
-        "ilketv.com.tr",
-        "odatv.com"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -142,145 +142,6 @@
   ],
   "event_groups_preview": [
     {
-      "title": "Yeniköy'de baygın halde bulunan oyuncu Tolga Yüce özür diledi: ''Kalp krizi geçirme riskim var''",
-      "normalized_title": "yenikoy de baygin halde bulunan oyuncu tolga yuce ozur diledi kalp krizi gecirme riskim var",
-      "url": "https://www.internethaber.com/yenikoyde-baygin-halde-bulunan-oyuncu-tolga-yuce-ozur-diledi-kalp-krizi-gecirme-riskim-var-2473221h.htm",
-      "source": "internethaber.com",
-      "source_role": "publisher",
-      "source_domain": "internethaber.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.702670+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/magazin/kaldirimda-baygin-halde-goruntulenmisti-tolga-yuce-den-aciklama-2567823",
-          "title": "Kaldırımda baygın halde görüntülenmişti: Tolga Yüce'den açıklama"
-        },
-        {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/sokakta-baygin-halde-bulunan-tolga-yuce-yasadiklarini-anlatti-annem-kalp-krizi-gecirdi-p393381",
-          "title": "Sokakta baygın halde bulunan Tolga Yüce yaşadıklarını anlattı: ''Annem kalp krizi geçirdi''"
-        },
-        {
-          "source": "internethaber.com",
-          "source_domain": "internethaber.com",
-          "url": "https://www.internethaber.com/yenikoyde-baygin-halde-bulunan-oyuncu-tolga-yuce-ozur-diledi-kalp-krizi-gecirme-riskim-var-2473221h.htm",
-          "title": "Yeniköy'de baygın halde bulunan oyuncu Tolga Yüce özür diledi: ''Kalp krizi geçirme riskim var''"
-        }
-      ],
-      "publisher_domains": [
-        "cumhuriyet.com.tr",
-        "internethaber.com",
-        "sozcu.com.tr"
-      ],
-      "publisher_count": 3,
-      "direct_article_count": 3,
-      "event_member_count": 3,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 30.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Yeşilçam efsanesi Ahmet Mekin'den haber var. İşte uzun yaşamının sırrı",
-      "normalized_title": "yesilcam efsanesi ahmet mekin den haber var iste uzun yasaminin sirri",
-      "url": "https://www.ntv.com.tr/yasam/galeri-yesilcam-efsanesi-ahmet-mekinden-haber-var-iste-uzun-yasaminin-sirri-1757163",
-      "source": "ntv.com.tr",
-      "source_role": "publisher",
-      "source_domain": "ntv.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.700934+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "milliyet.com.tr",
-          "source_domain": "milliyet.com.tr",
-          "url": "https://www.milliyet.com.tr/magazin/95-yasinda-hala-dinc-ahmet-mekinde-uzun-yasamin-3-sirri-7774577",
-          "title": "95 yaşında hala dinç! Ahmet Mekin'de uzun yaşamın 3 sırrı"
-        },
-        {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/galeri-yesilcam-efsanesi-ahmet-mekinden-haber-var-iste-uzun-yasaminin-sirri-1757163",
-          "title": "Yeşilçam efsanesi Ahmet Mekin'den haber var. İşte uzun yaşamının sırrı"
-        }
-      ],
-      "publisher_domains": [
-        "milliyet.com.tr",
-        "ntv.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Yalçın Özden'in sağlık durumu nasıl? Yeğeni Onur Özden'den açıklama",
-      "normalized_title": "yalcin ozden in saglik durumu nasil yegeni onur ozden den aciklama",
-      "url": "https://www.ntv.com.tr/yasam/yalcin-ozdenin-saglik-durumu-nasil-yegeni-onur-ozdenden-aciklama-1757038",
-      "source": "ntv.com.tr",
-      "source_role": "publisher",
-      "source_domain": "ntv.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.701211+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/yalcin-ozdenin-saglik-durumu-nasil-yegeni-onur-ozdenden-aciklama-1757038",
-          "title": "Yalçın Özden'in sağlık durumu nasıl? Yeğeni Onur Özden'den açıklama"
-        },
-        {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/unlu-oyuncu-yalcin-ozden-den-kotu-haber-p393119",
-          "title": "Ünlü oyuncu Yalçın Özden’den kötü haber"
-        }
-      ],
-      "publisher_domains": [
-        "ntv.com.tr",
-        "sozcu.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
       "title": "Kadir İnanır'ın mirasına ilişkin tartışmada yeni gelişme: Jülide Kural'dan yeğen Levent İnanır'a 1 liralık tazminat davası",
       "normalized_title": "kadir inanir in mirasina iliskin tartismada yeni gelisme julide kural dan yegen levent inanir a 1 liralik tazminat davasi",
       "url": "https://t24.com.tr/magazin/kadir-inanirin-mirasina-iliskin-tartismada-yeni-gelisme-julide-kuraldan-yegen-levent-inanira-1-liralik-tazminat-davasi,1365639",
@@ -290,7 +151,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.701457+00:00",
+      "collected_at": "2026-12-25T14:08:51.407827+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -314,6 +175,94 @@
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
+      "event_member_count": 3,
+      "discovery_item_count": 1,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.5,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Türk sinemasının dev ismi Ahmet Mekin'den sevenlerine mesaj: 'Sağlığım çok iyi, beni merak etmeyin'",
+      "normalized_title": "turk sinemasinin dev ismi ahmet mekin den sevenlerine mesaj sagligim cok iyi beni merak etmeyin",
+      "url": "https://www.cumhuriyet.com.tr/kultur-sanat/turk-sinemasinin-dev-ismi-ahmet-mekin-den-sevenlerine-mesaj-sagligim-cok-iyi-beni-merak-etmeyin-2567961",
+      "source": "cumhuriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "cumhuriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-25T14:08:51.406893+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/kultur-sanat/turk-sinemasinin-dev-ismi-ahmet-mekin-den-sevenlerine-mesaj-sagligim-cok-iyi-beni-merak-etmeyin-2567961",
+          "title": "Türk sinemasının dev ismi Ahmet Mekin'den sevenlerine mesaj: 'Sağlığım çok iyi, beni merak etmeyin'"
+        },
+        {
+          "source": "t24.com.tr",
+          "source_domain": "t24.com.tr",
+          "url": "https://t24.com.tr/magazin/95-yasindaki-yesilcam-efsanesi-ahmet-mekinden-iyi-haber-geldi-sagligim-cok-iyi-merak-etmeyin,1366048",
+          "title": "95 Yaşındaki Yeşilçam Efsanesi Ahmet Mekin'den iyi haber geldi: Sağlığım çok iyi, merak etmeyin"
+        }
+      ],
+      "publisher_domains": [
+        "cumhuriyet.com.tr",
+        "t24.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Yalçın Özden'in sağlık durumu nasıl? Yeğeni Onur Özden'den açıklama",
+      "normalized_title": "yalcin ozden in saglik durumu nasil yegeni onur ozden den aciklama",
+      "url": "https://www.ntv.com.tr/yasam/yalcin-ozdenin-saglik-durumu-nasil-yegeni-onur-ozdenden-aciklama-1757038",
+      "source": "ntv.com.tr",
+      "source_role": "publisher",
+      "source_domain": "ntv.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-25T14:08:51.407250+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "ntv.com.tr",
+          "source_domain": "ntv.com.tr",
+          "url": "https://www.ntv.com.tr/yasam/yalcin-ozdenin-saglik-durumu-nasil-yegeni-onur-ozdenden-aciklama-1757038",
+          "title": "Yalçın Özden'in sağlık durumu nasıl? Yeğeni Onur Özden'den açıklama"
+        },
+        {
+          "source": "haber7.com",
+          "source_domain": "haber7.com",
+          "url": "https://www.haber7.com/guncel/haber/3687476-unlu-oyuncu-yalcin-ozdenden-kotu-haber",
+          "title": "Ünlü oyuncu Yalçın Özden'den kötü haber!"
+        }
+      ],
+      "publisher_domains": [
+        "haber7.com",
+        "ntv.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
       "event_member_count": 2,
       "discovery_item_count": 0,
       "latest_published_at": null,
@@ -334,7 +283,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.701829+00:00",
+      "collected_at": "2026-12-25T14:08:51.408485+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -369,36 +318,80 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Boşandılar ama dostlukları bitmedi! Mehmet Aslantuğ ve eski eşi Arzum Onan bir arada: Her şey yolunda",
-      "normalized_title": "bosandilar ama dostluklari bitmedi mehmet aslantug ve eski esi arzum onan bir arada her sey yolunda",
-      "url": "https://www.sabah.com.tr/trend/galeri/magazin/bosanmislardi-ama-dostluklari-bitmedi-mehmet-aslantug-ve-eski-esi-arzum-onan-bir-arada",
-      "source": "sabah.com.tr",
+      "title": "Kubilay Aka'dan Empati'de Samimi Aile İtirafı! \"Babam Seni Seviyorum Demezdi\"",
+      "normalized_title": "kubilay aka dan empati de samimi aile itirafi babam seni seviyorum demezdi",
+      "url": "https://www.gecce.com.tr/haber/kubilay-akadan-empatide-samimi-aile-itirafi-babam-seni-seviyorum-demezdi-334752.html",
+      "source": "gecce.com.tr",
       "source_role": "publisher",
-      "source_domain": "sabah.com.tr",
+      "source_domain": "gecce.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.702315+00:00",
+      "collected_at": "2026-12-25T14:08:51.408684+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/kubilay-akadan-sohret-itirafi-kibirlenmeye-basladim-43426212",
+          "title": "Kubilay Aka’dan şöhret itirafı: Kibirlenmeye başladım"
+        },
+        {
+          "source": "gecce.com.tr",
+          "source_domain": "gecce.com.tr",
+          "url": "https://www.gecce.com.tr/haber/kubilay-akadan-empatide-samimi-aile-itirafi-babam-seni-seviyorum-demezdi-334752.html",
+          "title": "Kubilay Aka'dan Empati'de Samimi Aile İtirafı! \"Babam Seni Seviyorum Demezdi\""
+        }
+      ],
+      "publisher_domains": [
+        "gecce.com.tr",
+        "hurriyet.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Arzum Onan ile Mehmet Aslantuğ, oğulları Can ile yemekte!",
+      "normalized_title": "arzum onan ile mehmet aslantug ogullari can ile yemekte",
+      "url": "https://www.posta.com.tr/magazin/arzum-onan-ile-mehmet-aslantug-ogullari-can-ile-yemekte-3080175",
+      "source": "posta.com.tr",
+      "source_role": "publisher",
+      "source_domain": "posta.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-25T14:08:51.409364+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/foto/mehmet-aslantug-ve-arzum-onan-bir-araya-geldi-3937759",
+          "title": "Mehmet Aslantuğ ve Arzum Onan bir araya geldi"
+        },
         {
           "source": "posta.com.tr",
           "source_domain": "posta.com.tr",
           "url": "https://www.posta.com.tr/magazin/arzum-onan-ile-mehmet-aslantug-ogullari-can-ile-yemekte-3080175",
           "title": "Arzum Onan ile Mehmet Aslantuğ, oğulları Can ile yemekte!"
-        },
-        {
-          "source": "sabah.com.tr",
-          "source_domain": "sabah.com.tr",
-          "url": "https://www.sabah.com.tr/trend/galeri/magazin/bosanmislardi-ama-dostluklari-bitmedi-mehmet-aslantug-ve-eski-esi-arzum-onan-bir-arada",
-          "title": "Boşandılar ama dostlukları bitmedi! Mehmet Aslantuğ ve eski eşi Arzum Onan bir arada: Her şey yolunda"
         }
       ],
       "publisher_domains": [
-        "posta.com.tr",
-        "sabah.com.tr"
+        "haberturk.com",
+        "posta.com.tr"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -413,75 +406,31 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "New York Valisi Hochul, rapçi 50 Cent’i 32 yıl sonra affetti",
-      "normalized_title": "new york valisi hochul rapci 50 cent i 32 yil sonra affetti",
-      "url": "https://ilketv.com.tr/new-york-valisi-hochul-rapci-50-centi-32-yil-sonra-affetti/",
-      "source": "ilketv.com.tr",
-      "source_role": "publisher",
-      "source_domain": "ilketv.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.702767+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "ilketv.com.tr",
-          "source_domain": "ilketv.com.tr",
-          "url": "https://ilketv.com.tr/new-york-valisi-hochul-rapci-50-centi-32-yil-sonra-affetti/",
-          "title": "New York Valisi Hochul, rapçi 50 Cent’i 32 yıl sonra affetti"
-        },
-        {
-          "source": "odatv.com",
-          "source_domain": "odatv.com",
-          "url": "https://www.odatv.com/magazin/new-york-valisinden-50-cente-32-yil-sonra-af-cikti-120176677",
-          "title": "New York Valisi'nden 50 Cent'e 32 yıl sonra af çıktı"
-        }
-      ],
-      "publisher_domains": [
-        "ilketv.com.tr",
-        "odatv.com"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Özgür Çevik'in en acı günü: Yabancı Damat dizisindeki rol arkadaşları yalnız bırakmadı",
-      "normalized_title": "ozgur cevik in en aci gunu yabanci damat dizisindeki rol arkadaslari yalniz birakmadi",
-      "url": "https://www.sozcu.com.tr/ozgur-cevik-in-en-aci-gunu-yabanci-damat-dizisindeki-rol-arkadaslari-yalniz-birakmadi-p393010",
+      "title": "Sokakta baygın halde bulunan Tolga Yüce yaşadıklarını anlattı: ''Annem kalp krizi geçirdi''",
+      "normalized_title": "sokakta baygin halde bulunan tolga yuce yasadiklarini anlatti annem kalp krizi gecirdi",
+      "url": "https://www.sozcu.com.tr/sokakta-baygin-halde-bulunan-tolga-yuce-yasadiklarini-anlatti-annem-kalp-krizi-gecirdi-p393381",
       "source": "sozcu.com.tr",
       "source_role": "publisher",
       "source_domain": "sozcu.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.702954+00:00",
+      "collected_at": "2026-12-25T14:08:51.409804+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/ozgur-cevik-in-en-aci-gunu-yabanci-damat-dizisindeki-rol-arkadaslari-yalniz-birakmadi-p393010",
-          "title": "Özgür Çevik'in en acı günü: Yabancı Damat dizisindeki rol arkadaşları yalnız bırakmadı"
-        },
-        {
           "source": "cumhuriyet.com.tr",
           "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/magazin/yabanci-damat-in-niko-su-ozgur-cevik-in-aci-gunu-annesi-son-yolculuguna-ugurlandi-2567509",
-          "title": "Yabancı Damat'ın Niko'su Özgür Çevik'in acı günü: Annesi son yolculuğuna uğurlandı"
+          "url": "https://www.cumhuriyet.com.tr/magazin/kaldirimda-baygin-halde-goruntulenmisti-tolga-yuce-den-aciklama-2567823",
+          "title": "Kaldırımda baygın halde görüntülenmişti: Tolga Yüce'den açıklama"
+        },
+        {
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/sokakta-baygin-halde-bulunan-tolga-yuce-yasadiklarini-anlatti-annem-kalp-krizi-gecirdi-p393381",
+          "title": "Sokakta baygın halde bulunan Tolga Yüce yaşadıklarını anlattı: ''Annem kalp krizi geçirdi''"
         }
       ],
       "publisher_domains": [
@@ -501,6 +450,168 @@
       "coverage_label": "multi_publisher"
     },
     {
+      "title": "Özgür Çevik'in anne acısı. \"Başka alemlerde kavuşmak dileğiyle canım annem\"",
+      "normalized_title": "ozgur cevik in anne acisi baska alemlerde kavusmak dilegiyle canim annem",
+      "url": "https://www.ntv.com.tr/yasam/ozgur-cevikin-anne-acisi-baska-alemlerde-kavusmak-dilegiyle-canim-annem-1756779",
+      "source": "ntv.com.tr",
+      "source_role": "publisher",
+      "source_domain": "ntv.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-25T14:08:51.410137+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "ntv.com.tr",
+          "source_domain": "ntv.com.tr",
+          "url": "https://www.ntv.com.tr/yasam/ozgur-cevikin-anne-acisi-baska-alemlerde-kavusmak-dilegiyle-canim-annem-1756779",
+          "title": "Özgür Çevik'in anne acısı. \"Başka alemlerde kavuşmak dileğiyle canım annem\""
+        },
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/ozgur-cevikin-anne-acisi-baska-alemlerde-kavusmak-dilegiyle-43423177",
+          "title": "Özgür Çevik'in anne acısı: Başka alemlerde kavuşmak dileğiyle..."
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr",
+        "ntv.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "50 Cent'in uyuşturucu mahkumiyeti affedildi: New York Valisi özel yetkisini kullandı",
+      "normalized_title": "50 cent in uyusturucu mahkumiyeti affedildi new york valisi ozel yetkisini kullandi",
+      "url": "https://www.ensonhaber.com/50-centin-uyusturucu-mahkumiyeti-affedildi-new-york-valisi-ozel-yetkisini-kullandi-h1593634",
+      "source": "ensonhaber.com",
+      "source_role": "publisher",
+      "source_domain": "ensonhaber.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-25T14:08:51.410723+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "odatv.com",
+          "source_domain": "odatv.com",
+          "url": "https://www.odatv.com/magazin/new-york-valisinden-50-cente-32-yil-sonra-af-cikti-120176677",
+          "title": "New York Valisi'nden 50 Cent'e 32 yıl sonra af çıktı"
+        },
+        {
+          "source": "ensonhaber.com",
+          "source_domain": "ensonhaber.com",
+          "url": "https://www.ensonhaber.com/50-centin-uyusturucu-mahkumiyeti-affedildi-new-york-valisi-ozel-yetkisini-kullandi-h1593634",
+          "title": "50 Cent'in uyuşturucu mahkumiyeti affedildi: New York Valisi özel yetkisini kullandı"
+        }
+      ],
+      "publisher_domains": [
+        "ensonhaber.com",
+        "odatv.com"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "95 yaşında hala dinç! Ahmet Mekin'den uzun yaşamın 3 sırrı",
+      "normalized_title": "95 yasinda hala dinc ahmet mekin den uzun yasamin 3 sirri",
+      "url": "https://www.milliyet.com.tr/magazin/95-yasinda-hala-dinc-ahmet-mekinde-uzun-yasamin-3-sirri-7774577",
+      "source": "milliyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "milliyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-25T14:08:51.407079+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "milliyet.com.tr",
+          "source_domain": "milliyet.com.tr",
+          "url": "https://www.milliyet.com.tr/magazin/95-yasinda-hala-dinc-ahmet-mekinde-uzun-yasamin-3-sirri-7774577",
+          "title": "95 yaşında hala dinç! Ahmet Mekin'den uzun yaşamın 3 sırrı"
+        }
+      ],
+      "publisher_domains": [
+        "milliyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 2,
+      "discovery_item_count": 1,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.5,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Caner Erkin'in annesi Gülşen Erkin hayatını kaybetti. Şükran Ovalı'dan veda mesajı",
+      "normalized_title": "caner erkin in annesi gulsen erkin hayatini kaybetti sukran ovali dan veda mesaji",
+      "url": "https://www.ntv.com.tr/yasam/caner-erkinin-annesi-gulsen-erkin-hayatini-kaybetti-sukran-ovalidan-veda-mesaji-1756868",
+      "source": "ntv.com.tr",
+      "source_role": "publisher",
+      "source_domain": "ntv.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-25T14:08:51.408200+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "ntv.com.tr",
+          "source_domain": "ntv.com.tr",
+          "url": "https://www.ntv.com.tr/yasam/caner-erkinin-annesi-gulsen-erkin-hayatini-kaybetti-sukran-ovalidan-veda-mesaji-1756868",
+          "title": "Caner Erkin'in annesi Gülşen Erkin hayatını kaybetti. Şükran Ovalı'dan veda mesajı"
+        }
+      ],
+      "publisher_domains": [
+        "ntv.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 2,
+      "discovery_item_count": 1,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.5,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
       "title": "Aslı Tunç yorumladı | Clint Eastwood’un ardından: Westernlerin ötesinde bir sanatçı",
       "normalized_title": "asli tunc yorumladi clint eastwood un ardindan westernlerin otesinde bir sanatci",
       "url": "https://medyascope.tv/2026/12/24/asli-tunc-yorumladi-clint-eastwoodun-ardindan-westernlerin-otesinde-bir-sanatci/",
@@ -510,7 +621,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.700569+00:00",
+      "collected_at": "2026-12-25T14:08:51.406529+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -538,6 +649,43 @@
       "coverage_label": "single_publisher"
     },
     {
+      "title": "DiCaprio, Clint Eastwood'u andı: 'Onunla çalıştığım için şanslıyım'",
+      "normalized_title": "dicaprio clint eastwood u andi onunla calistigim icin sansliyim",
+      "url": "https://tr.euronews.com/2026/12/25/leonardo-dicapriodan-clint-eastwooda-nadir-kisisel-taziye-mesaji",
+      "source": "tr.euronews.com",
+      "source_role": "publisher",
+      "source_domain": "tr.euronews.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-25T14:08:51.406645+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "tr.euronews.com",
+          "source_domain": "tr.euronews.com",
+          "url": "https://tr.euronews.com/2026/12/25/leonardo-dicapriodan-clint-eastwooda-nadir-kisisel-taziye-mesaji",
+          "title": "DiCaprio, Clint Eastwood'u andı: 'Onunla çalıştığım için şanslıyım'"
+        }
+      ],
+      "publisher_domains": [
+        "tr.euronews.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
       "title": "Efsane yıldızın ölüm nedeni belirlendi",
       "normalized_title": "efsane yildizin olum nedeni belirlendi",
       "url": "https://www.hurriyet.com.tr/kelebek/magazin/efsane-yildizin-olum-nedeni-aciklandi-43424937",
@@ -547,7 +695,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.700666+00:00",
+      "collected_at": "2026-12-25T14:08:51.406720+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -575,29 +723,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Oscarlı oyuncu ve yönetmen Clint Eastwood 96 yaşında hayatını kaybetti",
-      "normalized_title": "oscarli oyuncu ve yonetmen clint eastwood 96 yasinda hayatini kaybetti",
-      "url": "https://aa.com.tr/tr/info/infografik/55501",
-      "source": "aa.com.tr",
+      "title": "Clint Eastwood Sinema İçin Yaşadı ve Film Yapmayı Hiç Bırakmadı",
+      "normalized_title": "clint eastwood sinema icin yasadi ve film yapmayi hic birakmadi",
+      "url": "https://gq.com.tr/clint-eastwood-96-yasinda-vefat-etti",
+      "source": "gq.com.tr",
       "source_role": "publisher",
-      "source_domain": "aa.com.tr",
+      "source_domain": "gq.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.700725+00:00",
+      "collected_at": "2026-12-25T14:08:51.406799+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "aa.com.tr",
-          "source_domain": "aa.com.tr",
-          "url": "https://aa.com.tr/tr/info/infografik/55501",
-          "title": "Oscarlı oyuncu ve yönetmen Clint Eastwood 96 yaşında hayatını kaybetti"
+          "source": "gq.com.tr",
+          "source_domain": "gq.com.tr",
+          "url": "https://gq.com.tr/clint-eastwood-96-yasinda-vefat-etti",
+          "title": "Clint Eastwood Sinema İçin Yaşadı ve Film Yapmayı Hiç Bırakmadı"
         }
       ],
       "publisher_domains": [
-        "aa.com.tr"
+        "gq.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -612,103 +760,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Hollywood yıldızları Clint Eastwood'un yasını tutuyor",
-      "normalized_title": "hollywood yildizlari clint eastwood un yasini tutuyor",
-      "url": "https://www.haberturk.com/magazin/foto/hollywood-yildizlari-clint-eastwood-un-yasini-tutuyor-3937446",
-      "source": "haberturk.com",
+      "title": "Apar topar ameliyata alınmıştı! İşte Seksenler'in yıldızı Yalçın Özden'in sağlık durumu...",
+      "normalized_title": "apar topar ameliyata alinmisti iste seksenler in yildizi yalcin ozden in saglik durumu",
+      "url": "https://www.cnnturk.com/magazin/galeri/apar-topar-ameliyata-alinmisti-iste-seksenlerin-yildizi-yalcin-ozdenin-saglik-durumu-3511907",
+      "source": "cnnturk.com",
       "source_role": "publisher",
-      "source_domain": "haberturk.com",
+      "source_domain": "cnnturk.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.700768+00:00",
+      "collected_at": "2026-12-25T14:08:51.407392+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/foto/hollywood-yildizlari-clint-eastwood-un-yasini-tutuyor-3937446",
-          "title": "Hollywood yıldızları Clint Eastwood'un yasını tutuyor"
+          "source": "cnnturk.com",
+          "source_domain": "cnnturk.com",
+          "url": "https://www.cnnturk.com/magazin/galeri/apar-topar-ameliyata-alinmisti-iste-seksenlerin-yildizi-yalcin-ozdenin-saglik-durumu-3511907",
+          "title": "Apar topar ameliyata alınmıştı! İşte Seksenler'in yıldızı Yalçın Özden'in sağlık durumu..."
         }
       ],
       "publisher_domains": [
-        "haberturk.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Türk sinemasının dev ismi Ahmet Mekin'den sevenlerine mesaj: 'Sağlığım çok iyi, beni merak etmeyin'",
-      "normalized_title": "turk sinemasinin dev ismi ahmet mekin den sevenlerine mesaj sagligim cok iyi beni merak etmeyin",
-      "url": "https://www.cumhuriyet.com.tr/kultur-sanat/turk-sinemasinin-dev-ismi-ahmet-mekin-den-sevenlerine-mesaj-sagligim-cok-iyi-beni-merak-etmeyin-2567961",
-      "source": "cumhuriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.700829+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/kultur-sanat/turk-sinemasinin-dev-ismi-ahmet-mekin-den-sevenlerine-mesaj-sagligim-cok-iyi-beni-merak-etmeyin-2567961",
-          "title": "Türk sinemasının dev ismi Ahmet Mekin'den sevenlerine mesaj: 'Sağlığım çok iyi, beni merak etmeyin'"
-        }
-      ],
-      "publisher_domains": [
-        "cumhuriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Ahmet Mekin yürüyüşte düşüp kalçasını kırmıştı! Son durumunu kendisi anlattı",
-      "normalized_title": "ahmet mekin yuruyuste dusup kalcasini kirmisti son durumunu kendisi anlatti",
-      "url": "https://www.haberler.com/guncel/kalca-kirigi-olan-95-yasindaki-ahmet-mekin-20560031-haberi/",
-      "source": "haberler.com",
-      "source_role": "publisher",
-      "source_domain": "haberler.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.700987+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "haberler.com",
-          "source_domain": "haberler.com",
-          "url": "https://www.haberler.com/guncel/kalca-kirigi-olan-95-yasindaki-ahmet-mekin-20560031-haberi/",
-          "title": "Ahmet Mekin yürüyüşte düşüp kalçasını kırmıştı! Son durumunu kendisi anlattı"
-        }
-      ],
-      "publisher_domains": [
-        "haberler.com"
+        "cnnturk.com"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -732,7 +806,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.701027+00:00",
+      "collected_at": "2026-12-25T14:08:51.407520+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -760,8 +834,8 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Bergüzar Korel'den yeni yıl itirafı! Sahne için 'Hobi olamaz' dedi",
-      "normalized_title": "berguzar korel den yeni yil itirafi sahne icin hobi olamaz dedi",
+      "title": "Bergüzar Korel'den sahne çıkışı! 'Ciddi emek verilmesi gereken bir iş'",
+      "normalized_title": "berguzar korel den sahne cikisi ciddi emek verilmesi gereken bir is",
       "url": "https://www.sondakika.com/haber/haber-berguzar-korelden-yeni-yil-itirafi-sahne-icin-20560316/",
       "source": "sondakika.com",
       "source_role": "publisher",
@@ -769,7 +843,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.701073+00:00",
+      "collected_at": "2026-12-25T14:08:51.407596+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -778,7 +852,7 @@
           "source": "sondakika.com",
           "source_domain": "sondakika.com",
           "url": "https://www.sondakika.com/haber/haber-berguzar-korelden-yeni-yil-itirafi-sahne-icin-20560316/",
-          "title": "Bergüzar Korel'den yeni yıl itirafı! Sahne için 'Hobi olamaz' dedi"
+          "title": "Bergüzar Korel'den sahne çıkışı! 'Ciddi emek verilmesi gereken bir iş'"
         }
       ],
       "publisher_domains": [
@@ -797,29 +871,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Bergüzar Korel'in konser hazırlığı şaşırttı! 'Asker gibi yaşıyorum'",
-      "normalized_title": "berguzar korel in konser hazirligi sasirtti asker gibi yasiyorum",
-      "url": "https://www.gunes.com/magazin/berguzar-korelin-konser-hazirligi-sasirtti-asker-gibi-yasiyorum-1231746",
-      "source": "gunes.com",
+      "title": "Bergüzar Korel konserinde ezan okununca müziği durdurdu",
+      "normalized_title": "berguzar korel konserinde ezan okununca muzigi durdurdu",
+      "url": "https://www.avrupagazete.co.uk/berguzar-korel-konserinde-ezan-okununca-muzigi-durdurdu",
+      "source": "avrupagazete.co.uk",
       "source_role": "publisher",
-      "source_domain": "gunes.com",
+      "source_domain": "avrupagazete.co.uk",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.701118+00:00",
+      "collected_at": "2026-12-25T14:08:51.407722+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "gunes.com",
-          "source_domain": "gunes.com",
-          "url": "https://www.gunes.com/magazin/berguzar-korelin-konser-hazirligi-sasirtti-asker-gibi-yasiyorum-1231746",
-          "title": "Bergüzar Korel'in konser hazırlığı şaşırttı! 'Asker gibi yaşıyorum'"
+          "source": "avrupagazete.co.uk",
+          "source_domain": "avrupagazete.co.uk",
+          "url": "https://www.avrupagazete.co.uk/berguzar-korel-konserinde-ezan-okununca-muzigi-durdurdu",
+          "title": "Bergüzar Korel konserinde ezan okununca müziği durdurdu"
         }
       ],
       "publisher_domains": [
-        "gunes.com"
+        "avrupagazete.co.uk"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -834,29 +908,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Bergüzar Korel'in konserinde sürpriz anlar! Minik hayranları sahneyi ele geçirdi",
-      "normalized_title": "berguzar korel in konserinde surpriz anlar minik hayranlari sahneyi ele gecirdi",
-      "url": "https://www.milliyet.com.tr/magazin/galeri/berguzar-korelin-konserinde-surpriz-anlar-minik-hayranlari-sahneyi-ele-gecirdi-7725426",
-      "source": "milliyet.com.tr",
+      "title": "Kadir İnanır'ın miras kavgasında yeni perde! Mirasçılardan iptal davası",
+      "normalized_title": "kadir inanir in miras kavgasinda yeni perde mirascilardan iptal davasi",
+      "url": "https://www.posta.com.tr/galeri/kadir-inanirin-miras-kavgasinda-yeni-perde-mirascilardan-iptal-davasi-3080579",
+      "source": "posta.com.tr",
       "source_role": "publisher",
-      "source_domain": "milliyet.com.tr",
+      "source_domain": "posta.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.701166+00:00",
+      "collected_at": "2026-12-25T14:08:51.407960+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "milliyet.com.tr",
-          "source_domain": "milliyet.com.tr",
-          "url": "https://www.milliyet.com.tr/magazin/galeri/berguzar-korelin-konserinde-surpriz-anlar-minik-hayranlari-sahneyi-ele-gecirdi-7725426",
-          "title": "Bergüzar Korel'in konserinde sürpriz anlar! Minik hayranları sahneyi ele geçirdi"
+          "source": "posta.com.tr",
+          "source_domain": "posta.com.tr",
+          "url": "https://www.posta.com.tr/galeri/kadir-inanirin-miras-kavgasinda-yeni-perde-mirascilardan-iptal-davasi-3080579",
+          "title": "Kadir İnanır'ın miras kavgasında yeni perde! Mirasçılardan iptal davası"
         }
       ],
       "publisher_domains": [
-        "milliyet.com.tr"
+        "posta.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -871,16 +945,16 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Yalçın Özden yoğun bakımda",
-      "normalized_title": "yalcin ozden yogun bakimda",
-      "url": "https://www.hurriyet.com.tr/kelebek/hayat/yalcin-ozden-yogun-bakimda-43425805",
+      "title": "Benim şarkılarım balon değil",
+      "normalized_title": "benim sarkilarim balon degil",
+      "url": "https://www.hurriyet.com.tr/kelebek/stil/benim-sarkilarim-balon-degil-43426217",
       "source": "hurriyet.com.tr",
       "source_role": "publisher",
       "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.701244+00:00",
+      "collected_at": "2026-12-25T14:08:51.408121+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -888,8 +962,8 @@
         {
           "source": "hurriyet.com.tr",
           "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/yalcin-ozden-yogun-bakimda-43425805",
-          "title": "Yalçın Özden yoğun bakımda"
+          "url": "https://www.hurriyet.com.tr/kelebek/stil/benim-sarkilarim-balon-degil-43426217",
+          "title": "Benim şarkılarım balon değil"
         }
       ],
       "publisher_domains": [
@@ -908,29 +982,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Çocuklar Duymasın'ın yıldızı Yalçın Özden'in sağlık durumu nasıl? Yeniden ameliyata alındı! 'Ne olur dua edin'",
-      "normalized_title": "cocuklar duymasin in yildizi yalcin ozden in saglik durumu nasil yeniden ameliyata alindi ne olur dua edin",
-      "url": "https://www.cnnturk.com/magazin/cocuklar-duymasinin-yildizi-yalcin-ozdenin-saglik-durumu-nasil-yeniden-ameliyata-alindi-ne-olur-dua-edin-3511424",
-      "source": "cnnturk.com",
+      "title": "Caner Erkin'e büyük vefasızlık! Cenazedeki detay tepki çekti",
+      "normalized_title": "caner erkin e buyuk vefasizlik cenazedeki detay tepki cekti",
+      "url": "https://www.sondakika.com/spor/haber-caner-erkine-buyuk-vefasizlik-cenazedeki-detay-20559751/",
+      "source": "sondakika.com",
       "source_role": "publisher",
-      "source_domain": "cnnturk.com",
+      "source_domain": "sondakika.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.701344+00:00",
+      "collected_at": "2026-12-25T14:08:51.408270+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "cnnturk.com",
-          "source_domain": "cnnturk.com",
-          "url": "https://www.cnnturk.com/magazin/cocuklar-duymasinin-yildizi-yalcin-ozdenin-saglik-durumu-nasil-yeniden-ameliyata-alindi-ne-olur-dua-edin-3511424",
-          "title": "Çocuklar Duymasın'ın yıldızı Yalçın Özden'in sağlık durumu nasıl? Yeniden ameliyata alındı! 'Ne olur dua edin'"
+          "source": "sondakika.com",
+          "source_domain": "sondakika.com",
+          "url": "https://www.sondakika.com/spor/haber-caner-erkine-buyuk-vefasizlik-cenazedeki-detay-20559751/",
+          "title": "Caner Erkin'e büyük vefasızlık! Cenazedeki detay tepki çekti"
         }
       ],
       "publisher_domains": [
-        "cnnturk.com"
+        "sondakika.com"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -945,16 +1019,53 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Kendall Jenner ve Jacob Elordi, Kendi Çift Stillerini Kayak Pistine Taşıyor",
-      "normalized_title": "kendall jenner ve jacob elordi kendi cift stillerini kayak pistine tasiyor",
-      "url": "https://vogue.com.tr/unlu-stili/kendall-jenner-ve-jacob-elordi-kendi-cift-stillerini-kayak-pistine-tasiyor",
+      "title": "Eski milli futbolcu Caner Erkin'in annesi son yolculuğuna uğurlandı",
+      "normalized_title": "eski milli futbolcu caner erkin in annesi son yolculuguna ugurlandi",
+      "url": "https://www.dha.com.tr/yerel-haberler/balikesir/edremit/eski-milli-futbolcu-caner-erkinin-annesi-son-y-3005956",
+      "source": "dha.com.tr",
+      "source_role": "publisher",
+      "source_domain": "dha.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-25T14:08:51.408408+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "dha.com.tr",
+          "source_domain": "dha.com.tr",
+          "url": "https://www.dha.com.tr/yerel-haberler/balikesir/edremit/eski-milli-futbolcu-caner-erkinin-annesi-son-y-3005956",
+          "title": "Eski milli futbolcu Caner Erkin'in annesi son yolculuğuna uğurlandı"
+        }
+      ],
+      "publisher_domains": [
+        "dha.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Kendall Jenner ve Jacob Elordi, Çift Stillerini Kayak Pistine Taşıyor",
+      "normalized_title": "kendall jenner ve jacob elordi cift stillerini kayak pistine tasiyor",
+      "url": "https://vogue.com.tr/unlu-stili/kendall-jenner-ve-jacob-elordi-cift-stillerini-kayak-pistine-tasiyor",
       "source": "vogue.com.tr",
       "source_role": "publisher",
       "source_domain": "vogue.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.701392+00:00",
+      "collected_at": "2026-12-25T14:08:51.408757+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -962,8 +1073,8 @@
         {
           "source": "vogue.com.tr",
           "source_domain": "vogue.com.tr",
-          "url": "https://vogue.com.tr/unlu-stili/kendall-jenner-ve-jacob-elordi-kendi-cift-stillerini-kayak-pistine-tasiyor",
-          "title": "Kendall Jenner ve Jacob Elordi, Kendi Çift Stillerini Kayak Pistine Taşıyor"
+          "url": "https://vogue.com.tr/unlu-stili/kendall-jenner-ve-jacob-elordi-cift-stillerini-kayak-pistine-tasiyor",
+          "title": "Kendall Jenner ve Jacob Elordi, Çift Stillerini Kayak Pistine Taşıyor"
         }
       ],
       "publisher_domains": [
@@ -982,238 +1093,16 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Jülide Kural harekete geçti",
-      "normalized_title": "julide kural harekete gecti",
-      "url": "https://www.haberturk.com/magazin/foto/julide-kural-harekete-gecti-3937157",
-      "source": "haberturk.com",
-      "source_role": "publisher",
-      "source_domain": "haberturk.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.701489+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/foto/julide-kural-harekete-gecti-3937157",
-          "title": "Jülide Kural harekete geçti"
-        }
-      ],
-      "publisher_domains": [
-        "haberturk.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Kadir İnanır'ın vasiyetnamesi davalık oldu",
-      "normalized_title": "kadir inanir in vasiyetnamesi davalik oldu",
-      "url": "https://www.odatv.com/magazin/kadir-inanirin-vasiyetnamesi-davalik-oldu-120176797",
-      "source": "odatv.com",
-      "source_role": "publisher",
-      "source_domain": "odatv.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.701524+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "odatv.com",
-          "source_domain": "odatv.com",
-          "url": "https://www.odatv.com/magazin/kadir-inanirin-vasiyetnamesi-davalik-oldu-120176797",
-          "title": "Kadir İnanır'ın vasiyetnamesi davalık oldu"
-        }
-      ],
-      "publisher_domains": [
-        "odatv.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Caner Erkin'in annesi Gülşen Erkin hayatını kaybetti. Şükran Ovalı'dan veda mesajı",
-      "normalized_title": "caner erkin in annesi gulsen erkin hayatini kaybetti sukran ovali dan veda mesaji",
-      "url": "https://www.ntv.com.tr/yasam/caner-erkinin-annesi-gulsen-erkin-hayatini-kaybetti-sukran-ovalidan-veda-mesaji-1756868",
-      "source": "ntv.com.tr",
-      "source_role": "publisher",
-      "source_domain": "ntv.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.701641+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/caner-erkinin-annesi-gulsen-erkin-hayatini-kaybetti-sukran-ovalidan-veda-mesaji-1756868",
-          "title": "Caner Erkin'in annesi Gülşen Erkin hayatını kaybetti. Şükran Ovalı'dan veda mesajı"
-        }
-      ],
-      "publisher_domains": [
-        "ntv.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "6 gollü maçta Rizespor turladı",
-      "normalized_title": "6 gollu macta rizespor turladi",
-      "url": "https://www.trtspor.com.tr/haber/futbol/6-gollu-macta-rizespor-turladi-34665975",
-      "source": "trtspor.com.tr",
-      "source_role": "publisher",
-      "source_domain": "trtspor.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.701678+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "trtspor.com.tr",
-          "source_domain": "trtspor.com.tr",
-          "url": "https://www.trtspor.com.tr/haber/futbol/6-gollu-macta-rizespor-turladi-34665975",
-          "title": "6 gollü maçta Rizespor turladı"
-        }
-      ],
-      "publisher_domains": [
-        "trtspor.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Eski milli futbolcu Caner Erkin'in annesi son yolculuğuna uğurlandı",
-      "normalized_title": "eski milli futbolcu caner erkin in annesi son yolculuguna ugurlandi",
-      "url": "https://yerel-haberler.haberturk.com/balikesir-haberleri/eski-milli-futbolcu-caner-erkinin-annesi-son-yolculuguna-ugurlandi-119560403",
-      "source": "yerel-haberler.haberturk.com",
-      "source_role": "publisher",
-      "source_domain": "yerel-haberler.haberturk.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.701722+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "yerel-haberler.haberturk.com",
-          "source_domain": "yerel-haberler.haberturk.com",
-          "url": "https://yerel-haberler.haberturk.com/balikesir-haberleri/eski-milli-futbolcu-caner-erkinin-annesi-son-yolculuguna-ugurlandi-119560403",
-          "title": "Eski milli futbolcu Caner Erkin'in annesi son yolculuğuna uğurlandı"
-        }
-      ],
-      "publisher_domains": [
-        "yerel-haberler.haberturk.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Caner Erkin ile Şükran Ovalı’nın acı günü! Gülşen Erkin’e gözyaşları arasında son veda",
-      "normalized_title": "caner erkin ile sukran ovali nin aci gunu gulsen erkin e gozyaslari arasinda son veda",
-      "url": "https://www.takvim.com.tr/magazin/2026/12/23/caner-erkinin-anne-acisi-sukran-ovalidan-yurek-burkan-veda",
-      "source": "takvim.com.tr",
-      "source_role": "publisher",
-      "source_domain": "takvim.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.701778+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "takvim.com.tr",
-          "source_domain": "takvim.com.tr",
-          "url": "https://www.takvim.com.tr/magazin/2026/12/23/caner-erkinin-anne-acisi-sukran-ovalidan-yurek-burkan-veda",
-          "title": "Caner Erkin ile Şükran Ovalı’nın acı günü! Gülşen Erkin’e gözyaşları arasında son veda"
-        }
-      ],
-      "publisher_domains": [
-        "takvim.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Kubilay Aka’dan şöhret itirafı: Kibirlenmeye başladım",
-      "normalized_title": "kubilay aka dan sohret itirafi kibirlenmeye basladim",
-      "url": "https://www.hurriyet.com.tr/kelebek/hayat/kubilay-akadan-sohret-itirafi-kibirlenmeye-basladim-43426212",
+      "title": "‘İlk zamanlarda ismimi değiştirmem teklif edildi’",
+      "normalized_title": "ilk zamanlarda ismimi degistirmem teklif edildi",
+      "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/ilk-zamanlarda-ismimi-degistirmem-teklif-edildi-43419360",
       "source": "hurriyet.com.tr",
       "source_role": "publisher",
       "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.701870+00:00",
+      "collected_at": "2026-12-25T14:08:51.408899+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1221,8 +1110,8 @@
         {
           "source": "hurriyet.com.tr",
           "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/kubilay-akadan-sohret-itirafi-kibirlenmeye-basladim-43426212",
-          "title": "Kubilay Aka’dan şöhret itirafı: Kibirlenmeye başladım"
+          "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/ilk-zamanlarda-ismimi-degistirmem-teklif-edildi-43419360",
+          "title": "‘İlk zamanlarda ismimi değiştirmem teklif edildi’"
         }
       ],
       "publisher_domains": [
@@ -1241,16 +1130,53 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "‘Aşk bilinçli bir delilik’",
-      "normalized_title": "ask bilincli bir delilik",
-      "url": "https://www.milliyet.com.tr/magazin/ask-bilincli-bir-delilik-7742541",
+      "title": "Özge Törer'in Ferda'ya dönüşümü",
+      "normalized_title": "ozge torer in ferda ya donusumu",
+      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ozge-torerin-ferdaya-donusumu-43425567",
+      "source": "hurriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "hurriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-25T14:08:51.408954+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ozge-torerin-ferdaya-donusumu-43425567",
+          "title": "Özge Törer'in Ferda'ya dönüşümü"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Özge’nin ‘Ferda’ mesaisi",
+      "normalized_title": "ozge nin ferda mesaisi",
+      "url": "https://www.milliyet.com.tr/magazin/ozgenin-ferda-mesaisi-7728567",
       "source": "milliyet.com.tr",
       "source_role": "publisher",
       "source_domain": "milliyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.701956+00:00",
+      "collected_at": "2026-12-25T14:08:51.409022+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1258,8 +1184,8 @@
         {
           "source": "milliyet.com.tr",
           "source_domain": "milliyet.com.tr",
-          "url": "https://www.milliyet.com.tr/magazin/ask-bilincli-bir-delilik-7742541",
-          "title": "‘Aşk bilinçli bir delilik’"
+          "url": "https://www.milliyet.com.tr/magazin/ozgenin-ferda-mesaisi-7728567",
+          "title": "Özge’nin ‘Ferda’ mesaisi"
         }
       ],
       "publisher_domains": [
@@ -1278,16 +1204,90 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Gelin dizisinin yıldızı Cenay Türksever: \"Kenan İmirzalıoğlu ile oynamayı çok isterim\"",
-      "normalized_title": "gelin dizisinin yildizi cenay turksever kenan imirzalioglu ile oynamayi cok isterim",
-      "url": "https://www.ntv.com.tr/yasam/gelin-dizisinin-yildizi-cenay-turksever-kenan-imirzalioglu-ile-oynamayi-cok-isterim-1757052",
+      "title": "Karakuyu Ferda kim, gerçek adı ne? Ferda ile Fikriye aynı kişi mi, Ferda'yı kim oynuyor?",
+      "normalized_title": "karakuyu ferda kim gercek adi ne ferda ile fikriye ayni kisi mi ferda yi kim oynuyor",
+      "url": "https://www.sporx.com/karakuyu-ferda-kim-gercek-adi-ne-ferda-ile-fikriye-ayni-kisi-mi-ferda-yi-kim-oynuyor-SXHBQ1188006SXQ",
+      "source": "sporx.com",
+      "source_role": "publisher",
+      "source_domain": "sporx.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-25T14:08:51.409109+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "sporx.com",
+          "source_domain": "sporx.com",
+          "url": "https://www.sporx.com/karakuyu-ferda-kim-gercek-adi-ne-ferda-ile-fikriye-ayni-kisi-mi-ferda-yi-kim-oynuyor-SXHBQ1188006SXQ",
+          "title": "Karakuyu Ferda kim, gerçek adı ne? Ferda ile Fikriye aynı kişi mi, Ferda'yı kim oynuyor?"
+        }
+      ],
+      "publisher_domains": [
+        "sporx.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "27 yıllık evlilikleri 10 dakikada bitmişti: Çocuklarıyla buluştular",
+      "normalized_title": "27 yillik evlilikleri 10 dakikada bitmisti cocuklariyla bulustular",
+      "url": "https://www.sozcu.com.tr/27-yillik-evlilikleri-10-dakikada-bitmisti-cocuklariyla-bulustular-p393698",
+      "source": "sozcu.com.tr",
+      "source_role": "publisher",
+      "source_domain": "sozcu.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-25T14:08:51.409236+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/27-yillik-evlilikleri-10-dakikada-bitmisti-cocuklariyla-bulustular-p393698",
+          "title": "27 yıllık evlilikleri 10 dakikada bitmişti: Çocuklarıyla buluştular"
+        }
+      ],
+      "publisher_domains": [
+        "sozcu.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Bülent Ersoy, halaybaşı oldu. Övgü dolu sözleri ilgiyle karşılandı",
+      "normalized_title": "bulent ersoy halaybasi oldu ovgu dolu sozleri ilgiyle karsilandi",
+      "url": "https://www.ntv.com.tr/yasam/galeri-bulent-ersoy-halaybasi-oldu-ovgu-dolu-sozleri-ilgiyle-karsilandi-1756362",
       "source": "ntv.com.tr",
       "source_role": "publisher",
       "source_domain": "ntv.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-25T08:43:48.702010+00:00",
+      "collected_at": "2026-12-25T14:08:51.409435+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1295,8 +1295,8 @@
         {
           "source": "ntv.com.tr",
           "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/gelin-dizisinin-yildizi-cenay-turksever-kenan-imirzalioglu-ile-oynamayi-cok-isterim-1757052",
-          "title": "Gelin dizisinin yıldızı Cenay Türksever: \"Kenan İmirzalıoğlu ile oynamayı çok isterim\""
+          "url": "https://www.ntv.com.tr/yasam/galeri-bulent-ersoy-halaybasi-oldu-ovgu-dolu-sozleri-ilgiyle-karsilandi-1756362",
+          "title": "Bülent Ersoy, halaybaşı oldu. Övgü dolu sözleri ilgiyle karşılandı"
         }
       ],
       "publisher_domains": [
