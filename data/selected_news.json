@@ -1,82 +1,89 @@
 {
-  "generated_at": "2026-12-27T08:26:20.397314+00:00",
-  "candidate_count": 61,
-  "event_group_count": 47,
-  "multi_publisher_event_count": 8,
+  "generated_at": "2026-12-27T13:46:40.236628+00:00",
+  "candidate_count": 72,
+  "event_group_count": 49,
+  "multi_publisher_event_count": 9,
   "selection_count": 3,
   "target_count": 3,
   "note": "Trend score is a heuristic proxy based on distinct publisher coverage, discovery-feed repetition and recency; it is not a measured view/share count. Selected items still require verification and visual-rights review.",
   "items": [
     {
-      "title": "Teoman: 2027 mesajı: Herkesi zor günler bekliyor",
-      "normalized_title": "teoman 2027 mesaji herkesi zor gunler bekliyor",
-      "url": "https://www.odatv.com/magazin/teoman-2027-mesaji-herkesi-zor-gunler-bekliyor-120176935",
-      "source": "odatv.com",
+      "title": "Kerem Alışık ve Sibel Turnagöl'ün mutlu günü: Oğulları Sadri Alışık nişanlandı",
+      "normalized_title": "kerem alisik ve sibel turnagol un mutlu gunu ogullari sadri alisik nisanlandi",
+      "url": "https://www.sozcu.com.tr/kerem-alisik-ve-sibel-turnagol-un-mutlu-gunu-ogullari-sadri-alisik-nisanlandi-p394064",
+      "source": "sozcu.com.tr",
       "source_role": "publisher",
-      "source_domain": "odatv.com",
+      "source_domain": "sozcu.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.808186+00:00",
+      "collected_at": "2026-12-27T13:46:05.505353+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/teoman-2027-de-herkesi-zor-gunler-bekliyor-3937935",
-          "title": "Teoman: 2027'de herkesi zor günler bekliyor"
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/kerem-alisik-ve-sibel-turnagol-un-mutlu-gunu-ogullari-sadri-alisik-nisanlandi-p394064",
+          "title": "Kerem Alışık ve Sibel Turnagöl'ün mutlu günü: Oğulları Sadri Alışık nişanlandı"
         },
         {
-          "source": "odatv.com",
-          "source_domain": "odatv.com",
-          "url": "https://www.odatv.com/magazin/teoman-2027-mesaji-herkesi-zor-gunler-bekliyor-120176935",
-          "title": "Teoman: 2027 mesajı: Herkesi zor günler bekliyor"
+          "source": "posta.com.tr",
+          "source_domain": "posta.com.tr",
+          "url": "https://www.posta.com.tr/galeri/kerem-alisik-ve-sibel-turnagolun-oglu-sadri-alisik-nisanlandi-3081118",
+          "title": "Kerem Alışık ve Sibel Turnagöl'ün oğlu Sadri Alışık nişanlandı!"
+        },
+        {
+          "source": "saraymedya.com",
+          "source_domain": "saraymedya.com",
+          "url": "https://www.saraymedya.com/haber/kerem-alisik-ve-sibel-turnagol-ayni-karede-ogullari-nisanlandi_338869/",
+          "title": "Kerem Alışık ve Sibel Turnagöl aynı karede! Oğulları nişanlandı"
         }
       ],
       "publisher_domains": [
-        "haberturk.com",
-        "odatv.com"
+        "posta.com.tr",
+        "saraymedya.com",
+        "sozcu.com.tr"
       ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
+      "publisher_count": 3,
+      "direct_article_count": 3,
+      "event_member_count": 3,
       "discovery_item_count": 0,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 20.0,
+      "popularity_score": 30.0,
       "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Kadir İnanır'ın miras davasında adı geçen Soner Arıca'dan açıklama: 'Kimseye vekâlet vermedim'",
-      "normalized_title": "kadir inanir in miras davasinda adi gecen soner arica dan aciklama kimseye vekalet vermedim",
-      "url": "https://www.cumhuriyet.com.tr/magazin/kadir-inanir-in-miras-davasinda-adi-gecen-soner-arica-dan-aciklama-kimseye-vekalet-vermedim-2568260",
-      "source": "cumhuriyet.com.tr",
+      "title": "Deniz Baysal'ın annesi Canan İve son yolculuğuna uğurlandı",
+      "normalized_title": "deniz baysal in annesi canan ive son yolculuguna ugurlandi",
+      "url": "https://www.hurriyet.com.tr/kelebek/hayat/deniz-baysalin-annesi-canan-ive-son-yolculuguna-ugurlandi-43428817",
+      "source": "hurriyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
+      "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.808277+00:00",
+      "collected_at": "2026-12-27T13:46:05.505275+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/magazin/kadir-inanir-in-miras-davasinda-adi-gecen-soner-arica-dan-aciklama-kimseye-vekalet-vermedim-2568260",
-          "title": "Kadir İnanır'ın miras davasında adı geçen Soner Arıca'dan açıklama: 'Kimseye vekâlet vermedim'"
-        },
-        {
           "source": "hurriyet.com.tr",
           "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/soner-aricadan-vasiyet-aciklamasi-43427567",
-          "title": "Soner Arıca'dan 'vasiyet' açıklaması"
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/deniz-baysalin-annesi-canan-ive-son-yolculuguna-ugurlandi-43428817",
+          "title": "Deniz Baysal'ın annesi Canan İve son yolculuğuna uğurlandı"
+        },
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/yasam/oyuncu-deniz-baysal-in-annesi-canan-ive-hayatini-kaybetti-2568200",
+          "title": "Oyuncu Deniz Baysal'ın annesi Canan İve hayatını kaybetti"
         }
       ],
       "publisher_domains": [
@@ -96,36 +103,36 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Ünlü iş insanı ile nişanlandı; Wanda Nara üçüncü kez evleniyor",
-      "normalized_title": "unlu is insani ile nisanlandi wanda nara ucuncu kez evleniyor",
-      "url": "https://t24.com.tr/magazin/unlu-is-insani-ile-nisanlandi-wanda-nara-ucuncu-kez-evleniyor,1366239",
-      "source": "t24.com.tr",
+      "title": "Kibariye'den Orhan Gencebay'a yanıt: Arabesk bu ülkenin gerçeği",
+      "normalized_title": "kibariye den orhan gencebay a yanit arabesk bu ulkenin gercegi",
+      "url": "https://www.habersunum.com/kibariye-den-orhan-gencebay-a-yanit-arabesk-bu-ulkenin-gercegi-97729/",
+      "source": "habersunum.com",
       "source_role": "publisher",
-      "source_domain": "t24.com.tr",
+      "source_domain": "habersunum.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.809553+00:00",
+      "collected_at": "2026-12-27T13:46:05.505604+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/foto/wanda-nara-ucuncu-kez-evleniyor-3937899",
-          "title": "Wanda Nara üçüncü kez evleniyor"
+          "source": "milliyet.com.tr",
+          "source_domain": "milliyet.com.tr",
+          "url": "https://www.milliyet.com.tr/magazin/arabesk-bu-ulkenin-gercegi-7827557",
+          "title": "‘Arabesk bu ülkenin gerçeği’"
         },
         {
-          "source": "t24.com.tr",
-          "source_domain": "t24.com.tr",
-          "url": "https://t24.com.tr/magazin/unlu-is-insani-ile-nisanlandi-wanda-nara-ucuncu-kez-evleniyor,1366239",
-          "title": "Ünlü iş insanı ile nişanlandı; Wanda Nara üçüncü kez evleniyor"
+          "source": "habersunum.com",
+          "source_domain": "habersunum.com",
+          "url": "https://www.habersunum.com/kibariye-den-orhan-gencebay-a-yanit-arabesk-bu-ulkenin-gercegi-97729/",
+          "title": "Kibariye'den Orhan Gencebay'a yanıt: Arabesk bu ülkenin gerçeği"
         }
       ],
       "publisher_domains": [
-        "haberturk.com",
-        "t24.com.tr"
+        "habersunum.com",
+        "milliyet.com.tr"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -142,16 +149,16 @@
   ],
   "event_groups_preview": [
     {
-      "title": "Deniz Baysal'ın annesi hayatını kaybetti: Yardım çağrısı yapmıştı",
-      "normalized_title": "deniz baysal in annesi hayatini kaybetti yardim cagrisi yapmisti",
-      "url": "https://www.sozcu.com.tr/deniz-baysal-in-annesi-hayatini-kaybetti-yardim-cagrisi-yapmisti-p393791",
+      "title": "Kerem Alışık ve Sibel Turnagöl'ün mutlu günü: Oğulları Sadri Alışık nişanlandı",
+      "normalized_title": "kerem alisik ve sibel turnagol un mutlu gunu ogullari sadri alisik nisanlandi",
+      "url": "https://www.sozcu.com.tr/kerem-alisik-ve-sibel-turnagol-un-mutlu-gunu-ogullari-sadri-alisik-nisanlandi-p394064",
       "source": "sozcu.com.tr",
       "source_role": "publisher",
       "source_domain": "sozcu.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.807688+00:00",
+      "collected_at": "2026-12-27T13:46:05.505353+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -159,8 +166,59 @@
         {
           "source": "sozcu.com.tr",
           "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/deniz-baysal-in-annesi-hayatini-kaybetti-yardim-cagrisi-yapmisti-p393791",
-          "title": "Deniz Baysal'ın annesi hayatını kaybetti: Yardım çağrısı yapmıştı"
+          "url": "https://www.sozcu.com.tr/kerem-alisik-ve-sibel-turnagol-un-mutlu-gunu-ogullari-sadri-alisik-nisanlandi-p394064",
+          "title": "Kerem Alışık ve Sibel Turnagöl'ün mutlu günü: Oğulları Sadri Alışık nişanlandı"
+        },
+        {
+          "source": "posta.com.tr",
+          "source_domain": "posta.com.tr",
+          "url": "https://www.posta.com.tr/galeri/kerem-alisik-ve-sibel-turnagolun-oglu-sadri-alisik-nisanlandi-3081118",
+          "title": "Kerem Alışık ve Sibel Turnagöl'ün oğlu Sadri Alışık nişanlandı!"
+        },
+        {
+          "source": "saraymedya.com",
+          "source_domain": "saraymedya.com",
+          "url": "https://www.saraymedya.com/haber/kerem-alisik-ve-sibel-turnagol-ayni-karede-ogullari-nisanlandi_338869/",
+          "title": "Kerem Alışık ve Sibel Turnagöl aynı karede! Oğulları nişanlandı"
+        }
+      ],
+      "publisher_domains": [
+        "posta.com.tr",
+        "saraymedya.com",
+        "sozcu.com.tr"
+      ],
+      "publisher_count": 3,
+      "direct_article_count": 3,
+      "event_member_count": 3,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 30.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Deniz Baysal'ın annesi Canan İve son yolculuğuna uğurlandı",
+      "normalized_title": "deniz baysal in annesi canan ive son yolculuguna ugurlandi",
+      "url": "https://www.hurriyet.com.tr/kelebek/hayat/deniz-baysalin-annesi-canan-ive-son-yolculuguna-ugurlandi-43428817",
+      "source": "hurriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "hurriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-27T13:46:05.505275+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/deniz-baysalin-annesi-canan-ive-son-yolculuguna-ugurlandi-43428817",
+          "title": "Deniz Baysal'ın annesi Canan İve son yolculuğuna uğurlandı"
         },
         {
           "source": "cumhuriyet.com.tr",
@@ -171,7 +229,51 @@
       ],
       "publisher_domains": [
         "cumhuriyet.com.tr",
-        "sozcu.com.tr"
+        "hurriyet.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Kibariye'den Orhan Gencebay'a yanıt: Arabesk bu ülkenin gerçeği",
+      "normalized_title": "kibariye den orhan gencebay a yanit arabesk bu ulkenin gercegi",
+      "url": "https://www.habersunum.com/kibariye-den-orhan-gencebay-a-yanit-arabesk-bu-ulkenin-gercegi-97729/",
+      "source": "habersunum.com",
+      "source_role": "publisher",
+      "source_domain": "habersunum.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-27T13:46:05.505604+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "milliyet.com.tr",
+          "source_domain": "milliyet.com.tr",
+          "url": "https://www.milliyet.com.tr/magazin/arabesk-bu-ulkenin-gercegi-7827557",
+          "title": "‘Arabesk bu ülkenin gerçeği’"
+        },
+        {
+          "source": "habersunum.com",
+          "source_domain": "habersunum.com",
+          "url": "https://www.habersunum.com/kibariye-den-orhan-gencebay-a-yanit-arabesk-bu-ulkenin-gercegi-97729/",
+          "title": "Kibariye'den Orhan Gencebay'a yanıt: Arabesk bu ülkenin gerçeği"
+        }
+      ],
+      "publisher_domains": [
+        "habersunum.com",
+        "milliyet.com.tr"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -195,7 +297,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.808186+00:00",
+      "collected_at": "2026-12-27T13:46:05.505874+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -239,7 +341,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.808277+00:00",
+      "collected_at": "2026-12-27T13:46:05.506127+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -260,6 +362,50 @@
       "publisher_domains": [
         "cumhuriyet.com.tr",
         "hurriyet.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Kadir İnanır’ın 12 mirasçısı vasiyetnamenin iptali için dava açtı; yeğeni Soner Arıca'dan açıklama",
+      "normalized_title": "kadir inanir in 12 mirascisi vasiyetnamenin iptali icin dava acti yegeni soner arica dan aciklama",
+      "url": "https://t24.com.tr/magazin/kadir-inanirin-12-mirascisi-vasiyetnamenin-iptali-icin-dava-acti-yegeni-soner-aricadan-aciklama,1366186",
+      "source": "t24.com.tr",
+      "source_role": "publisher",
+      "source_domain": "t24.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-27T13:46:05.507098+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "posta.com.tr",
+          "source_domain": "posta.com.tr",
+          "url": "https://www.posta.com.tr/galeri/kadir-inanirin-mirascisi-olarak-dava-acti-soner-arica-sessizligini-bozdu-3080807",
+          "title": "Kadir İnanır'ın mirasçısı olarak dava açtı! Soner Arıca sessizliğini bozdu"
+        },
+        {
+          "source": "t24.com.tr",
+          "source_domain": "t24.com.tr",
+          "url": "https://t24.com.tr/magazin/kadir-inanirin-12-mirascisi-vasiyetnamenin-iptali-icin-dava-acti-yegeni-soner-aricadan-aciklama,1366186",
+          "title": "Kadir İnanır’ın 12 mirasçısı vasiyetnamenin iptali için dava açtı; yeğeni Soner Arıca'dan açıklama"
+        }
+      ],
+      "publisher_domains": [
+        "posta.com.tr",
+        "t24.com.tr"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -283,7 +429,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.809332+00:00",
+      "collected_at": "2026-12-27T13:46:05.506735+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -327,7 +473,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.809553+00:00",
+      "collected_at": "2026-12-27T13:46:05.507018+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -371,7 +517,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.809806+00:00",
+      "collected_at": "2026-12-27T13:46:05.507197+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -406,104 +552,90 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Türk sinemasının dev ismi Ahmet Mekin'den sevenlerine mesaj: 'Sağlığım çok iyi, beni merak etmeyin'",
-      "normalized_title": "turk sinemasinin dev ismi ahmet mekin den sevenlerine mesaj sagligim cok iyi beni merak etmeyin",
-      "url": "https://www.cumhuriyet.com.tr/kultur-sanat/turk-sinemasinin-dev-ismi-ahmet-mekin-den-sevenlerine-mesaj-sagligim-cok-iyi-beni-merak-etmeyin-2567961",
-      "source": "cumhuriyet.com.tr",
+      "title": "Anneye en acı veda: Rol arkadaşları Deniz Baysal'ın acısına ortak oldu",
+      "normalized_title": "anneye en aci veda rol arkadaslari deniz baysal in acisina ortak oldu",
+      "url": "https://www.sozcu.com.tr/anneye-en-aci-veda-rol-arkadaslari-deniz-baysal-in-acisina-ortak-oldu-p394097",
+      "source": "sozcu.com.tr",
       "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
+      "source_domain": "sozcu.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.810087+00:00",
+      "collected_at": "2026-12-27T13:46:05.505213+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/kultur-sanat/turk-sinemasinin-dev-ismi-ahmet-mekin-den-sevenlerine-mesaj-sagligim-cok-iyi-beni-merak-etmeyin-2567961",
-          "title": "Türk sinemasının dev ismi Ahmet Mekin'den sevenlerine mesaj: 'Sağlığım çok iyi, beni merak etmeyin'"
-        },
-        {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/ahmet-mekin-sagligim-cok-iyi-3937880",
-          "title": "Ahmet Mekin: Sağlığım çok iyi"
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/anneye-en-aci-veda-rol-arkadaslari-deniz-baysal-in-acisina-ortak-oldu-p394097",
+          "title": "Anneye en acı veda: Rol arkadaşları Deniz Baysal'ın acısına ortak oldu"
         }
       ],
       "publisher_domains": [
-        "cumhuriyet.com.tr",
-        "haberturk.com"
+        "sozcu.com.tr"
       ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
       "discovery_item_count": 0,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 20.0,
+      "popularity_score": 10.0,
       "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
-      "coverage_label": "multi_publisher"
+      "coverage_label": "single_publisher"
     },
     {
-      "title": "95 yaşında yıllara meydan okuyor! Ahmet Mekin'den uzun yaşamanın 3 sırrı",
-      "normalized_title": "95 yasinda yillara meydan okuyor ahmet mekin den uzun yasamanin 3 sirri",
-      "url": "https://www.posta.com.tr/galeri/95-yasinda-yillara-meydan-okuyor-ahmet-mekinden-uzun-yasamanin-3-sirri-3080381",
-      "source": "posta.com.tr",
+      "title": "Kerem Alışık ile Sibel Turnagöl’ü buluşturan mutluluk! Nişan töreninde torun göndermesi",
+      "normalized_title": "kerem alisik ile sibel turnagol u bulusturan mutluluk nisan toreninde torun gondermesi",
+      "url": "https://www.takvim.com.tr/magazin/2026/12/27/kerem-alisik-ile-sibel-turnagolu-bulusturan-nisan-toreni",
+      "source": "takvim.com.tr",
       "source_role": "publisher",
-      "source_domain": "posta.com.tr",
+      "source_domain": "takvim.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.810214+00:00",
+      "collected_at": "2026-12-27T13:46:05.505400+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/galeri-yesilcam-efsanesi-ahmet-mekinden-haber-var-iste-uzun-yasaminin-sirri-1757163",
-          "title": "Yeşilçam efsanesi Ahmet Mekin'den haber var. İşte uzun yaşamının sırrı"
-        },
-        {
-          "source": "posta.com.tr",
-          "source_domain": "posta.com.tr",
-          "url": "https://www.posta.com.tr/galeri/95-yasinda-yillara-meydan-okuyor-ahmet-mekinden-uzun-yasamanin-3-sirri-3080381",
-          "title": "95 yaşında yıllara meydan okuyor! Ahmet Mekin'den uzun yaşamanın 3 sırrı"
+          "source": "takvim.com.tr",
+          "source_domain": "takvim.com.tr",
+          "url": "https://www.takvim.com.tr/magazin/2026/12/27/kerem-alisik-ile-sibel-turnagolu-bulusturan-nisan-toreni",
+          "title": "Kerem Alışık ile Sibel Turnagöl’ü buluşturan mutluluk! Nişan töreninde torun göndermesi"
         }
       ],
       "publisher_domains": [
-        "ntv.com.tr",
-        "posta.com.tr"
+        "takvim.com.tr"
       ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
       "discovery_item_count": 0,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 20.0,
+      "popularity_score": 10.0,
       "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
-      "coverage_label": "multi_publisher"
+      "coverage_label": "single_publisher"
     },
     {
-      "title": "Deniz Baysal'ın anne acısı",
-      "normalized_title": "deniz baysal in anne acisi",
-      "url": "https://www.hurriyet.com.tr/kelebek/hayat/deniz-baysalin-anne-acisi-43427540",
+      "title": "Kendisi zaten arabesk",
+      "normalized_title": "kendisi zaten arabesk",
+      "url": "https://www.hurriyet.com.tr/kelebek/hayat/kendisi-zaten-arabesk-43428436",
       "source": "hurriyet.com.tr",
       "source_role": "publisher",
       "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.807575+00:00",
+      "collected_at": "2026-12-27T13:46:05.505505+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -511,8 +643,8 @@
         {
           "source": "hurriyet.com.tr",
           "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/deniz-baysalin-anne-acisi-43427540",
-          "title": "Deniz Baysal'ın anne acısı"
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/kendisi-zaten-arabesk-43428436",
+          "title": "Kendisi zaten arabesk"
         }
       ],
       "publisher_domains": [
@@ -531,29 +663,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "DENİZ BAYSAL KİMDİR? DENİZ BAYSAL KAÇ YAŞINDA, EVLİ Mİ, NERELİ, ANNESİNİN ADI NE? DENİZ BAYSAL'A NE OLDU, ANNESİ Mİ ÖLDÜ? CANAN İVE KİM?",
-      "normalized_title": "deniz baysal kimdir deniz baysal kac yasinda evli mi nereli annesinin adi ne deniz baysal a ne oldu annesi mi oldu canan ive kim",
-      "url": "https://www.posta.com.tr/galeri/deniz-baysal-kimdir-deniz-baysal-kac-yasinda-evli-mi-nereli-annesinin-adi-ne-deniz-baysala-ne-oldu-annesi-mi-oldu-canan-ive-kim-3080798",
-      "source": "posta.com.tr",
+      "title": "Orhan Gencebay'ın sözlerine Kibariye'den itiraz! Bakın ne dedi",
+      "normalized_title": "orhan gencebay in sozlerine kibariye den itiraz bakin ne dedi",
+      "url": "https://www.gunes.com/magazin/orhan-gencebayin-sozlerine-kibariyeden-itiraz-bakin-ne-dedi-1231832",
+      "source": "gunes.com",
       "source_role": "publisher",
-      "source_domain": "posta.com.tr",
+      "source_domain": "gunes.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.807813+00:00",
+      "collected_at": "2026-12-27T13:46:05.505570+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "posta.com.tr",
-          "source_domain": "posta.com.tr",
-          "url": "https://www.posta.com.tr/galeri/deniz-baysal-kimdir-deniz-baysal-kac-yasinda-evli-mi-nereli-annesinin-adi-ne-deniz-baysala-ne-oldu-annesi-mi-oldu-canan-ive-kim-3080798",
-          "title": "DENİZ BAYSAL KİMDİR? DENİZ BAYSAL KAÇ YAŞINDA, EVLİ Mİ, NERELİ, ANNESİNİN ADI NE? DENİZ BAYSAL'A NE OLDU, ANNESİ Mİ ÖLDÜ? CANAN İVE KİM?"
+          "source": "gunes.com",
+          "source_domain": "gunes.com",
+          "url": "https://www.gunes.com/magazin/orhan-gencebayin-sozlerine-kibariyeden-itiraz-bakin-ne-dedi-1231832",
+          "title": "Orhan Gencebay'ın sözlerine Kibariye'den itiraz! Bakın ne dedi"
         }
       ],
       "publisher_domains": [
-        "posta.com.tr"
+        "gunes.com"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -577,7 +709,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.807853+00:00",
+      "collected_at": "2026-12-27T13:46:05.505633+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -605,6 +737,43 @@
       "coverage_label": "single_publisher"
     },
     {
+      "title": "Seçkin Özdemir aşkın formülünü verdi! Mutlu bir ilişkinin sırrını böyle anlattı",
+      "normalized_title": "seckin ozdemir askin formulunu verdi mutlu bir iliskinin sirrini boyle anlatti",
+      "url": "https://www.takvim.com.tr/galeri/magazin/seckin-ozdemirden-ask-itirafi-iliskinin-formulunu-verdi",
+      "source": "takvim.com.tr",
+      "source_role": "publisher",
+      "source_domain": "takvim.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-27T13:46:05.505673+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "takvim.com.tr",
+          "source_domain": "takvim.com.tr",
+          "url": "https://www.takvim.com.tr/galeri/magazin/seckin-ozdemirden-ask-itirafi-iliskinin-formulunu-verdi",
+          "title": "Seçkin Özdemir aşkın formülünü verdi! Mutlu bir ilişkinin sırrını böyle anlattı"
+        }
+      ],
+      "publisher_domains": [
+        "takvim.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
       "title": "Seçkin Özdemir’den aşk ve evlilik itirafı! İlişkideki kırmızı çizgisini açıkladı",
       "normalized_title": "seckin ozdemir den ask ve evlilik itirafi iliskideki kirmizi cizgisini acikladi",
       "url": "https://www.cnnturk.com/magazin/galeri/seckin-ozdemirden-ask-ve-evlilik-itirafi-iliskideki-kirmizi-cizgisini-acikladi-3514096",
@@ -614,7 +783,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.807912+00:00",
+      "collected_at": "2026-12-27T13:46:05.505713+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -651,7 +820,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.807968+00:00",
+      "collected_at": "2026-12-27T13:46:05.505746+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -679,43 +848,6 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Seçkin Özdemir aşkın formülünü verdi! Mutlu bir ilişkinin sırrını böyle anlattı",
-      "normalized_title": "seckin ozdemir askin formulunu verdi mutlu bir iliskinin sirrini boyle anlatti",
-      "url": "https://www.takvim.com.tr/galeri/magazin/seckin-ozdemirden-ask-itirafi-iliskinin-formulunu-verdi",
-      "source": "takvim.com.tr",
-      "source_role": "publisher",
-      "source_domain": "takvim.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.808034+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "takvim.com.tr",
-          "source_domain": "takvim.com.tr",
-          "url": "https://www.takvim.com.tr/galeri/magazin/seckin-ozdemirden-ask-itirafi-iliskinin-formulunu-verdi",
-          "title": "Seçkin Özdemir aşkın formülünü verdi! Mutlu bir ilişkinin sırrını böyle anlattı"
-        }
-      ],
-      "publisher_domains": [
-        "takvim.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
       "title": "Teoman: Babalık konusunda çok iyi değilim",
       "normalized_title": "teoman babalik konusunda cok iyi degilim",
       "url": "https://www.hurriyet.com.tr/kelebek/hayat/teoman-babalik-konusunda-cok-iyi-degilim-43428373",
@@ -725,7 +857,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.808077+00:00",
+      "collected_at": "2026-12-27T13:46:05.505784+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -762,7 +894,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.808149+00:00",
+      "collected_at": "2026-12-27T13:46:05.505844+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -799,7 +931,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.808222+00:00",
+      "collected_at": "2026-12-27T13:46:05.505904+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -827,6 +959,154 @@
       "coverage_label": "single_publisher"
     },
     {
+      "title": "32 fenomene örtülü reklam yaptırımı: Aralarında Cemre Solmaz, Cem Özkök ve Hande Erçel'in ablası Gamze Erçel de var",
+      "normalized_title": "32 fenomene ortulu reklam yaptirimi aralarinda cemre solmaz cem ozkok ve hande ercel in ablasi gamze ercel de var",
+      "url": "https://t24.com.tr/gundem/32-fenomene-ortulu-reklam-yaptirimi-aralarinda-cemre-solmaz-cem-ozkok-ve-hande-ercelin-ablasi-gamze-ercel-de-var,1366354",
+      "source": "t24.com.tr",
+      "source_role": "publisher",
+      "source_domain": "t24.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-27T13:46:05.505952+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "t24.com.tr",
+          "source_domain": "t24.com.tr",
+          "url": "https://t24.com.tr/gundem/32-fenomene-ortulu-reklam-yaptirimi-aralarinda-cemre-solmaz-cem-ozkok-ve-hande-ercelin-ablasi-gamze-ercel-de-var,1366354",
+          "title": "32 fenomene örtülü reklam yaptırımı: Aralarında Cemre Solmaz, Cem Özkök ve Hande Erçel'in ablası Gamze Erçel de var"
+        }
+      ],
+      "publisher_domains": [
+        "t24.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Reklam Kurulu fenomenlere ceza yağdırdı! Gamze Erçel, Sibil Çetinkaya, Elvin Levinler...",
+      "normalized_title": "reklam kurulu fenomenlere ceza yagdirdi gamze ercel sibil cetinkaya elvin levinler",
+      "url": "https://www.cumhuriyet.com.tr/turkiye/reklam-kurulu-fenomenlere-ceza-yagdirdi-gamze-ercel-sibil-cetinkaya-elvin-levinler-2568417",
+      "source": "cumhuriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "cumhuriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-27T13:46:05.505992+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/reklam-kurulu-fenomenlere-ceza-yagdirdi-gamze-ercel-sibil-cetinkaya-elvin-levinler-2568417",
+          "title": "Reklam Kurulu fenomenlere ceza yağdırdı! Gamze Erçel, Sibil Çetinkaya, Elvin Levinler..."
+        }
+      ],
+      "publisher_domains": [
+        "cumhuriyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Gizli reklam pahalıya patladı... 32 fenomene Reklam Kurulu'ndan yaptırım: Gamze Erçel ve Cem Özkök de listede",
+      "normalized_title": "gizli reklam pahaliya patladi 32 fenomene reklam kurulu ndan yaptirim gamze ercel ve cem ozkok de listede",
+      "url": "https://www.sozcu.com.tr/gizli-reklam-pahaliya-patladi-32-fenomene-reklam-kurulu-ndan-yaptirim-gamze-ercel-ve-cem-ozkok-de-p394042",
+      "source": "sozcu.com.tr",
+      "source_role": "publisher",
+      "source_domain": "sozcu.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-27T13:46:05.506037+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/gizli-reklam-pahaliya-patladi-32-fenomene-reklam-kurulu-ndan-yaptirim-gamze-ercel-ve-cem-ozkok-de-p394042",
+          "title": "Gizli reklam pahalıya patladı... 32 fenomene Reklam Kurulu'ndan yaptırım: Gamze Erçel ve Cem Özkök de listede"
+        }
+      ],
+      "publisher_domains": [
+        "sozcu.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Ticaret Bakanlığı Reklam Kurulu, marka tanıtımlarında reklam ve iş birliği ibaresi kullanmayan 32 sosyal medya fenomenine yaptırım uyguladı",
+      "normalized_title": "ticaret bakanligi reklam kurulu marka tanitimlarinda reklam ve is birligi ibaresi kullanmayan 32 sosyal medya fenomenine yaptirim uyguladi",
+      "url": "https://www.patronlardunyasi.com/ticaret-bakanligi-reklam-kurulu-marka-tanitimlarinda-reklam-ve-is-birligi-ibaresi-kullanmayan-32-sosyal-medya-fenomenine-yaptirim-uyguladi",
+      "source": "patronlardunyasi.com",
+      "source_role": "publisher",
+      "source_domain": "patronlardunyasi.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-27T13:46:05.506085+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "patronlardunyasi.com",
+          "source_domain": "patronlardunyasi.com",
+          "url": "https://www.patronlardunyasi.com/ticaret-bakanligi-reklam-kurulu-marka-tanitimlarinda-reklam-ve-is-birligi-ibaresi-kullanmayan-32-sosyal-medya-fenomenine-yaptirim-uyguladi",
+          "title": "Ticaret Bakanlığı Reklam Kurulu, marka tanıtımlarında reklam ve iş birliği ibaresi kullanmayan 32 sosyal medya fenomenine yaptırım uyguladı"
+        }
+      ],
+      "publisher_domains": [
+        "patronlardunyasi.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
       "title": "Levent İnanır'dan Jülide Kural'a sert sözler",
       "normalized_title": "levent inanir dan julide kural a sert sozler",
       "url": "https://www.haberturk.com/magazin/levent-inanir-dan-julide-kural-a-sert-sozler-3937903",
@@ -836,7 +1116,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.808349+00:00",
+      "collected_at": "2026-12-27T13:46:05.506219+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -864,29 +1144,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Kadir İnanır'ın mirasında tansiyon yükseldi",
-      "normalized_title": "kadir inanir in mirasinda tansiyon yukseldi",
-      "url": "https://www.gazeteduvar.com.tr/kadir-inanirin-mirasinda-tansiyon-yukseldi-haber-1766948",
-      "source": "gazeteduvar.com.tr",
+      "title": "Clint Eastwood'un ölümünün ardından oğlu Scott Eastwood'dan ilk paylaşım",
+      "normalized_title": "clint eastwood un olumunun ardindan oglu scott eastwood dan ilk paylasim",
+      "url": "https://www.cumhuriyet.com.tr/magazin/clint-eastwood-un-olumunun-ardindan-oglu-scott-eastwood-dan-ilk-paylasim-2568204",
+      "source": "cumhuriyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "gazeteduvar.com.tr",
+      "source_domain": "cumhuriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.808386+00:00",
+      "collected_at": "2026-12-27T13:46:05.506254+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "gazeteduvar.com.tr",
-          "source_domain": "gazeteduvar.com.tr",
-          "url": "https://www.gazeteduvar.com.tr/kadir-inanirin-mirasinda-tansiyon-yukseldi-haber-1766948",
-          "title": "Kadir İnanır'ın mirasında tansiyon yükseldi"
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/magazin/clint-eastwood-un-olumunun-ardindan-oglu-scott-eastwood-dan-ilk-paylasim-2568204",
+          "title": "Clint Eastwood'un ölümünün ardından oğlu Scott Eastwood'dan ilk paylaşım"
         }
       ],
       "publisher_domains": [
-        "gazeteduvar.com.tr"
+        "cumhuriyet.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -910,7 +1190,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.808478+00:00",
+      "collected_at": "2026-12-27T13:46:05.506289+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -947,7 +1227,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.808518+00:00",
+      "collected_at": "2026-12-27T13:46:05.506320+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -984,7 +1264,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.808568+00:00",
+      "collected_at": "2026-12-27T13:46:05.506358+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1012,288 +1292,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Hilary Swank 52 yaşında üçüncü kez anne oldu",
-      "normalized_title": "hilary swank 52 yasinda ucuncu kez anne oldu",
-      "url": "https://www.ntv.com.tr/yasam/hilary-swank-52-yasinda-ucuncu-kez-anne-oldu-1757294",
-      "source": "ntv.com.tr",
+      "title": "2026'yı şekillendiren 26 popüler kültür olayı",
+      "normalized_title": "2026 yi sekillendiren 26 populer kultur olayi",
+      "url": "https://gazeteoksijen.com/o2/2026yi-sekillendiren-26-populer-kultur-olayi-300550",
+      "source": "gazeteoksijen.com",
       "source_role": "publisher",
-      "source_domain": "ntv.com.tr",
+      "source_domain": "gazeteoksijen.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.808617+00:00",
+      "collected_at": "2026-12-27T13:46:05.506388+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/hilary-swank-52-yasinda-ucuncu-kez-anne-oldu-1757294",
-          "title": "Hilary Swank 52 yaşında üçüncü kez anne oldu"
+          "source": "gazeteoksijen.com",
+          "source_domain": "gazeteoksijen.com",
+          "url": "https://gazeteoksijen.com/o2/2026yi-sekillendiren-26-populer-kultur-olayi-300550",
+          "title": "2026'yı şekillendiren 26 popüler kültür olayı"
         }
       ],
       "publisher_domains": [
-        "ntv.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "İçinden Sanat Akan Coşkun Bir Nehir: Tuna",
-      "normalized_title": "icinden sanat akan coskun bir nehir tuna",
-      "url": "https://gq.com.tr/ulas-tuna-astepe-gq-moty-2026",
-      "source": "gq.com.tr",
-      "source_role": "publisher",
-      "source_domain": "gq.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.808661+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "gq.com.tr",
-          "source_domain": "gq.com.tr",
-          "url": "https://gq.com.tr/ulas-tuna-astepe-gq-moty-2026",
-          "title": "İçinden Sanat Akan Coşkun Bir Nehir: Tuna"
-        }
-      ],
-      "publisher_domains": [
-        "gq.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Taşacak Bu Deniz'in Yıldızı Ulaş Tuna Astepe Dergi Kapağında!",
-      "normalized_title": "tasacak bu deniz in yildizi ulas tuna astepe dergi kapaginda",
-      "url": "https://www.gunebakis.com.tr/tasacak-bu-denizin-yildizi-ulas-tuna-astepe-dergi-kapaginda/29399948",
-      "source": "gunebakis.com.tr",
-      "source_role": "publisher",
-      "source_domain": "gunebakis.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.808705+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "gunebakis.com.tr",
-          "source_domain": "gunebakis.com.tr",
-          "url": "https://www.gunebakis.com.tr/tasacak-bu-denizin-yildizi-ulas-tuna-astepe-dergi-kapaginda/29399948",
-          "title": "Taşacak Bu Deniz'in Yıldızı Ulaş Tuna Astepe Dergi Kapağında!"
-        }
-      ],
-      "publisher_domains": [
-        "gunebakis.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Ulaş Tuna Astepe’nin 'Salah' esprisi sınırları aştı",
-      "normalized_title": "ulas tuna astepe nin salah esprisi sinirlari asti",
-      "url": "https://www.yenisafak.com/galeri/hayat/ulas-tuna-astepenin-salah-esprisi-sinirlari-asti-4885348",
-      "source": "yenisafak.com",
-      "source_role": "publisher",
-      "source_domain": "yenisafak.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.808744+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "yenisafak.com",
-          "source_domain": "yenisafak.com",
-          "url": "https://www.yenisafak.com/galeri/hayat/ulas-tuna-astepenin-salah-esprisi-sinirlari-asti-4885348",
-          "title": "Ulaş Tuna Astepe’nin 'Salah' esprisi sınırları aştı"
-        }
-      ],
-      "publisher_domains": [
-        "yenisafak.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Derin Mermerci: Restoranda kalan yemeği isterim, utanmam",
-      "normalized_title": "derin mermerci restoranda kalan yemegi isterim utanmam",
-      "url": "https://www.hurriyet.com.tr/kelebek/hayat/derin-mermerci-restoranda-kalan-yemegi-isterim-utanmam-43427494",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.808865+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/derin-mermerci-restoranda-kalan-yemegi-isterim-utanmam-43427494",
-          "title": "Derin Mermerci: Restoranda kalan yemeği isterim, utanmam"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Bergüzar Korel: Kızım Manifest’i öğrendi",
-      "normalized_title": "berguzar korel kizim manifest i ogrendi",
-      "url": "https://www.hurriyet.com.tr/kelebek/stil/berguzar-korel-kizim-manifesti-ogrendi-43426223",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.809007+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/stil/berguzar-korel-kizim-manifesti-ogrendi-43426223",
-          "title": "Bergüzar Korel: Kızım Manifest’i öğrendi"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Yılların oyuncusu mikrofon başında bambaşka biri oluyor! Bergüzar Korel disiplin ve heyecan itirafı",
-      "normalized_title": "yillarin oyuncusu mikrofon basinda bambaska biri oluyor berguzar korel disiplin ve heyecan itirafi",
-      "url": "https://www.takvim.com.tr/magazin/2026/12/22/berguzar-korelden-konser-oncesi-disiplin-ve-heyecan-itirafi",
-      "source": "takvim.com.tr",
-      "source_role": "publisher",
-      "source_domain": "takvim.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.809098+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "takvim.com.tr",
-          "source_domain": "takvim.com.tr",
-          "url": "https://www.takvim.com.tr/magazin/2026/12/22/berguzar-korelden-konser-oncesi-disiplin-ve-heyecan-itirafi",
-          "title": "Yılların oyuncusu mikrofon başında bambaşka biri oluyor! Bergüzar Korel disiplin ve heyecan itirafı"
-        }
-      ],
-      "publisher_domains": [
-        "takvim.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Yılbaşı planını açıkladı",
-      "normalized_title": "yilbasi planini acikladi",
-      "url": "https://radyodurak.net/haberler/yilbasi-planini-acikladi",
-      "source": "radyodurak.net",
-      "source_role": "publisher",
-      "source_domain": "radyodurak.net",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-27T08:25:46.809130+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "radyodurak.net",
-          "source_domain": "radyodurak.net",
-          "url": "https://radyodurak.net/haberler/yilbasi-planini-acikladi",
-          "title": "Yılbaşı planını açıkladı"
-        }
-      ],
-      "publisher_domains": [
-        "radyodurak.net"
+        "gazeteoksijen.com"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
