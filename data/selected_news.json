@@ -1,42 +1,93 @@
 {
-  "generated_at": "2026-12-29T15:18:23.055854+00:00",
-  "candidate_count": 75,
-  "event_group_count": 50,
-  "multi_publisher_event_count": 8,
+  "generated_at": "2026-12-29T20:22:21.754298+00:00",
+  "candidate_count": 87,
+  "event_group_count": 45,
+  "multi_publisher_event_count": 10,
   "selection_count": 3,
   "target_count": 3,
   "note": "Trend score is a heuristic proxy based on distinct publisher coverage, discovery-feed repetition and recency; it is not a measured view/share count. Selected items still require verification and visual-rights review.",
   "items": [
     {
-      "title": "Yaprak Dökümü'nün Ali Rıza'sı Halil Ergün'den iç burkan itiraf! İki yıldır aklında",
-      "normalized_title": "yaprak dokumu nun ali riza si halil ergun den ic burkan itiraf iki yildir aklinda",
-      "url": "https://www.sondakika.com/haber/haber-yaprak-dokumunun-ali-rizasi-halil-ergunden-ic-20569035/",
+      "title": "Gonca Vuslateri'den tiyatro açıklaması: 'Sahne anksiyetem var'",
+      "normalized_title": "gonca vuslateri den tiyatro aciklamasi sahne anksiyetem var",
+      "url": "https://www.cumhuriyet.com.tr/magazin/gonca-vuslateri-den-tiyatro-aciklamasi-sahne-anksiyetem-var-2568849",
+      "source": "cumhuriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "cumhuriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-29T20:21:46.514300+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/magazin/gonca-vuslateri-den-tiyatro-aciklamasi-sahne-anksiyetem-var-2568849",
+          "title": "Gonca Vuslateri'den tiyatro açıklaması: 'Sahne anksiyetem var'"
+        },
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/foto/gonca-vuslateri-sahne-anksiyetem-var-3938473",
+          "title": "Gonca Vuslateri: Sahne anksiyetem var"
+        },
+        {
+          "source": "odatv.com",
+          "source_domain": "odatv.com",
+          "url": "https://www.odatv.com/guncel/oyuncu-gonca-vustlateri-sahne-anksiyetem-var-120177259",
+          "title": "Oyuncu Gonca Vustlateri: Sahne anksiyetem var"
+        }
+      ],
+      "publisher_domains": [
+        "cumhuriyet.com.tr",
+        "haberturk.com",
+        "odatv.com"
+      ],
+      "publisher_count": 3,
+      "direct_article_count": 3,
+      "event_member_count": 3,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 30.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Çiçek Taksi'nin Abuzer'i Selim Erdoğan yoğun bakıma kaldırıldı",
+      "normalized_title": "cicek taksi nin abuzer i selim erdogan yogun bakima kaldirildi",
+      "url": "https://www.sondakika.com/magazin/haber-icek-taksinin-abuzeri-selim-erdogan-yogun-bakima-20571630/",
       "source": "sondakika.com",
       "source_role": "publisher",
       "source_domain": "sondakika.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.474162+00:00",
+      "collected_at": "2026-12-29T20:21:46.512997+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/halil-ergun-ali-riza-yuzunden-sokakta-yuruyemiyorum-3938295",
-          "title": "Halil Ergün: Ali Rıza yüzünden sokakta yürüyemiyorum"
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/yasam/oyuncu-selim-erdogan-hastaneye-kaldirildi-2568744",
+          "title": "Oyuncu Selim Erdoğan hastaneye kaldırıldı"
         },
         {
           "source": "sondakika.com",
           "source_domain": "sondakika.com",
-          "url": "https://www.sondakika.com/haber/haber-yaprak-dokumunun-ali-rizasi-halil-ergunden-ic-20569035/",
-          "title": "Yaprak Dökümü'nün Ali Rıza'sı Halil Ergün'den iç burkan itiraf! İki yıldır aklında"
+          "url": "https://www.sondakika.com/magazin/haber-icek-taksinin-abuzeri-selim-erdogan-yogun-bakima-20571630/",
+          "title": "Çiçek Taksi'nin Abuzer'i Selim Erdoğan yoğun bakıma kaldırıldı"
         }
       ],
       "publisher_domains": [
-        "haberturk.com",
+        "cumhuriyet.com.tr",
         "sondakika.com"
       ],
       "publisher_count": 2,
@@ -52,80 +103,36 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Milli futbolcu Yusuf Akçiçek sevgilisiyle ilk kez görüntülendi: Galataport'ta sarmaş dolaş",
-      "normalized_title": "milli futbolcu yusuf akcicek sevgilisiyle ilk kez goruntulendi galataport ta sarmas dolas",
-      "url": "https://www.sozcu.com.tr/milli-futbolcu-yusuf-akcicek-sevgilisiyle-ilk-kez-goruntulendi-galataport-ta-sarmas-dolas-p394252",
-      "source": "sozcu.com.tr",
+      "title": "Uyuşturucu testi pozitif çıkmıştı... Başsavcılıktan 'Nilperi Şahinkaya' açıklaması",
+      "normalized_title": "uyusturucu testi pozitif cikmisti bassavciliktan nilperi sahinkaya aciklamasi",
+      "url": "https://www.cumhuriyet.com.tr/turkiye/uyusturucu-testi-pozitif-cikmisti-bassavciliktan-nilperi-sahinkaya-aciklamasi-2568999",
+      "source": "cumhuriyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "sozcu.com.tr",
+      "source_domain": "cumhuriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.474306+00:00",
+      "collected_at": "2026-12-29T20:21:46.513231+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/milli-futbolcu-yusuf-akcicek-sevgilisiyle-ilk-kez-goruntulendi-galataport-ta-sarmas-dolas-p394252",
-          "title": "Milli futbolcu Yusuf Akçiçek sevgilisiyle ilk kez görüntülendi: Galataport'ta sarmaş dolaş"
+          "source": "gazeteoksijen.com",
+          "source_domain": "gazeteoksijen.com",
+          "url": "https://gazeteoksijen.com/turkiye/bassavciliktan-nilperi-sahinkaya-aciklamasi-uyusturucu-maddeye-rastlanmadi-301121",
+          "title": "Başsavcılıktan Nilperi Şahinkaya açıklaması: Uyuşturucu maddeye rastlanmadı"
         },
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/foto/yusuf-akcicek-ve-simay-sari-ilk-kez-goruntulendi-3938085/4",
-          "title": "Yusuf Akçiçek ve Simay Sarı ilk kez görüntülendi"
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/uyusturucu-testi-pozitif-cikmisti-bassavciliktan-nilperi-sahinkaya-aciklamasi-2568999",
+          "title": "Uyuşturucu testi pozitif çıkmıştı... Başsavcılıktan 'Nilperi Şahinkaya' açıklaması"
         }
       ],
       "publisher_domains": [
-        "haberturk.com",
-        "sozcu.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Özcan Deniz: 'Fareli Ev' geliyor",
-      "normalized_title": "ozcan deniz fareli ev geliyor",
-      "url": "https://www.haberturk.com/magazin/foto/ozcan-deniz-fareli-ev-geliyor-3938371",
-      "source": "haberturk.com",
-      "source_role": "publisher",
-      "source_domain": "haberturk.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.474845+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/fareli-ev-geliyor-43429157",
-          "title": "'Fareli Ev' geliyor"
-        },
-        {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/foto/ozcan-deniz-fareli-ev-geliyor-3938371",
-          "title": "Özcan Deniz: 'Fareli Ev' geliyor"
-        }
-      ],
-      "publisher_domains": [
-        "haberturk.com",
-        "hurriyet.com.tr"
+        "cumhuriyet.com.tr",
+        "gazeteoksijen.com"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -142,6 +149,64 @@
   ],
   "event_groups_preview": [
     {
+      "title": "Brigitte Bardot'nun anma töreninde miras kavgası! 33 yıllık eşi bastonuyla saldırdı",
+      "normalized_title": "brigitte bardot nun anma toreninde miras kavgasi 33 yillik esi bastonuyla saldirdi",
+      "url": "https://www.milliyet.com.tr/magazin/brigitte-bardotnun-anma-toreninde-miras-kavgasi-33-yillik-esi-bastonuyla-saldirdi-7828570",
+      "source": "milliyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "milliyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-29T20:21:46.514785+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/magazin/brigitte-bardot-nun-anma-toreninde-miras-kavgasi-2568651",
+          "title": "Brigitte Bardot'nun anma töreninde miras kavgası"
+        },
+        {
+          "source": "milliyet.com.tr",
+          "source_domain": "milliyet.com.tr",
+          "url": "https://www.milliyet.com.tr/magazin/brigitte-bardotnun-anma-toreninde-miras-kavgasi-33-yillik-esi-bastonuyla-saldirdi-7828570",
+          "title": "Brigitte Bardot'nun anma töreninde miras kavgası! 33 yıllık eşi bastonuyla saldırdı"
+        },
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/foto/brigitte-bardot-nun-anma-toreninde-miras-yuzunden-kavga-cikti-3938305",
+          "title": "Brigitte Bardot'nun anma töreninde miras yüzünden kavga çıktı"
+        },
+        {
+          "source": "t24.com.tr",
+          "source_domain": "t24.com.tr",
+          "url": "https://t24.com.tr/dunya/brigitte-bardotnun-anma-toreninde-miras-kavgasi-vakif-baskanina-bastonuyla-vurdu,1366557",
+          "title": "Brigitte Bardot'nun anma töreninde miras kavgası: Vakıf başkanına bastonuyla vurdu"
+        }
+      ],
+      "publisher_domains": [
+        "cumhuriyet.com.tr",
+        "haberturk.com",
+        "milliyet.com.tr",
+        "t24.com.tr"
+      ],
+      "publisher_count": 4,
+      "direct_article_count": 4,
+      "event_member_count": 4,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 40.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
       "title": "300 Euro ile bir aylık Avrupa seyahati yaptı! Cem Yiğit Üzümoğlu: 'Sokakta kaldım'",
       "normalized_title": "300 euro ile bir aylik avrupa seyahati yapti cem yigit uzumoglu sokakta kaldim",
       "url": "https://www.posta.com.tr/galeri/300-euro-ile-bir-aylik-avrupa-seyahati-yapti-cem-yigit-uzumoglu-sokakta-kaldim-3081434",
@@ -151,7 +216,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.473207+00:00",
+      "collected_at": "2026-12-29T20:21:46.513083+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -193,6 +258,57 @@
       "coverage_label": "multi_publisher"
     },
     {
+      "title": "Gonca Vuslateri'den tiyatro açıklaması: 'Sahne anksiyetem var'",
+      "normalized_title": "gonca vuslateri den tiyatro aciklamasi sahne anksiyetem var",
+      "url": "https://www.cumhuriyet.com.tr/magazin/gonca-vuslateri-den-tiyatro-aciklamasi-sahne-anksiyetem-var-2568849",
+      "source": "cumhuriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "cumhuriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-29T20:21:46.514300+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/magazin/gonca-vuslateri-den-tiyatro-aciklamasi-sahne-anksiyetem-var-2568849",
+          "title": "Gonca Vuslateri'den tiyatro açıklaması: 'Sahne anksiyetem var'"
+        },
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/foto/gonca-vuslateri-sahne-anksiyetem-var-3938473",
+          "title": "Gonca Vuslateri: Sahne anksiyetem var"
+        },
+        {
+          "source": "odatv.com",
+          "source_domain": "odatv.com",
+          "url": "https://www.odatv.com/guncel/oyuncu-gonca-vustlateri-sahne-anksiyetem-var-120177259",
+          "title": "Oyuncu Gonca Vustlateri: Sahne anksiyetem var"
+        }
+      ],
+      "publisher_domains": [
+        "cumhuriyet.com.tr",
+        "haberturk.com",
+        "odatv.com"
+      ],
+      "publisher_count": 3,
+      "direct_article_count": 3,
+      "event_member_count": 3,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 30.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
       "title": "Gigi Hadid ve Bradley Cooper'dan sürpriz hamle! Aşklarını iş ortaklığına taşıdılar",
       "normalized_title": "gigi hadid ve bradley cooper dan surpriz hamle asklarini is ortakligina tasidilar",
       "url": "https://www.bursadabugun.com/haber/gigi-hadid-ve-bradley-cooper-dan-surpriz-hamle-asklarini-is-ortakligina-tasidilar-1975704.html",
@@ -202,7 +318,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.475466+00:00",
+      "collected_at": "2026-12-29T20:21:46.514713+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -244,6 +360,94 @@
       "coverage_label": "multi_publisher"
     },
     {
+      "title": "Çiçek Taksi'nin Abuzer'i Selim Erdoğan yoğun bakıma kaldırıldı",
+      "normalized_title": "cicek taksi nin abuzer i selim erdogan yogun bakima kaldirildi",
+      "url": "https://www.sondakika.com/magazin/haber-icek-taksinin-abuzeri-selim-erdogan-yogun-bakima-20571630/",
+      "source": "sondakika.com",
+      "source_role": "publisher",
+      "source_domain": "sondakika.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-29T20:21:46.512997+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/yasam/oyuncu-selim-erdogan-hastaneye-kaldirildi-2568744",
+          "title": "Oyuncu Selim Erdoğan hastaneye kaldırıldı"
+        },
+        {
+          "source": "sondakika.com",
+          "source_domain": "sondakika.com",
+          "url": "https://www.sondakika.com/magazin/haber-icek-taksinin-abuzeri-selim-erdogan-yogun-bakima-20571630/",
+          "title": "Çiçek Taksi'nin Abuzer'i Selim Erdoğan yoğun bakıma kaldırıldı"
+        }
+      ],
+      "publisher_domains": [
+        "cumhuriyet.com.tr",
+        "sondakika.com"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Uyuşturucu testi pozitif çıkmıştı... Başsavcılıktan 'Nilperi Şahinkaya' açıklaması",
+      "normalized_title": "uyusturucu testi pozitif cikmisti bassavciliktan nilperi sahinkaya aciklamasi",
+      "url": "https://www.cumhuriyet.com.tr/turkiye/uyusturucu-testi-pozitif-cikmisti-bassavciliktan-nilperi-sahinkaya-aciklamasi-2568999",
+      "source": "cumhuriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "cumhuriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-29T20:21:46.513231+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "gazeteoksijen.com",
+          "source_domain": "gazeteoksijen.com",
+          "url": "https://gazeteoksijen.com/turkiye/bassavciliktan-nilperi-sahinkaya-aciklamasi-uyusturucu-maddeye-rastlanmadi-301121",
+          "title": "Başsavcılıktan Nilperi Şahinkaya açıklaması: Uyuşturucu maddeye rastlanmadı"
+        },
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/uyusturucu-testi-pozitif-cikmisti-bassavciliktan-nilperi-sahinkaya-aciklamasi-2568999",
+          "title": "Uyuşturucu testi pozitif çıkmıştı... Başsavcılıktan 'Nilperi Şahinkaya' açıklaması"
+        }
+      ],
+      "publisher_domains": [
+        "cumhuriyet.com.tr",
+        "gazeteoksijen.com"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
       "title": "Yaprak Dökümü'nün Ali Rıza'sı Halil Ergün'den iç burkan itiraf! İki yıldır aklında",
       "normalized_title": "yaprak dokumu nun ali riza si halil ergun den ic burkan itiraf iki yildir aklinda",
       "url": "https://www.sondakika.com/haber/haber-yaprak-dokumunun-ali-rizasi-halil-ergunden-ic-20569035/",
@@ -253,7 +457,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.474162+00:00",
+      "collected_at": "2026-12-29T20:21:46.513601+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -297,7 +501,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.474306+00:00",
+      "collected_at": "2026-12-29T20:21:46.513684+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -341,7 +545,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.474665+00:00",
+      "collected_at": "2026-12-29T20:21:46.513885+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -349,8 +553,8 @@
         {
           "source": "hurriyet.com.tr",
           "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/2-aile-arasinda-son-5-yilin-zirvesinde-43429462",
-          "title": "2 Aile Arasında son 5 yılın zirvesinde"
+          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/son-5-yilin-en-cok-izlenen-filmi-43429377",
+          "title": "Son 5 yılın en çok izlenen filmi"
         },
         {
           "source": "t24.com.tr",
@@ -385,7 +589,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.474845+00:00",
+      "collected_at": "2026-12-29T20:21:46.514021+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -420,117 +624,29 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Gonca Vuslateri'den tiyatro açıklaması: 'Sahne anksiyetem var'",
-      "normalized_title": "gonca vuslateri den tiyatro aciklamasi sahne anksiyetem var",
-      "url": "https://www.cumhuriyet.com.tr/magazin/gonca-vuslateri-den-tiyatro-aciklamasi-sahne-anksiyetem-var-2568849",
-      "source": "cumhuriyet.com.tr",
+      "title": "Modacı Cemil İpekçi Bodrum'da hastaneye kaldırıldı",
+      "normalized_title": "modaci cemil ipekci bodrum da hastaneye kaldirildi",
+      "url": "https://www.egedesonsoz.com/modaci-cemil-ipekci-bodrumda-hastaneye-kaldirildi",
+      "source": "egedesonsoz.com",
       "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
+      "source_domain": "egedesonsoz.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.475749+00:00",
+      "collected_at": "2026-12-29T20:21:46.512606+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/foto/gonca-vuslateri-sahne-anksiyetem-var-3938473",
-          "title": "Gonca Vuslateri: Sahne anksiyetem var"
-        },
-        {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/magazin/gonca-vuslateri-den-tiyatro-aciklamasi-sahne-anksiyetem-var-2568849",
-          "title": "Gonca Vuslateri'den tiyatro açıklaması: 'Sahne anksiyetem var'"
+          "source": "egedesonsoz.com",
+          "source_domain": "egedesonsoz.com",
+          "url": "https://www.egedesonsoz.com/modaci-cemil-ipekci-bodrumda-hastaneye-kaldirildi",
+          "title": "Modacı Cemil İpekçi Bodrum'da hastaneye kaldırıldı"
         }
       ],
       "publisher_domains": [
-        "cumhuriyet.com.tr",
-        "haberturk.com"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Deniz Baysal'dan annesine veda: Elbet bir gün buluşacağız meleğim",
-      "normalized_title": "deniz baysal dan annesine veda elbet bir gun bulusacagiz melegim",
-      "url": "https://www.hurriyet.com.tr/kelebek/hayat/deniz-baysaldan-annesine-veda-elbet-bir-gun-bulusacagiz-melegim-43429671",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.475938+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/deniz-baysaldan-annesine-veda-elbet-bir-gun-bulusacagiz-melegim-43429671",
-          "title": "Deniz Baysal'dan annesine veda: Elbet bir gün buluşacağız meleğim"
-        },
-        {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/foto/caglar-ertugrul-dan-sert-tepki-deniz-baysal-i-acili-gununde-yalniz-biraktigi-iddia-edilmisti-3938439",
-          "title": "Deniz Baysal'dan annesine veda"
-        }
-      ],
-      "publisher_domains": [
-        "haberturk.com",
-        "hurriyet.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Oyuncu Selim Erdoğan yoğun bakımda: Menajerlik şirketinden açıklama geldi",
-      "normalized_title": "oyuncu selim erdogan yogun bakimda menajerlik sirketinden aciklama geldi",
-      "url": "https://www.ekonomim.com/kultur-sanat/oyuncu-selim-erdogan-yogun-bakimda-menajerlik-sirketinden-aciklama-geldi-haberi-940300",
-      "source": "ekonomim.com",
-      "source_role": "publisher",
-      "source_domain": "ekonomim.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.472733+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "ekonomim.com",
-          "source_domain": "ekonomim.com",
-          "url": "https://www.ekonomim.com/kultur-sanat/oyuncu-selim-erdogan-yogun-bakimda-menajerlik-sirketinden-aciklama-geldi-haberi-940300",
-          "title": "Oyuncu Selim Erdoğan yoğun bakımda: Menajerlik şirketinden açıklama geldi"
-        }
-      ],
-      "publisher_domains": [
-        "ekonomim.com"
+        "egedesonsoz.com"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -554,7 +670,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.472825+00:00",
+      "collected_at": "2026-12-29T20:21:46.512677+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -591,7 +707,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.472927+00:00",
+      "collected_at": "2026-12-29T20:21:46.512743+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -628,7 +744,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.472985+00:00",
+      "collected_at": "2026-12-29T20:21:46.512779+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -665,7 +781,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.473059+00:00",
+      "collected_at": "2026-12-29T20:21:46.512825+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -693,6 +809,80 @@
       "coverage_label": "single_publisher"
     },
     {
+      "title": "Oyuncu Selim Erdoğan yoğun bakımda: Menajerlik şirketinden açıklama geldi",
+      "normalized_title": "oyuncu selim erdogan yogun bakimda menajerlik sirketinden aciklama geldi",
+      "url": "https://www.ekonomim.com/kultur-sanat/oyuncu-selim-erdogan-yogun-bakimda-menajerlik-sirketinden-aciklama-geldi-haberi-940300",
+      "source": "ekonomim.com",
+      "source_role": "publisher",
+      "source_domain": "ekonomim.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-29T20:21:46.512870+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "ekonomim.com",
+          "source_domain": "ekonomim.com",
+          "url": "https://www.ekonomim.com/kultur-sanat/oyuncu-selim-erdogan-yogun-bakimda-menajerlik-sirketinden-aciklama-geldi-haberi-940300",
+          "title": "Oyuncu Selim Erdoğan yoğun bakımda: Menajerlik şirketinden açıklama geldi"
+        }
+      ],
+      "publisher_domains": [
+        "ekonomim.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "SELİM ERDOĞAN SON DAKİKA SAĞLIK DURUMU! Selim Erdoğan kimdir, kaç yaşında, hastalığı ne?",
+      "normalized_title": "selim erdogan son dakika saglik durumu selim erdogan kimdir kac yasinda hastaligi ne",
+      "url": "https://www.haberturk.com/bilgi/foto/selim-erdogan-son-dakika-saglik-durumu-selim-erdogan-kimdir-kac-yasinda-hastaligi-ne-3938463",
+      "source": "haberturk.com",
+      "source_role": "publisher",
+      "source_domain": "haberturk.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-29T20:21:46.512960+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/bilgi/foto/selim-erdogan-son-dakika-saglik-durumu-selim-erdogan-kimdir-kac-yasinda-hastaligi-ne-3938463",
+          "title": "SELİM ERDOĞAN SON DAKİKA SAĞLIK DURUMU! Selim Erdoğan kimdir, kaç yaşında, hastalığı ne?"
+        }
+      ],
+      "publisher_domains": [
+        "haberturk.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
       "title": "Cem Yiğit Üzümoğlu sokakta kaldı, eski sevgilisine sığındı",
       "normalized_title": "cem yigit uzumoglu sokakta kaldi eski sevgilisine sigindi",
       "url": "https://www.odatv.com/magazin/cem-yigit-uzumoglu-sokakta-kaldi-eski-sevgilisine-sigindi-120177246",
@@ -702,7 +892,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.473337+00:00",
+      "collected_at": "2026-12-29T20:21:46.513152+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -730,29 +920,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Kadir İnanır'ın şarkıcı yeğeninden vasiyetname açıklaması",
-      "normalized_title": "kadir inanir in sarkici yegeninden vasiyetname aciklamasi",
-      "url": "https://www.sozcu.com.tr/kadir-inanir-in-sarkici-yegeninden-vasiyetname-aciklamasi-p394554",
-      "source": "sozcu.com.tr",
+      "title": "Tolga Şardan | Büyüteç | Uyuşturucu operasyonunda gözaltına alınan ünlülerin takipsizlik kararında ikinci perde: “Sehven” yapılan hata ortaya çıktı!",
+      "normalized_title": "tolga sardan buyutec uyusturucu operasyonunda gozaltina alinan unlulerin takipsizlik kararinda ikinci perde sehven yapilan hata ortaya cikti",
+      "url": "https://t24.com.tr/yazarlar/tolga-sardan-buyutec/uyusturucu-operasyonunda-gozaltina-alinan-unlulerin-takipsizlik-kararinda-ikinci-perde-sehven-yapilan-hata-ortaya-cikti,60515",
+      "source": "t24.com.tr",
       "source_role": "publisher",
-      "source_domain": "sozcu.com.tr",
+      "source_domain": "t24.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.473395+00:00",
+      "collected_at": "2026-12-29T20:21:46.513286+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/kadir-inanir-in-sarkici-yegeninden-vasiyetname-aciklamasi-p394554",
-          "title": "Kadir İnanır'ın şarkıcı yeğeninden vasiyetname açıklaması"
+          "source": "t24.com.tr",
+          "source_domain": "t24.com.tr",
+          "url": "https://t24.com.tr/yazarlar/tolga-sardan-buyutec/uyusturucu-operasyonunda-gozaltina-alinan-unlulerin-takipsizlik-kararinda-ikinci-perde-sehven-yapilan-hata-ortaya-cikti,60515",
+          "title": "Tolga Şardan | Büyüteç | Uyuşturucu operasyonunda gözaltına alınan ünlülerin takipsizlik kararında ikinci perde: “Sehven” yapılan hata ortaya çıktı!"
         }
       ],
       "publisher_domains": [
-        "sozcu.com.tr"
+        "t24.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -767,90 +957,16 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Kadir İnanır'ın vasiyetname tartışmasında Soner Arıca çıkışı: Dolaylı dahil oldum",
-      "normalized_title": "kadir inanir in vasiyetname tartismasinda soner arica cikisi dolayli dahil oldum",
-      "url": "https://www.haberturk.com/magazin/kadir-inanir-in-vasiyetname-tartismasinda-soner-arica-cikisi-dolayli-dahil-oldum-3938538",
-      "source": "haberturk.com",
-      "source_role": "publisher",
-      "source_domain": "haberturk.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.473465+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/kadir-inanir-in-vasiyetname-tartismasinda-soner-arica-cikisi-dolayli-dahil-oldum-3938538",
-          "title": "Kadir İnanır'ın vasiyetname tartışmasında Soner Arıca çıkışı: Dolaylı dahil oldum"
-        }
-      ],
-      "publisher_domains": [
-        "haberturk.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Miras davasında adı geçen Soner Arıca: Umarım konuşacağım zaman gelmez",
-      "normalized_title": "miras davasinda adi gecen soner arica umarim konusacagim zaman gelmez",
-      "url": "https://www.milliyet.com.tr/magazin/miras-davasinda-adi-gecen-soner-arica-umarim-konusacagim-zaman-gelmez-7832923",
-      "source": "milliyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "milliyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.473527+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "milliyet.com.tr",
-          "source_domain": "milliyet.com.tr",
-          "url": "https://www.milliyet.com.tr/magazin/miras-davasinda-adi-gecen-soner-arica-umarim-konusacagim-zaman-gelmez-7832923",
-          "title": "Miras davasında adı geçen Soner Arıca: Umarım konuşacağım zaman gelmez"
-        }
-      ],
-      "publisher_domains": [
-        "milliyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Soner Arıca'dan 'vasiyet' açıklaması",
-      "normalized_title": "soner arica dan vasiyet aciklamasi",
-      "url": "https://www.hurriyet.com.tr/kelebek/hayat/soner-aricadan-vasiyet-aciklamasi-43427567",
+      "title": "Uyuşturucu soruşturması | Oyuncu Nilperi Şahinkaya hakkında takipsizlik kararı",
+      "normalized_title": "uyusturucu sorusturmasi oyuncu nilperi sahinkaya hakkinda takipsizlik karari",
+      "url": "https://www.hurriyet.com.tr/gundem/uyusturucu-sorusturmasi-oyuncu-nilperi-sahinkaya-hakkinda-takipsizlik-karari-43430809",
       "source": "hurriyet.com.tr",
       "source_role": "publisher",
       "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.473575+00:00",
+      "collected_at": "2026-12-29T20:21:46.513325+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -858,82 +974,8 @@
         {
           "source": "hurriyet.com.tr",
           "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/soner-aricadan-vasiyet-aciklamasi-43427567",
-          "title": "Soner Arıca'dan 'vasiyet' açıklaması"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Kıvanç Tatlıtuğ: Şan dersi alacağım",
-      "normalized_title": "kivanc tatlitug san dersi alacagim",
-      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/san-dersi-alacagim-43430196",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.473660+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/san-dersi-alacagim-43430196",
-          "title": "Kıvanç Tatlıtuğ: Şan dersi alacağım"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Seyyal Taner: Parasını verdiğim şarkıyı okuyamadım",
-      "normalized_title": "seyyal taner parasini verdigim sarkiyi okuyamadim",
-      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/seyyal-taner-parasini-verdigim-sarkiyi-okuyamadim-43430337",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.473717+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/seyyal-taner-parasini-verdigim-sarkiyi-okuyamadim-43430337",
-          "title": "Seyyal Taner: Parasını verdiğim şarkıyı okuyamadım"
+          "url": "https://www.hurriyet.com.tr/gundem/uyusturucu-sorusturmasi-oyuncu-nilperi-sahinkaya-hakkinda-takipsizlik-karari-43430809",
+          "title": "Uyuşturucu soruşturması | Oyuncu Nilperi Şahinkaya hakkında takipsizlik kararı"
         }
       ],
       "publisher_domains": [
@@ -961,7 +1003,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.473783+00:00",
+      "collected_at": "2026-12-29T20:21:46.513366+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -998,7 +1040,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.473849+00:00",
+      "collected_at": "2026-12-29T20:21:46.513408+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1035,7 +1077,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.473901+00:00",
+      "collected_at": "2026-12-29T20:21:46.513439+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1072,7 +1114,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.473974+00:00",
+      "collected_at": "2026-12-29T20:21:46.513486+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1109,7 +1151,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.474033+00:00",
+      "collected_at": "2026-12-29T20:21:46.513526+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1146,7 +1188,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.474234+00:00",
+      "collected_at": "2026-12-29T20:21:46.513642+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1183,7 +1225,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.474348+00:00",
+      "collected_at": "2026-12-29T20:21:46.513708+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1220,7 +1262,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.474465+00:00",
+      "collected_at": "2026-12-29T20:21:46.513776+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1257,7 +1299,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.474532+00:00",
+      "collected_at": "2026-12-29T20:21:46.513815+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1285,29 +1327,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Yılın en çok izlenen filmi",
-      "normalized_title": "yilin en cok izlenen filmi",
-      "url": "https://www.milliyet.com.tr/kultur-sanat/yilin-en-cok-izlenen-filmi-7828101",
-      "source": "milliyet.com.tr",
+      "title": "2 Aile Arasında ilk 200'e girdi",
+      "normalized_title": "2 aile arasinda ilk 200 e girdi",
+      "url": "https://www.haberturk.com/kesfet/2-aile-arasinda-ilk-200-e-girdi-3937819",
+      "source": "haberturk.com",
       "source_role": "publisher",
-      "source_domain": "milliyet.com.tr",
+      "source_domain": "haberturk.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.474712+00:00",
+      "collected_at": "2026-12-29T20:21:46.513912+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "milliyet.com.tr",
-          "source_domain": "milliyet.com.tr",
-          "url": "https://www.milliyet.com.tr/kultur-sanat/yilin-en-cok-izlenen-filmi-7828101",
-          "title": "Yılın en çok izlenen filmi"
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/kesfet/2-aile-arasinda-ilk-200-e-girdi-3937819",
+          "title": "2 Aile Arasında ilk 200'e girdi"
         }
       ],
       "publisher_domains": [
-        "milliyet.com.tr"
+        "haberturk.com"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,

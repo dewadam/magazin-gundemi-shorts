@@ -1,39 +1,134 @@
 {
-  "generated_at": "2026-12-29T15:18:25.469526+00:00",
+  "generated_at": "2026-12-29T20:22:23.005435+00:00",
   "checked_count": 3,
   "publication_approved_count": 0,
   "note": "Başlık ve özet benzerliği geniş bir manuel inceleme aday listesi üretir. Adaylar haber doğrulaması, bağımsız teyit veya yayın onayı değildir.",
   "items": [
     {
-      "title": "Yaprak Dökümü'nün Ali Rıza'sı Halil Ergün'den iç burkan itiraf! İki yıldır aklında",
-      "normalized_title": "yaprak dokumu nun ali riza si halil ergun den ic burkan itiraf iki yildir aklinda",
-      "url": "https://www.sondakika.com/haber/haber-yaprak-dokumunun-ali-rizasi-halil-ergunden-ic-20569035/",
+      "title": "Gonca Vuslateri'den tiyatro açıklaması: 'Sahne anksiyetem var'",
+      "normalized_title": "gonca vuslateri den tiyatro aciklamasi sahne anksiyetem var",
+      "url": "https://www.cumhuriyet.com.tr/magazin/gonca-vuslateri-den-tiyatro-aciklamasi-sahne-anksiyetem-var-2568849",
+      "source": "cumhuriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "cumhuriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-29T20:21:46.514300+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/magazin/gonca-vuslateri-den-tiyatro-aciklamasi-sahne-anksiyetem-var-2568849",
+          "title": "Gonca Vuslateri'den tiyatro açıklaması: 'Sahne anksiyetem var'"
+        },
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/foto/gonca-vuslateri-sahne-anksiyetem-var-3938473",
+          "title": "Gonca Vuslateri: Sahne anksiyetem var"
+        },
+        {
+          "source": "odatv.com",
+          "source_domain": "odatv.com",
+          "url": "https://www.odatv.com/guncel/oyuncu-gonca-vustlateri-sahne-anksiyetem-var-120177259",
+          "title": "Oyuncu Gonca Vustlateri: Sahne anksiyetem var"
+        }
+      ],
+      "publisher_domains": [
+        "cumhuriyet.com.tr",
+        "haberturk.com",
+        "odatv.com"
+      ],
+      "publisher_count": 3,
+      "direct_article_count": 3,
+      "event_member_count": 3,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 30.0,
+      "possible_syndication": false,
+      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher",
+      "source_page_check": {
+        "reachable": true,
+        "http_status": 200,
+        "page_title": "Gonca Vuslateri'den tiyatro açıklaması: 'Sahne anksiyetem var' - Son Dakika Magazin Haberleri | Cumhuriyet",
+        "og_title": "Gonca Vuslateri'den tiyatro açıklaması: 'Sahne anksiyetem var'",
+        "description": "Oyuncu Gonca Vuslateri, konuk olduğu programda evliliği, anneliği ve kariyerine ilişkin açıklamalarda bulundu. Uzun süredir sahne anksiyetesi yaşadığını belirten Vuslateri, tiyatroya neden ara verdiğini anlattı.",
+        "error": null
+      },
+      "independent_source_matches": [
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "title": "Gonca Vuslateri: Sahne anksiyetem var",
+          "summary": "",
+          "url": "https://www.haberturk.com/magazin/foto/gonca-vuslateri-sahne-anksiyetem-var-3938473",
+          "match_score": 0.76,
+          "shared_keywords": [
+            "anksiyetem",
+            "gonca",
+            "sahne",
+            "var",
+            "vuslateri"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        },
+        {
+          "source": "odatv.com",
+          "source_domain": "odatv.com",
+          "title": "Oyuncu Gonca Vustlateri: Sahne anksiyetem var",
+          "summary": "",
+          "url": "https://www.odatv.com/guncel/oyuncu-gonca-vustlateri-sahne-anksiyetem-var-120177259",
+          "match_score": 0.6,
+          "shared_keywords": [
+            "anksiyetem",
+            "gonca",
+            "sahne",
+            "var"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        }
+      ],
+      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
+    },
+    {
+      "title": "Çiçek Taksi'nin Abuzer'i Selim Erdoğan yoğun bakıma kaldırıldı",
+      "normalized_title": "cicek taksi nin abuzer i selim erdogan yogun bakima kaldirildi",
+      "url": "https://www.sondakika.com/magazin/haber-icek-taksinin-abuzeri-selim-erdogan-yogun-bakima-20571630/",
       "source": "sondakika.com",
       "source_role": "publisher",
       "source_domain": "sondakika.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.474162+00:00",
+      "collected_at": "2026-12-29T20:21:46.512997+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/halil-ergun-ali-riza-yuzunden-sokakta-yuruyemiyorum-3938295",
-          "title": "Halil Ergün: Ali Rıza yüzünden sokakta yürüyemiyorum"
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/yasam/oyuncu-selim-erdogan-hastaneye-kaldirildi-2568744",
+          "title": "Oyuncu Selim Erdoğan hastaneye kaldırıldı"
         },
         {
           "source": "sondakika.com",
           "source_domain": "sondakika.com",
-          "url": "https://www.sondakika.com/haber/haber-yaprak-dokumunun-ali-rizasi-halil-ergunden-ic-20569035/",
-          "title": "Yaprak Dökümü'nün Ali Rıza'sı Halil Ergün'den iç burkan itiraf! İki yıldır aklında"
+          "url": "https://www.sondakika.com/magazin/haber-icek-taksinin-abuzeri-selim-erdogan-yogun-bakima-20571630/",
+          "title": "Çiçek Taksi'nin Abuzer'i Selim Erdoğan yoğun bakıma kaldırıldı"
         }
       ],
       "publisher_domains": [
-        "haberturk.com",
+        "cumhuriyet.com.tr",
         "sondakika.com"
       ],
       "publisher_count": 2,
@@ -50,95 +145,23 @@
       "source_page_check": {
         "reachable": true,
         "http_status": 200,
-        "page_title": "Yaprak Dökümü'nün Ali Rıza'sı Halil Ergün'den iç burkan itiraf! İki yıldır aklında - Son Dakika",
-        "og_title": "Yaprak Dökümü'nün Ali Rıza'sı Halil Ergün'den iç burkan itiraf! İki yıldır aklında",
-        "description": "Yaprak Dökümü'nün Ali Rıza Bey'i Halil Ergün, Nebahat Çehre'nin YouTube programı Zarafet Masası'na konuk oldu. Usta oyuncu evlenmeme nedenini, diziden sonra sokakta yaşadıklarını ve genç oyunculara bakışını anlattı.",
+        "page_title": "Çiçek Taksi'nin Abuzer'i Selim Erdoğan yoğun bakıma kaldırıldı - Son Dakika",
+        "og_title": "Çiçek Taksi'nin Abuzer'i Selim Erdoğan yoğun bakıma kaldırıldı",
+        "description": "Ünlü oyuncu Selim Erdoğan, Kadıköy'deki evinin önünde düşerek başını çarptı. Beyin kanaması geçirdiği öğrenilen 54 yaşındaki oyuncu ameliyat edildi. Erdoğan'ın yoğun bakımdaki tedavisi sürüyor.",
         "error": null
       },
       "independent_source_matches": [
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "title": "Halil Ergün: Ali Rıza yüzünden sokakta yürüyemiyorum",
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "title": "Oyuncu Selim Erdoğan hastaneye kaldırıldı",
           "summary": "",
-          "url": "https://www.haberturk.com/magazin/halil-ergun-ali-riza-yuzunden-sokakta-yuruyemiyorum-3938295",
-          "match_score": 0.37,
-          "shared_keywords": [
-            "ali",
-            "ergun",
-            "halil"
-          ],
-          "match_basis": "title_and_context",
-          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
-        }
-      ],
-      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
-    },
-    {
-      "title": "Milli futbolcu Yusuf Akçiçek sevgilisiyle ilk kez görüntülendi: Galataport'ta sarmaş dolaş",
-      "normalized_title": "milli futbolcu yusuf akcicek sevgilisiyle ilk kez goruntulendi galataport ta sarmas dolas",
-      "url": "https://www.sozcu.com.tr/milli-futbolcu-yusuf-akcicek-sevgilisiyle-ilk-kez-goruntulendi-galataport-ta-sarmas-dolas-p394252",
-      "source": "sozcu.com.tr",
-      "source_role": "publisher",
-      "source_domain": "sozcu.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.474306+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "sozcu.com.tr",
-          "source_domain": "sozcu.com.tr",
-          "url": "https://www.sozcu.com.tr/milli-futbolcu-yusuf-akcicek-sevgilisiyle-ilk-kez-goruntulendi-galataport-ta-sarmas-dolas-p394252",
-          "title": "Milli futbolcu Yusuf Akçiçek sevgilisiyle ilk kez görüntülendi: Galataport'ta sarmaş dolaş"
-        },
-        {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/foto/yusuf-akcicek-ve-simay-sari-ilk-kez-goruntulendi-3938085/4",
-          "title": "Yusuf Akçiçek ve Simay Sarı ilk kez görüntülendi"
-        }
-      ],
-      "publisher_domains": [
-        "haberturk.com",
-        "sozcu.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher",
-      "source_page_check": {
-        "reachable": true,
-        "http_status": 200,
-        "page_title": "Milli futbolcu Yusuf Akçiçek sevgilisiyle ilk kez görüntülendi: Galataport'ta sarmaş dolaş - Sözcü",
-        "og_title": "Milli futbolcu Yusuf Akçiçek sevgilisiyle ilk kez görüntülendi: Galataport'ta sarmaş dolaş - Sözcü Gazetesi",
-        "description": "Al Hilal forması giyen genç futbolcu Yusuf Akçiçek, sevgilisi Simay Sarı ile İstanbul'da objektiflere takıldı. Galataport'ta birlikte vakit geçiren çiftin samimi halleri dikkat çekti.",
-        "error": null
-      },
-      "independent_source_matches": [
-        {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "title": "Yusuf Akçiçek ve Simay Sarı ilk kez görüntülendi",
-          "summary": "",
-          "url": "https://www.haberturk.com/magazin/foto/yusuf-akcicek-ve-simay-sari-ilk-kez-goruntulendi-3938085/4",
+          "url": "https://www.cumhuriyet.com.tr/yasam/oyuncu-selim-erdogan-hastaneye-kaldirildi-2568744",
           "match_score": 0.54,
           "shared_keywords": [
-            "akcicek",
-            "goruntulendi",
-            "ilk",
-            "kez",
-            "yusuf"
+            "erdogan",
+            "kald",
+            "selim"
           ],
           "match_basis": "title_and_context",
           "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
@@ -147,36 +170,36 @@
       "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
     },
     {
-      "title": "Özcan Deniz: 'Fareli Ev' geliyor",
-      "normalized_title": "ozcan deniz fareli ev geliyor",
-      "url": "https://www.haberturk.com/magazin/foto/ozcan-deniz-fareli-ev-geliyor-3938371",
-      "source": "haberturk.com",
+      "title": "Uyuşturucu testi pozitif çıkmıştı... Başsavcılıktan 'Nilperi Şahinkaya' açıklaması",
+      "normalized_title": "uyusturucu testi pozitif cikmisti bassavciliktan nilperi sahinkaya aciklamasi",
+      "url": "https://www.cumhuriyet.com.tr/turkiye/uyusturucu-testi-pozitif-cikmisti-bassavciliktan-nilperi-sahinkaya-aciklamasi-2568999",
+      "source": "cumhuriyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "haberturk.com",
+      "source_domain": "cumhuriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T15:17:44.474845+00:00",
+      "collected_at": "2026-12-29T20:21:46.513231+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/fareli-ev-geliyor-43429157",
-          "title": "'Fareli Ev' geliyor"
+          "source": "gazeteoksijen.com",
+          "source_domain": "gazeteoksijen.com",
+          "url": "https://gazeteoksijen.com/turkiye/bassavciliktan-nilperi-sahinkaya-aciklamasi-uyusturucu-maddeye-rastlanmadi-301121",
+          "title": "Başsavcılıktan Nilperi Şahinkaya açıklaması: Uyuşturucu maddeye rastlanmadı"
         },
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/foto/ozcan-deniz-fareli-ev-geliyor-3938371",
-          "title": "Özcan Deniz: 'Fareli Ev' geliyor"
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/uyusturucu-testi-pozitif-cikmisti-bassavciliktan-nilperi-sahinkaya-aciklamasi-2568999",
+          "title": "Uyuşturucu testi pozitif çıkmıştı... Başsavcılıktan 'Nilperi Şahinkaya' açıklaması"
         }
       ],
       "publisher_domains": [
-        "haberturk.com",
-        "hurriyet.com.tr"
+        "cumhuriyet.com.tr",
+        "gazeteoksijen.com"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -192,22 +215,26 @@
       "source_page_check": {
         "reachable": true,
         "http_status": 200,
-        "page_title": "Özcan Deniz: 'Fareli Ev' geliyor - Magazin Haber - HT Magazin",
-        "og_title": "Özcan Deniz: 'Fareli Ev' geliyor",
-        "description": "Özcan Deniz, geçmişinden esinlenerek kaleme aldığı “Fareli Ev” adlı senaryosunu 2028’de sinemaseverlerle buluşturmayı planlıyor",
+        "page_title": "Uyuşturucu testi pozitif çıkmıştı... Başsavcılıktan 'Nilperi Şahinkaya' açıklaması - Son Dakika Türkiye Haberleri | Cumhuriyet",
+        "og_title": "Uyuşturucu testi pozitif çıkmıştı... Başsavcılıktan 'Nilperi Şahinkaya' açıklaması",
+        "description": "Bakırköy Cumhuriyet Başsavcılığı, oyuncu Nilperi Şahinkaya hakkında yürütülen uyuşturucu soruşturmasına ilişkin açıklama yaptı. Açıklamada, Şahinkaya hakkında 17 Kasım'da kovuşturmaya yer olmadığına dair karar verildiği, Adli Tıp Kurumu tarafından hazırlanan raporda ise vücudunda herhangi bir uyuşturucu veya uyarıcı maddeye rastlanmadığı belirtildi.",
         "error": null
       },
       "independent_source_matches": [
         {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "title": "'Fareli Ev' geliyor",
+          "source": "gazeteoksijen.com",
+          "source_domain": "gazeteoksijen.com",
+          "title": "Başsavcılıktan Nilperi Şahinkaya açıklaması: Uyuşturucu maddeye rastlanmadı",
           "summary": "",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/fareli-ev-geliyor-43429157",
-          "match_score": 0.7,
+          "url": "https://gazeteoksijen.com/turkiye/bassavciliktan-nilperi-sahinkaya-aciklamasi-uyusturucu-maddeye-rastlanmadi-301121",
+          "match_score": 0.6,
           "shared_keywords": [
-            "fareli",
-            "geliyor"
+            "bassavc",
+            "klamas",
+            "ktan",
+            "nilperi",
+            "sahinkaya",
+            "uyusturucu"
           ],
           "match_basis": "title_and_context",
           "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
