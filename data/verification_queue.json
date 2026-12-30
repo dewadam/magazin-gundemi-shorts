@@ -1,20 +1,176 @@
 {
-  "generated_at": "2026-12-30T09:05:32.599743+00:00",
+  "generated_at": "2026-12-30T14:37:19.909336+00:00",
   "checked_count": 3,
   "publication_approved_count": 0,
   "note": "Başlık ve özet benzerliği geniş bir manuel inceleme aday listesi üretir. Adaylar haber doğrulaması, bağımsız teyit veya yayın onayı değildir.",
   "items": [
     {
-      "title": "Gonca Vuslateri'den tiyatro açıklaması: 'Sahne anksiyetem var'",
-      "normalized_title": "gonca vuslateri den tiyatro aciklamasi sahne anksiyetem var",
-      "url": "https://www.cumhuriyet.com.tr/magazin/gonca-vuslateri-den-tiyatro-aciklamasi-sahne-anksiyetem-var-2568849",
-      "source": "cumhuriyet.com.tr",
+      "title": "Ahmet Türk’ün acı günü: Kızı Mizgin Türk hayatını kaybetti",
+      "normalized_title": "ahmet turk un aci gunu kizi mizgin turk hayatini kaybetti",
+      "url": "https://www.sozcu.com.tr/ahmet-turk-un-aci-gunu-kizi-mizgin-turk-hayatini-kaybetti-p394896",
+      "source": "sozcu.com.tr",
       "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
+      "source_domain": "sozcu.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-30T09:04:52.904664+00:00",
+      "collected_at": "2026-12-30T14:36:40.951551+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_role": "publisher",
+          "source_domain": "hurriyet.com.tr",
+          "title": "Ahmet Türk'ün acı günü: Kızı Mizgin Türk hayatını kaybetti",
+          "url": "https://www.hurriyet.com.tr/gundem/ahmet-turkun-kizi-hayatini-kaybetti-43431882",
+          "published_at": null
+        }
+      ],
+      "source_articles": [
+        {
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/ahmet-turk-un-aci-gunu-kizi-mizgin-turk-hayatini-kaybetti-p394896",
+          "title": "Ahmet Türk’ün acı günü: Kızı Mizgin Türk hayatını kaybetti"
+        },
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/gundem/ahmet-turkun-kizi-hayatini-kaybetti-43431882",
+          "title": "Ahmet Türk'ün acı günü: Kızı Mizgin Türk hayatını kaybetti"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr",
+        "sozcu.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": true,
+      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher",
+      "source_page_check": {
+        "reachable": true,
+        "http_status": 200,
+        "page_title": "Ahmet Türk’ün acı günü: Kızı Mizgin Türk hayatını kaybetti - Sözcü",
+        "og_title": "Ahmet Türk’ün acı günü: Kızı Mizgin Türk hayatını kaybetti - Sözcü Gazetesi",
+        "description": "Mardin Büyükşehir Belediye Başkanı Ahmet Türk’ün kızı Mizgin Türk hayatını kaybetti.  Mizgin Türk'ün cenazesi Derik ilçesinde toprağa verildi.",
+        "error": null
+      },
+      "independent_source_matches": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "title": "Ahmet Türk'ün acı günü: Kızı Mizgin Türk hayatını kaybetti",
+          "summary": "",
+          "url": "https://www.hurriyet.com.tr/gundem/ahmet-turkun-kizi-hayatini-kaybetti-43431882",
+          "match_score": 1.0,
+          "shared_keywords": [
+            "ahmet",
+            "gunu",
+            "kaybetti",
+            "mizgin",
+            "turk"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        }
+      ],
+      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
+    },
+    {
+      "title": "Yeraltı Ferhat öldü mü, kim öldürdü? Ekin Mert Daymaz diziden neden ayrıldı, geri dönecek mi?",
+      "normalized_title": "yeralti ferhat oldu mu kim oldurdu ekin mert daymaz diziden neden ayrildi geri donecek mi",
+      "url": "https://www.sporx.com/yeralti-ferhat-oldu-mu-kim-oldurdu-ekin-mert-daymaz-diziden-neden-ayrildi-geri-donecek-mi-SXHBQ1187816SXQ",
+      "source": "sporx.com",
+      "source_role": "publisher",
+      "source_domain": "sporx.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-30T14:36:40.951857+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "sporx.com",
+          "source_domain": "sporx.com",
+          "url": "https://www.sporx.com/yeralti-ferhat-oldu-mu-kim-oldurdu-ekin-mert-daymaz-diziden-neden-ayrildi-geri-donecek-mi-SXHBQ1187816SXQ",
+          "title": "Yeraltı Ferhat öldü mü, kim öldürdü? Ekin Mert Daymaz diziden neden ayrıldı, geri dönecek mi?"
+        },
+        {
+          "source": "haberler.com",
+          "source_domain": "haberler.com",
+          "url": "https://www.haberler.com/haber/yeralti-ferhat-neden-yok-ferhat-oldu-mu-ekin-mert-20555230-haberi/",
+          "title": "Yeraltı Ferhat neden yok, Ferhat öldü mü, Ekin Mert Daymaz diziden ayrıldı mı?"
+        }
+      ],
+      "publisher_domains": [
+        "haberler.com",
+        "sporx.com"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher",
+      "source_page_check": {
+        "reachable": true,
+        "http_status": 200,
+        "page_title": "Yeraltı Ferhat öldü mü, kim öldürdü? Ekin Mert Daymaz diziden neden ayrıldı, geri dönecek mi?",
+        "og_title": "Yeraltı Ferhat öldü mü, kim öldürdü? Ekin Mert Daymaz diziden neden ayrıldı, geri dönecek mi?",
+        "description": "Yeraltı Ferhat öldü mü, onu kim öldürdü? Ekin Mert Daymaz diziden neden ayrıldı, Ferhat geri dönecek mi? Yanıtlar haberimizde.",
+        "error": null
+      },
+      "independent_source_matches": [
+        {
+          "source": "haberler.com",
+          "source_domain": "haberler.com",
+          "title": "Yeraltı Ferhat neden yok, Ferhat öldü mü, Ekin Mert Daymaz diziden ayrıldı mı?",
+          "summary": "",
+          "url": "https://www.haberler.com/haber/yeralti-ferhat-neden-yok-ferhat-oldu-mu-ekin-mert-20555230-haberi/",
+          "match_score": 0.71,
+          "shared_keywords": [
+            "ayr",
+            "daymaz",
+            "diziden",
+            "ekin",
+            "ferhat",
+            "mert",
+            "neden",
+            "yeralt"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        }
+      ],
+      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
+    },
+    {
+      "title": "Fahriye Evcen'in aile pozundaki detay gözden kaçmadı: Herkes aynı şeyi konuştu",
+      "normalized_title": "fahriye evcen in aile pozundaki detay gozden kacmadi herkes ayni seyi konustu",
+      "url": "https://www.sozcu.com.tr/fahriye-evcen-in-aile-pozundaki-detay-gozden-kacmadi-herkes-ayni-seyi-konustu-p394955",
+      "source": "sozcu.com.tr",
+      "source_role": "publisher",
+      "source_domain": "sozcu.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-30T14:36:40.952150+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -22,114 +178,19 @@
         {
           "source": "cumhuriyet.com.tr",
           "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/magazin/gonca-vuslateri-den-tiyatro-aciklamasi-sahne-anksiyetem-var-2568849",
-          "title": "Gonca Vuslateri'den tiyatro açıklaması: 'Sahne anksiyetem var'"
+          "url": "https://www.cumhuriyet.com.tr/magazin/fahriye-evcen-in-aile-pozundaki-ayrinti-gundem-oldu-2569259",
+          "title": "Fahriye Evcen'in aile pozundaki ayrıntı gündem oldu"
         },
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/foto/gonca-vuslateri-sahne-anksiyetem-var-3938473",
-          "title": "Gonca Vuslateri: Sahne anksiyetem var"
-        },
-        {
-          "source": "odatv.com",
-          "source_domain": "odatv.com",
-          "url": "https://www.odatv.com/guncel/oyuncu-gonca-vustlateri-sahne-anksiyetem-var-120177259",
-          "title": "Oyuncu Gonca Vustlateri: Sahne anksiyetem var"
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/fahriye-evcen-in-aile-pozundaki-detay-gozden-kacmadi-herkes-ayni-seyi-konustu-p394955",
+          "title": "Fahriye Evcen'in aile pozundaki detay gözden kaçmadı: Herkes aynı şeyi konuştu"
         }
       ],
       "publisher_domains": [
         "cumhuriyet.com.tr",
-        "haberturk.com",
-        "odatv.com"
-      ],
-      "publisher_count": 3,
-      "direct_article_count": 3,
-      "event_member_count": 3,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 30.0,
-      "possible_syndication": false,
-      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher",
-      "source_page_check": {
-        "reachable": true,
-        "http_status": 200,
-        "page_title": "Gonca Vuslateri'den tiyatro açıklaması: 'Sahne anksiyetem var' - Son Dakika Magazin Haberleri | Cumhuriyet",
-        "og_title": "Gonca Vuslateri'den tiyatro açıklaması: 'Sahne anksiyetem var'",
-        "description": "Oyuncu Gonca Vuslateri, konuk olduğu programda evliliği, anneliği ve kariyerine ilişkin açıklamalarda bulundu. Uzun süredir sahne anksiyetesi yaşadığını belirten Vuslateri, tiyatroya neden ara verdiğini anlattı.",
-        "error": null
-      },
-      "independent_source_matches": [
-        {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "title": "Gonca Vuslateri: Sahne anksiyetem var",
-          "summary": "",
-          "url": "https://www.haberturk.com/magazin/foto/gonca-vuslateri-sahne-anksiyetem-var-3938473",
-          "match_score": 0.76,
-          "shared_keywords": [
-            "anksiyetem",
-            "gonca",
-            "sahne",
-            "var",
-            "vuslateri"
-          ],
-          "match_basis": "title_and_context",
-          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
-        },
-        {
-          "source": "odatv.com",
-          "source_domain": "odatv.com",
-          "title": "Oyuncu Gonca Vustlateri: Sahne anksiyetem var",
-          "summary": "",
-          "url": "https://www.odatv.com/guncel/oyuncu-gonca-vustlateri-sahne-anksiyetem-var-120177259",
-          "match_score": 0.6,
-          "shared_keywords": [
-            "anksiyetem",
-            "gonca",
-            "sahne",
-            "var"
-          ],
-          "match_basis": "title_and_context",
-          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
-        }
-      ],
-      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
-    },
-    {
-      "title": "Çağatay Ulusoy babasının kopyası! Aslıhan Malbora'yla aile pozu gündem oldu",
-      "normalized_title": "cagatay ulusoy babasinin kopyasi aslihan malbora yla aile pozu gundem oldu",
-      "url": "https://www.ahaber.com.tr/galeri/magazin/cagatay-ulusoydan-sevgilisi-aslihan-malborayla-aile-pozu",
-      "source": "ahaber.com.tr",
-      "source_role": "publisher",
-      "source_domain": "ahaber.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-30T09:04:52.902770+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/foto/cagatay-ulusoy-ailesi-ve-sevgilisi-aslihan-malbora-ile-bir-arada-3938491",
-          "title": "Çağatay Ulusoy, ailesi ve sevgilisi Aslıhan Malbora ile bir arada"
-        },
-        {
-          "source": "ahaber.com.tr",
-          "source_domain": "ahaber.com.tr",
-          "url": "https://www.ahaber.com.tr/galeri/magazin/cagatay-ulusoydan-sevgilisi-aslihan-malborayla-aile-pozu",
-          "title": "Çağatay Ulusoy babasının kopyası! Aslıhan Malbora'yla aile pozu gündem oldu"
-        }
-      ],
-      "publisher_domains": [
-        "ahaber.com.tr",
-        "haberturk.com"
+        "sozcu.com.tr"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -145,95 +206,24 @@
       "source_page_check": {
         "reachable": true,
         "http_status": 200,
-        "page_title": "Çağatay Ulusoy babasının kopyası! Aslıhan Malbora'yla aile pozu gündem oldu",
-        "og_title": "Çağatay Ulusoy babasının kopyası! Aslıhan Malbora'yla aile pozu gündem oldu",
-        "description": "Çağatay Ulusoy ile Aslıhan Malbora'nın ilişkisi magazin gündemindeki yerini korurken ünlü oyuncudan dikkat çeken bir aile paylaşımı geldi. Sağlık kontrolü için...",
+        "page_title": "Fahriye Evcen'in aile pozundaki detay gözden kaçmadı: Herkes aynı şeyi konuştu - Sözcü",
+        "og_title": "Fahriye Evcen'in aile pozundaki detay gözden kaçmadı: Herkes aynı şeyi konuştu - Sözcü Gazetesi",
+        "description": "Fahriye Evcen, eşi Burak Özçivit ve çocuklarıyla verdiği aile pozunu takipçileriyle paylaştı. Beğeni toplayan fotoğraf bu kez başka bir ayrıntıyla gündeme geldi. Sosyal medya kullanıcıları, küçük Kerem'in önündeki masada dikkat çeken gölgeyi konuşmaya başladı.",
         "error": null
       },
       "independent_source_matches": [
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "title": "Çağatay Ulusoy, ailesi ve sevgilisi Aslıhan Malbora ile bir arada",
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "title": "Fahriye Evcen'in aile pozundaki ayrıntı gündem oldu",
           "summary": "",
-          "url": "https://www.haberturk.com/magazin/foto/cagatay-ulusoy-ailesi-ve-sevgilisi-aslihan-malbora-ile-bir-arada-3938491",
-          "match_score": 0.53,
+          "url": "https://www.cumhuriyet.com.tr/magazin/fahriye-evcen-in-aile-pozundaki-ayrinti-gundem-oldu-2569259",
+          "match_score": 0.59,
           "shared_keywords": [
-            "asl",
-            "cagatay",
-            "han",
-            "malbora",
-            "ulusoy"
-          ],
-          "match_basis": "title_and_context",
-          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
-        }
-      ],
-      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
-    },
-    {
-      "title": "Yaprak Dökümü'nün Ali Rıza'sı Halil Ergün'den iç burkan itiraf! İki yıldır aklında",
-      "normalized_title": "yaprak dokumu nun ali riza si halil ergun den ic burkan itiraf iki yildir aklinda",
-      "url": "https://www.sondakika.com/haber/haber-yaprak-dokumunun-ali-rizasi-halil-ergunden-ic-20569035/",
-      "source": "sondakika.com",
-      "source_role": "publisher",
-      "source_domain": "sondakika.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-30T09:04:52.904033+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/magazin/halil-ergun-ali-riza-yuzunden-sokakta-yuruyemiyorum-3938295",
-          "title": "Halil Ergün: Ali Rıza yüzünden sokakta yürüyemiyorum"
-        },
-        {
-          "source": "sondakika.com",
-          "source_domain": "sondakika.com",
-          "url": "https://www.sondakika.com/haber/haber-yaprak-dokumunun-ali-rizasi-halil-ergunden-ic-20569035/",
-          "title": "Yaprak Dökümü'nün Ali Rıza'sı Halil Ergün'den iç burkan itiraf! İki yıldır aklında"
-        }
-      ],
-      "publisher_domains": [
-        "haberturk.com",
-        "sondakika.com"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher",
-      "source_page_check": {
-        "reachable": true,
-        "http_status": 200,
-        "page_title": "Yaprak Dökümü'nün Ali Rıza'sı Halil Ergün'den iç burkan itiraf! İki yıldır aklında - Son Dakika",
-        "og_title": "Yaprak Dökümü'nün Ali Rıza'sı Halil Ergün'den iç burkan itiraf! İki yıldır aklında",
-        "description": "Yaprak Dökümü'nün Ali Rıza Bey'i Halil Ergün, Nebahat Çehre'nin YouTube programı Zarafet Masası'na konuk oldu. Usta oyuncu evlenmeme nedenini, diziden sonra sokakta yaşadıklarını ve genç oyunculara bakışını anlattı.",
-        "error": null
-      },
-      "independent_source_matches": [
-        {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "title": "Halil Ergün: Ali Rıza yüzünden sokakta yürüyemiyorum",
-          "summary": "",
-          "url": "https://www.haberturk.com/magazin/halil-ergun-ali-riza-yuzunden-sokakta-yuruyemiyorum-3938295",
-          "match_score": 0.37,
-          "shared_keywords": [
-            "ali",
-            "ergun",
-            "halil"
+            "aile",
+            "evcen",
+            "fahriye",
+            "pozundaki"
           ],
           "match_basis": "title_and_context",
           "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
