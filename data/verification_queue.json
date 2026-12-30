@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:22:23.005435+00:00",
+  "generated_at": "2026-12-30T09:05:32.599743+00:00",
   "checked_count": 3,
   "publication_approved_count": 0,
   "note": "Başlık ve özet benzerliği geniş bir manuel inceleme aday listesi üretir. Adaylar haber doğrulaması, bağımsız teyit veya yayın onayı değildir.",
@@ -14,7 +14,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T20:21:46.514300+00:00",
+      "collected_at": "2026-12-30T09:04:52.904664+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -100,35 +100,107 @@
       "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
     },
     {
-      "title": "Çiçek Taksi'nin Abuzer'i Selim Erdoğan yoğun bakıma kaldırıldı",
-      "normalized_title": "cicek taksi nin abuzer i selim erdogan yogun bakima kaldirildi",
-      "url": "https://www.sondakika.com/magazin/haber-icek-taksinin-abuzeri-selim-erdogan-yogun-bakima-20571630/",
+      "title": "Çağatay Ulusoy babasının kopyası! Aslıhan Malbora'yla aile pozu gündem oldu",
+      "normalized_title": "cagatay ulusoy babasinin kopyasi aslihan malbora yla aile pozu gundem oldu",
+      "url": "https://www.ahaber.com.tr/galeri/magazin/cagatay-ulusoydan-sevgilisi-aslihan-malborayla-aile-pozu",
+      "source": "ahaber.com.tr",
+      "source_role": "publisher",
+      "source_domain": "ahaber.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2026-12-30T09:04:52.902770+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/foto/cagatay-ulusoy-ailesi-ve-sevgilisi-aslihan-malbora-ile-bir-arada-3938491",
+          "title": "Çağatay Ulusoy, ailesi ve sevgilisi Aslıhan Malbora ile bir arada"
+        },
+        {
+          "source": "ahaber.com.tr",
+          "source_domain": "ahaber.com.tr",
+          "url": "https://www.ahaber.com.tr/galeri/magazin/cagatay-ulusoydan-sevgilisi-aslihan-malborayla-aile-pozu",
+          "title": "Çağatay Ulusoy babasının kopyası! Aslıhan Malbora'yla aile pozu gündem oldu"
+        }
+      ],
+      "publisher_domains": [
+        "ahaber.com.tr",
+        "haberturk.com"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher",
+      "source_page_check": {
+        "reachable": true,
+        "http_status": 200,
+        "page_title": "Çağatay Ulusoy babasının kopyası! Aslıhan Malbora'yla aile pozu gündem oldu",
+        "og_title": "Çağatay Ulusoy babasının kopyası! Aslıhan Malbora'yla aile pozu gündem oldu",
+        "description": "Çağatay Ulusoy ile Aslıhan Malbora'nın ilişkisi magazin gündemindeki yerini korurken ünlü oyuncudan dikkat çeken bir aile paylaşımı geldi. Sağlık kontrolü için...",
+        "error": null
+      },
+      "independent_source_matches": [
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "title": "Çağatay Ulusoy, ailesi ve sevgilisi Aslıhan Malbora ile bir arada",
+          "summary": "",
+          "url": "https://www.haberturk.com/magazin/foto/cagatay-ulusoy-ailesi-ve-sevgilisi-aslihan-malbora-ile-bir-arada-3938491",
+          "match_score": 0.53,
+          "shared_keywords": [
+            "asl",
+            "cagatay",
+            "han",
+            "malbora",
+            "ulusoy"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        }
+      ],
+      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
+    },
+    {
+      "title": "Yaprak Dökümü'nün Ali Rıza'sı Halil Ergün'den iç burkan itiraf! İki yıldır aklında",
+      "normalized_title": "yaprak dokumu nun ali riza si halil ergun den ic burkan itiraf iki yildir aklinda",
+      "url": "https://www.sondakika.com/haber/haber-yaprak-dokumunun-ali-rizasi-halil-ergunden-ic-20569035/",
       "source": "sondakika.com",
       "source_role": "publisher",
       "source_domain": "sondakika.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2026-12-29T20:21:46.512997+00:00",
+      "collected_at": "2026-12-30T09:04:52.904033+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/yasam/oyuncu-selim-erdogan-hastaneye-kaldirildi-2568744",
-          "title": "Oyuncu Selim Erdoğan hastaneye kaldırıldı"
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/magazin/halil-ergun-ali-riza-yuzunden-sokakta-yuruyemiyorum-3938295",
+          "title": "Halil Ergün: Ali Rıza yüzünden sokakta yürüyemiyorum"
         },
         {
           "source": "sondakika.com",
           "source_domain": "sondakika.com",
-          "url": "https://www.sondakika.com/magazin/haber-icek-taksinin-abuzeri-selim-erdogan-yogun-bakima-20571630/",
-          "title": "Çiçek Taksi'nin Abuzer'i Selim Erdoğan yoğun bakıma kaldırıldı"
+          "url": "https://www.sondakika.com/haber/haber-yaprak-dokumunun-ali-rizasi-halil-ergunden-ic-20569035/",
+          "title": "Yaprak Dökümü'nün Ali Rıza'sı Halil Ergün'den iç burkan itiraf! İki yıldır aklında"
         }
       ],
       "publisher_domains": [
-        "cumhuriyet.com.tr",
+        "haberturk.com",
         "sondakika.com"
       ],
       "publisher_count": 2,
@@ -145,96 +217,23 @@
       "source_page_check": {
         "reachable": true,
         "http_status": 200,
-        "page_title": "Çiçek Taksi'nin Abuzer'i Selim Erdoğan yoğun bakıma kaldırıldı - Son Dakika",
-        "og_title": "Çiçek Taksi'nin Abuzer'i Selim Erdoğan yoğun bakıma kaldırıldı",
-        "description": "Ünlü oyuncu Selim Erdoğan, Kadıköy'deki evinin önünde düşerek başını çarptı. Beyin kanaması geçirdiği öğrenilen 54 yaşındaki oyuncu ameliyat edildi. Erdoğan'ın yoğun bakımdaki tedavisi sürüyor.",
+        "page_title": "Yaprak Dökümü'nün Ali Rıza'sı Halil Ergün'den iç burkan itiraf! İki yıldır aklında - Son Dakika",
+        "og_title": "Yaprak Dökümü'nün Ali Rıza'sı Halil Ergün'den iç burkan itiraf! İki yıldır aklında",
+        "description": "Yaprak Dökümü'nün Ali Rıza Bey'i Halil Ergün, Nebahat Çehre'nin YouTube programı Zarafet Masası'na konuk oldu. Usta oyuncu evlenmeme nedenini, diziden sonra sokakta yaşadıklarını ve genç oyunculara bakışını anlattı.",
         "error": null
       },
       "independent_source_matches": [
         {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "title": "Oyuncu Selim Erdoğan hastaneye kaldırıldı",
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "title": "Halil Ergün: Ali Rıza yüzünden sokakta yürüyemiyorum",
           "summary": "",
-          "url": "https://www.cumhuriyet.com.tr/yasam/oyuncu-selim-erdogan-hastaneye-kaldirildi-2568744",
-          "match_score": 0.54,
+          "url": "https://www.haberturk.com/magazin/halil-ergun-ali-riza-yuzunden-sokakta-yuruyemiyorum-3938295",
+          "match_score": 0.37,
           "shared_keywords": [
-            "erdogan",
-            "kald",
-            "selim"
-          ],
-          "match_basis": "title_and_context",
-          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
-        }
-      ],
-      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
-    },
-    {
-      "title": "Uyuşturucu testi pozitif çıkmıştı... Başsavcılıktan 'Nilperi Şahinkaya' açıklaması",
-      "normalized_title": "uyusturucu testi pozitif cikmisti bassavciliktan nilperi sahinkaya aciklamasi",
-      "url": "https://www.cumhuriyet.com.tr/turkiye/uyusturucu-testi-pozitif-cikmisti-bassavciliktan-nilperi-sahinkaya-aciklamasi-2568999",
-      "source": "cumhuriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2026-12-29T20:21:46.513231+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "gazeteoksijen.com",
-          "source_domain": "gazeteoksijen.com",
-          "url": "https://gazeteoksijen.com/turkiye/bassavciliktan-nilperi-sahinkaya-aciklamasi-uyusturucu-maddeye-rastlanmadi-301121",
-          "title": "Başsavcılıktan Nilperi Şahinkaya açıklaması: Uyuşturucu maddeye rastlanmadı"
-        },
-        {
-          "source": "cumhuriyet.com.tr",
-          "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/turkiye/uyusturucu-testi-pozitif-cikmisti-bassavciliktan-nilperi-sahinkaya-aciklamasi-2568999",
-          "title": "Uyuşturucu testi pozitif çıkmıştı... Başsavcılıktan 'Nilperi Şahinkaya' açıklaması"
-        }
-      ],
-      "publisher_domains": [
-        "cumhuriyet.com.tr",
-        "gazeteoksijen.com"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher",
-      "source_page_check": {
-        "reachable": true,
-        "http_status": 200,
-        "page_title": "Uyuşturucu testi pozitif çıkmıştı... Başsavcılıktan 'Nilperi Şahinkaya' açıklaması - Son Dakika Türkiye Haberleri | Cumhuriyet",
-        "og_title": "Uyuşturucu testi pozitif çıkmıştı... Başsavcılıktan 'Nilperi Şahinkaya' açıklaması",
-        "description": "Bakırköy Cumhuriyet Başsavcılığı, oyuncu Nilperi Şahinkaya hakkında yürütülen uyuşturucu soruşturmasına ilişkin açıklama yaptı. Açıklamada, Şahinkaya hakkında 17 Kasım'da kovuşturmaya yer olmadığına dair karar verildiği, Adli Tıp Kurumu tarafından hazırlanan raporda ise vücudunda herhangi bir uyuşturucu veya uyarıcı maddeye rastlanmadığı belirtildi.",
-        "error": null
-      },
-      "independent_source_matches": [
-        {
-          "source": "gazeteoksijen.com",
-          "source_domain": "gazeteoksijen.com",
-          "title": "Başsavcılıktan Nilperi Şahinkaya açıklaması: Uyuşturucu maddeye rastlanmadı",
-          "summary": "",
-          "url": "https://gazeteoksijen.com/turkiye/bassavciliktan-nilperi-sahinkaya-aciklamasi-uyusturucu-maddeye-rastlanmadi-301121",
-          "match_score": 0.6,
-          "shared_keywords": [
-            "bassavc",
-            "klamas",
-            "ktan",
-            "nilperi",
-            "sahinkaya",
-            "uyusturucu"
+            "ali",
+            "ergun",
+            "halil"
           ],
           "match_basis": "title_and_context",
           "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
