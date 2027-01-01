@@ -1,95 +1,51 @@
 {
-  "generated_at": "2027-01-01T15:13:41.824632+00:00",
-  "candidate_count": 95,
-  "event_group_count": 47,
+  "generated_at": "2027-01-01T20:19:59.549808+00:00",
+  "candidate_count": 93,
+  "event_group_count": 48,
   "multi_publisher_event_count": 11,
   "selection_count": 3,
   "target_count": 3,
   "note": "Trend score is a heuristic proxy based on distinct publisher coverage, discovery-feed repetition and recency; it is not a measured view/share count. Selected items still require verification and visual-rights review.",
   "items": [
     {
-      "title": "Kadıköy'de düşüp başını çarpmıştı. Selim Erdoğan'dan haber var",
-      "normalized_title": "kadikoy de dusup basini carpmisti selim erdogan dan haber var",
-      "url": "https://www.ntv.com.tr/yasam/kadikoyde-dusup-basini-carpmisti-selim-erdogandan-haber-var-1758248",
-      "source": "ntv.com.tr",
+      "title": "Bir dönemin tanınmış reklam yüzü Peter Walker hayatını kaybetti",
+      "normalized_title": "bir donemin taninmis reklam yuzu peter walker hayatini kaybetti",
+      "url": "https://www.cumhuriyet.com.tr/magazin/bir-donemin-taninmis-reklam-yuzu-peter-walker-hayatini-kaybetti-2569577",
+      "source": "cumhuriyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "ntv.com.tr",
+      "source_domain": "cumhuriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.705101+00:00",
+      "collected_at": "2027-01-01T20:19:24.169834+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/selim-erdogandan-haber-var-operasyonu-basarili-gecti-43434144",
-          "title": "Selim Erdoğan'dan haber var: Operasyonu başarılı geçti"
+          "source": "cumhuriyet.com.tr",
+          "source_domain": "cumhuriyet.com.tr",
+          "url": "https://www.cumhuriyet.com.tr/magazin/bir-donemin-taninmis-reklam-yuzu-peter-walker-hayatini-kaybetti-2569577",
+          "title": "Bir dönemin tanınmış reklam yüzü Peter Walker hayatını kaybetti"
         },
         {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/kadikoyde-dusup-basini-carpmisti-selim-erdogandan-haber-var-1758248",
-          "title": "Kadıköy'de düşüp başını çarpmıştı. Selim Erdoğan'dan haber var"
+          "source": "t24.com.tr",
+          "source_domain": "t24.com.tr",
+          "url": "https://t24.com.tr/dunya/sigara-reklamlariyla-taninan-oyuncu-peter-walker-99-yasinda-hayatini-kaybetti,1367159",
+          "title": "Sigara reklamlarıyla tanınan oyuncu Peter Walker 99 yaşında hayatını kaybetti"
         }
       ],
       "publisher_domains": [
-        "hurriyet.com.tr",
-        "ntv.com.tr"
+        "cumhuriyet.com.tr",
+        "t24.com.tr"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
+      "event_member_count": 3,
+      "discovery_item_count": 1,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 20.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "Güzide Duran'ın en büyük pişmanlığı. \"Şu an geriye dönebilsem kariyerime ara vermezdim\"",
-      "normalized_title": "guzide duran in en buyuk pismanligi su an geriye donebilsem kariyerime ara vermezdim",
-      "url": "https://www.ntv.com.tr/yasam/guzide-duranin-en-buyuk-pismanligi-su-an-geriye-donebilsem-kariyerime-ara-vermezdim-1758115",
-      "source": "ntv.com.tr",
-      "source_role": "publisher",
-      "source_domain": "ntv.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.705323+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/hayat/guzide-duran-ara-verdigim-icin-pismanim-43434133",
-          "title": "Güzide Duran: Ara verdiğim için pişmanım"
-        },
-        {
-          "source": "ntv.com.tr",
-          "source_domain": "ntv.com.tr",
-          "url": "https://www.ntv.com.tr/yasam/guzide-duranin-en-buyuk-pismanligi-su-an-geriye-donebilsem-kariyerime-ara-vermezdim-1758115",
-          "title": "Güzide Duran'ın en büyük pişmanlığı. \"Şu an geriye dönebilsem kariyerime ara vermezdim\""
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr",
-        "ntv.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.0,
+      "popularity_score": 20.5,
       "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
@@ -105,7 +61,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.706661+00:00",
+      "collected_at": "2027-01-01T20:19:24.169237+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -138,6 +94,43 @@
       "verification_status": "manual_review_required",
       "publication_approved": false,
       "coverage_label": "multi_publisher"
+    },
+    {
+      "title": "Christian Bale, beyaz perdede canlandırmak istediği 3 MotoGP sürücüsünü açıkladı",
+      "normalized_title": "christian bale beyaz perdede canlandirmak istedigi 3 motogp surucusunu acikladi",
+      "url": "https://tr.motorsport.com/motogp/news/hollywood-yildizi-christian-bale-bir-filmde-canlandirmak-isteyecegi-3-motogp-surucusunu-acikladi/10885813/",
+      "source": "tr.motorsport.com",
+      "source_role": "publisher",
+      "source_domain": "tr.motorsport.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2027-01-01T20:19:24.167581+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "tr.motorsport.com",
+          "source_domain": "tr.motorsport.com",
+          "url": "https://tr.motorsport.com/motogp/news/hollywood-yildizi-christian-bale-bir-filmde-canlandirmak-isteyecegi-3-motogp-surucusunu-acikladi/10885813/",
+          "title": "Christian Bale, beyaz perdede canlandırmak istediği 3 MotoGP sürücüsünü açıkladı"
+        }
+      ],
+      "publisher_domains": [
+        "tr.motorsport.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
     }
   ],
   "event_groups_preview": [
@@ -151,7 +144,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.706268+00:00",
+      "collected_at": "2027-01-01T20:19:24.169069+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -193,16 +186,16 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "O Ses Türkiye konuğu Toygan Avanoğlu kimdir? Toygan Avanoğlu kaç yaşında, nereli ve hangi dizilerde rol aldı?",
-      "normalized_title": "o ses turkiye konugu toygan avanoglu kimdir toygan avanoglu kac yasinda nereli ve hangi dizilerde rol aldi",
-      "url": "https://www.haberturk.com/bilgi/foto/o-ses-turkiye-konugu-toygan-avanoglu-kimdir-toygan-avanoglu-kac-yasinda-nereli-ve-hangi-dizilerde-rol-aldi-3939222",
-      "source": "haberturk.com",
+      "title": "Bir dönemin tanınmış reklam yüzü Peter Walker hayatını kaybetti",
+      "normalized_title": "bir donemin taninmis reklam yuzu peter walker hayatini kaybetti",
+      "url": "https://www.cumhuriyet.com.tr/magazin/bir-donemin-taninmis-reklam-yuzu-peter-walker-hayatini-kaybetti-2569577",
+      "source": "cumhuriyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "haberturk.com",
+      "source_domain": "cumhuriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.707112+00:00",
+      "collected_at": "2027-01-01T20:19:24.169834+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -210,78 +203,27 @@
         {
           "source": "cumhuriyet.com.tr",
           "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/yasam/toygan-avanoglu-kimdir-o-ses-turkiye-konugu-toygan-avanoglu-hangi-dizilerde-rol-aldi-2569619",
-          "title": "Toygan Avanoğlu kimdir? O Ses Türkiye konuğu Toygan Avanoğlu hangi dizilerde rol aldı?"
+          "url": "https://www.cumhuriyet.com.tr/magazin/bir-donemin-taninmis-reklam-yuzu-peter-walker-hayatini-kaybetti-2569577",
+          "title": "Bir dönemin tanınmış reklam yüzü Peter Walker hayatını kaybetti"
         },
         {
-          "source": "haberturk.com",
-          "source_domain": "haberturk.com",
-          "url": "https://www.haberturk.com/bilgi/foto/o-ses-turkiye-konugu-toygan-avanoglu-kimdir-toygan-avanoglu-kac-yasinda-nereli-ve-hangi-dizilerde-rol-aldi-3939222",
-          "title": "O Ses Türkiye konuğu Toygan Avanoğlu kimdir? Toygan Avanoğlu kaç yaşında, nereli ve hangi dizilerde rol aldı?"
-        },
-        {
-          "source": "milliyet.com.tr",
-          "source_domain": "milliyet.com.tr",
-          "url": "https://www.milliyet.com.tr/galeri/toygan-avanoglu-kimdir-o-ses-turkiye-yilbasi-ozel-2027-konugu-toygan-avanoglu-kac-yasinda-nereli-7832034",
-          "title": "TOYGAN AVANOĞLU KİMDİR? O Ses Türkiye Yılbaşı Özel 2027 konuğu Toygan Avanoğlu kaç yaşında, nereli?"
+          "source": "t24.com.tr",
+          "source_domain": "t24.com.tr",
+          "url": "https://t24.com.tr/dunya/sigara-reklamlariyla-taninan-oyuncu-peter-walker-99-yasinda-hayatini-kaybetti,1367159",
+          "title": "Sigara reklamlarıyla tanınan oyuncu Peter Walker 99 yaşında hayatını kaybetti"
         }
       ],
       "publisher_domains": [
         "cumhuriyet.com.tr",
-        "haberturk.com",
-        "milliyet.com.tr"
-      ],
-      "publisher_count": 3,
-      "direct_article_count": 3,
-      "event_member_count": 3,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 30.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher"
-    },
-    {
-      "title": "İrem Sak kimdir, kaç yaşında, nereli? Hangi dizi ve filmlerde oynadı?",
-      "normalized_title": "irem sak kimdir kac yasinda nereli hangi dizi ve filmlerde oynadi",
-      "url": "https://www.gencgazete.net/irem-sak-kimdir-kac-yasinda-nereli-hangi-dizi-ve-filmlerde-oynadi",
-      "source": "gencgazete.net",
-      "source_role": "publisher",
-      "source_domain": "gencgazete.net",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.704719+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "gencgazete.net",
-          "source_domain": "gencgazete.net",
-          "url": "https://www.gencgazete.net/irem-sak-kimdir-kac-yasinda-nereli-hangi-dizi-ve-filmlerde-oynadi",
-          "title": "İrem Sak kimdir, kaç yaşında, nereli? Hangi dizi ve filmlerde oynadı?"
-        },
-        {
-          "source": "yerkoyhabergazetesi.com",
-          "source_domain": "yerkoyhabergazetesi.com",
-          "url": "https://yerkoyhabergazetesi.com/susuz-yaz-yeter-kimdir-irem-sak-kac-yasinda-nereli",
-          "title": "Susuz Yaz Yeter kimdir? İrem Sak kaç yaşında, nereli?"
-        }
-      ],
-      "publisher_domains": [
-        "gencgazete.net",
-        "yerkoyhabergazetesi.com"
+        "t24.com.tr"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
-      "event_member_count": 2,
-      "discovery_item_count": 0,
+      "event_member_count": 3,
+      "discovery_item_count": 1,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 20.0,
+      "popularity_score": 20.5,
       "possible_syndication": false,
       "verification_status": "manual_review_required",
       "publication_approved": false,
@@ -297,7 +239,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.705010+00:00",
+      "collected_at": "2027-01-01T20:19:24.167929+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -341,7 +283,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.705101+00:00",
+      "collected_at": "2027-01-01T20:19:24.168003+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -385,7 +327,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.705212+00:00",
+      "collected_at": "2027-01-01T20:19:24.168086+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -429,7 +371,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.705323+00:00",
+      "collected_at": "2027-01-01T20:19:24.168161+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -473,7 +415,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.705751+00:00",
+      "collected_at": "2027-01-01T20:19:24.168571+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -508,6 +450,50 @@
       "coverage_label": "multi_publisher"
     },
     {
+      "title": "Melis İşiten kimdir? O Ses Türkiye Yılbaşı Özel konuğu Melis İşiten kaç yaşında, nereli? Melis İşiten hayatı ve kariyeri",
+      "normalized_title": "melis isiten kimdir o ses turkiye yilbasi ozel konugu melis isiten kac yasinda nereli melis isiten hayati ve kariyeri",
+      "url": "https://www.haberturk.com/bilgi/foto/melis-isiten-kimdir-o-ses-turkiye-yilbasi-ozel-konugu-melis-isiten-kac-yasinda-nereli-melis-isiten-hayati-ve-kariyeri-3939233",
+      "source": "haberturk.com",
+      "source_role": "publisher",
+      "source_domain": "haberturk.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2027-01-01T20:19:24.168782+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/bilgi/foto/melis-isiten-kimdir-o-ses-turkiye-yilbasi-ozel-konugu-melis-isiten-kac-yasinda-nereli-melis-isiten-hayati-ve-kariyeri-3939233",
+          "title": "Melis İşiten kimdir? O Ses Türkiye Yılbaşı Özel konuğu Melis İşiten kaç yaşında, nereli? Melis İşiten hayatı ve kariyeri"
+        },
+        {
+          "source": "milliyet.com.tr",
+          "source_domain": "milliyet.com.tr",
+          "url": "https://www.milliyet.com.tr/galeri/toygan-avanoglu-kimdir-o-ses-turkiye-yilbasi-ozel-2027-konugu-toygan-avanoglu-kac-yasinda-nereli-7832034",
+          "title": "TOYGAN AVANOĞLU KİMDİR? O Ses Türkiye Yılbaşı Özel 2027 konuğu Toygan Avanoğlu kaç yaşında, nereli?"
+        }
+      ],
+      "publisher_domains": [
+        "haberturk.com",
+        "milliyet.com.tr"
+      ],
+      "publisher_count": 2,
+      "direct_article_count": 2,
+      "event_member_count": 2,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 20.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher"
+    },
+    {
       "title": "Woody Allen, Röportajında Kızıyla Evlendiği İddiasına Yanıt Verdi: \"Berbat Bir İnsanım!\"",
       "normalized_title": "woody allen roportajinda kiziyla evlendigi iddiasina yanit verdi berbat bir insanim",
       "url": "https://www.beyazperde.com/haberler/filmler/haberler-1000239520/",
@@ -517,7 +503,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.706075+00:00",
+      "collected_at": "2027-01-01T20:19:24.168928+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -561,7 +547,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.706661+00:00",
+      "collected_at": "2027-01-01T20:19:24.169237+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -596,16 +582,16 @@
       "coverage_label": "multi_publisher"
     },
     {
-      "title": "Bir dönemin tanınmış reklam yüzü Peter Walker hayatını kaybetti",
-      "normalized_title": "bir donemin taninmis reklam yuzu peter walker hayatini kaybetti",
-      "url": "https://www.cumhuriyet.com.tr/magazin/bir-donemin-taninmis-reklam-yuzu-peter-walker-hayatini-kaybetti-2569577",
-      "source": "cumhuriyet.com.tr",
+      "title": "O Ses Türkiye konuğu Toygan Avanoğlu kimdir? Toygan Avanoğlu kaç yaşında, nereli ve hangi dizilerde rol aldı?",
+      "normalized_title": "o ses turkiye konugu toygan avanoglu kimdir toygan avanoglu kac yasinda nereli ve hangi dizilerde rol aldi",
+      "url": "https://www.haberturk.com/bilgi/foto/o-ses-turkiye-konugu-toygan-avanoglu-kimdir-toygan-avanoglu-kac-yasinda-nereli-ve-hangi-dizilerde-rol-aldi-3939222",
+      "source": "haberturk.com",
       "source_role": "publisher",
-      "source_domain": "cumhuriyet.com.tr",
+      "source_domain": "haberturk.com",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.707219+00:00",
+      "collected_at": "2027-01-01T20:19:24.169586+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -613,19 +599,19 @@
         {
           "source": "cumhuriyet.com.tr",
           "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/magazin/bir-donemin-taninmis-reklam-yuzu-peter-walker-hayatini-kaybetti-2569577",
-          "title": "Bir dönemin tanınmış reklam yüzü Peter Walker hayatını kaybetti"
+          "url": "https://www.cumhuriyet.com.tr/yasam/toygan-avanoglu-kimdir-o-ses-turkiye-konugu-toygan-avanoglu-hangi-dizilerde-rol-aldi-2569619",
+          "title": "Toygan Avanoğlu kimdir? O Ses Türkiye konuğu Toygan Avanoğlu hangi dizilerde rol aldı?"
         },
         {
-          "source": "t24.com.tr",
-          "source_domain": "t24.com.tr",
-          "url": "https://t24.com.tr/dunya/sigara-reklamlariyla-taninan-oyuncu-peter-walker-99-yasinda-hayatini-kaybetti,1367159",
-          "title": "Sigara reklamlarıyla tanınan oyuncu Peter Walker 99 yaşında hayatını kaybetti"
+          "source": "haberturk.com",
+          "source_domain": "haberturk.com",
+          "url": "https://www.haberturk.com/bilgi/foto/o-ses-turkiye-konugu-toygan-avanoglu-kimdir-toygan-avanoglu-kac-yasinda-nereli-ve-hangi-dizilerde-rol-aldi-3939222",
+          "title": "O Ses Türkiye konuğu Toygan Avanoğlu kimdir? Toygan Avanoğlu kaç yaşında, nereli ve hangi dizilerde rol aldı?"
         }
       ],
       "publisher_domains": [
         "cumhuriyet.com.tr",
-        "t24.com.tr"
+        "haberturk.com"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -640,6 +626,43 @@
       "coverage_label": "multi_publisher"
     },
     {
+      "title": "Christian Bale, beyaz perdede canlandırmak istediği 3 MotoGP sürücüsünü açıkladı",
+      "normalized_title": "christian bale beyaz perdede canlandirmak istedigi 3 motogp surucusunu acikladi",
+      "url": "https://tr.motorsport.com/motogp/news/hollywood-yildizi-christian-bale-bir-filmde-canlandirmak-isteyecegi-3-motogp-surucusunu-acikladi/10885813/",
+      "source": "tr.motorsport.com",
+      "source_role": "publisher",
+      "source_domain": "tr.motorsport.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2027-01-01T20:19:24.167581+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "tr.motorsport.com",
+          "source_domain": "tr.motorsport.com",
+          "url": "https://tr.motorsport.com/motogp/news/hollywood-yildizi-christian-bale-bir-filmde-canlandirmak-isteyecegi-3-motogp-surucusunu-acikladi/10885813/",
+          "title": "Christian Bale, beyaz perdede canlandırmak istediği 3 MotoGP sürücüsünü açıkladı"
+        }
+      ],
+      "publisher_domains": [
+        "tr.motorsport.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
       "title": "Ata Demirer: Komedi bitti",
       "normalized_title": "ata demirer komedi bitti",
       "url": "https://www.hurriyet.com.tr/kelebek/hayat/ata-demirer-komedi-bitti-43434084",
@@ -649,7 +672,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.704344+00:00",
+      "collected_at": "2027-01-01T20:19:24.167643+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -686,7 +709,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.704442+00:00",
+      "collected_at": "2027-01-01T20:19:24.167690+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -714,29 +737,29 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Ata Demirer Yıllar Sonra İlk Kez Açıkladı! Avrupa Yakası'ndan Neden Ayrıldı? 'Bana Güle Güle Dedim'",
-      "normalized_title": "ata demirer yillar sonra ilk kez acikladi avrupa yakasi ndan neden ayrildi bana gule gule dedim",
-      "url": "https://www.cnnturk.com/magazin/galeri/ata-demirer-yillar-sonra-ilk-kez-acikladi-avrupa-yakasindan-neden-ayrildi-bana-gule-gule-dedim-3519371",
-      "source": "cnnturk.com",
+      "title": "Ata Demirer açıkladı: Avrupa Yakası’ndan neden ayrıldı?",
+      "normalized_title": "ata demirer acikladi avrupa yakasi ndan neden ayrildi",
+      "url": "https://t24.com.tr/magazin/ata-demirer-acikladi-avrupa-yakasindan-neden-ayrildi,1367010",
+      "source": "t24.com.tr",
       "source_role": "publisher",
-      "source_domain": "cnnturk.com",
+      "source_domain": "t24.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.704520+00:00",
+      "collected_at": "2027-01-01T20:19:24.167731+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "cnnturk.com",
-          "source_domain": "cnnturk.com",
-          "url": "https://www.cnnturk.com/magazin/galeri/ata-demirer-yillar-sonra-ilk-kez-acikladi-avrupa-yakasindan-neden-ayrildi-bana-gule-gule-dedim-3519371",
-          "title": "Ata Demirer Yıllar Sonra İlk Kez Açıkladı! Avrupa Yakası'ndan Neden Ayrıldı? 'Bana Güle Güle Dedim'"
+          "source": "t24.com.tr",
+          "source_domain": "t24.com.tr",
+          "url": "https://t24.com.tr/magazin/ata-demirer-acikladi-avrupa-yakasindan-neden-ayrildi,1367010",
+          "title": "Ata Demirer açıkladı: Avrupa Yakası’ndan neden ayrıldı?"
         }
       ],
       "publisher_domains": [
-        "cnnturk.com"
+        "t24.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
@@ -760,7 +783,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.704568+00:00",
+      "collected_at": "2027-01-01T20:19:24.167767+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -788,117 +811,6 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "İrem Sak İzleyiciden tam not aldı",
-      "normalized_title": "irem sak izleyiciden tam not aldi",
-      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/irem-sak-izleyiciden-tam-not-aldi-43434137",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.704612+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/irem-sak-izleyiciden-tam-not-aldi-43434137",
-          "title": "İrem Sak İzleyiciden tam not aldı"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "2026’ya ‘Yeter’li performans!",
-      "normalized_title": "2026 ya yeter li performans",
-      "url": "https://www.milliyet.com.tr/magazin/2026ya-yeterli-performans-7836660",
-      "source": "milliyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "milliyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.704658+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "milliyet.com.tr",
-          "source_domain": "milliyet.com.tr",
-          "url": "https://www.milliyet.com.tr/magazin/2026ya-yeterli-performans-7836660",
-          "title": "2026’ya ‘Yeter’li performans!"
-        }
-      ],
-      "publisher_domains": [
-        "milliyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Christian Bale, beyaz perdede canlandırmak istediği 3 MotoGP sürücüsünü açıkladı",
-      "normalized_title": "christian bale beyaz perdede canlandirmak istedigi 3 motogp surucusunu acikladi",
-      "url": "https://tr.motorsport.com/motogp/news/hollywood-yildizi-christian-bale-bir-filmde-canlandirmak-isteyecegi-3-motogp-surucusunu-acikladi/10885813/",
-      "source": "tr.motorsport.com",
-      "source_role": "publisher",
-      "source_domain": "tr.motorsport.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.704828+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "tr.motorsport.com",
-          "source_domain": "tr.motorsport.com",
-          "url": "https://tr.motorsport.com/motogp/news/hollywood-yildizi-christian-bale-bir-filmde-canlandirmak-isteyecegi-3-motogp-surucusunu-acikladi/10885813/",
-          "title": "Christian Bale, beyaz perdede canlandırmak istediği 3 MotoGP sürücüsünü açıkladı"
-        }
-      ],
-      "publisher_domains": [
-        "tr.motorsport.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
       "title": "Tuba Büyüküstün: Benimle Türkçe öğrendiler",
       "normalized_title": "tuba buyukustun benimle turkce ogrendiler",
       "url": "https://www.hurriyet.com.tr/kelebek/hayat/tuba-buyukustun-benimle-turkce-ogrendiler-43434148",
@@ -908,7 +820,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.704870+00:00",
+      "collected_at": "2027-01-01T20:19:24.167806+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -945,7 +857,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.704908+00:00",
+      "collected_at": "2027-01-01T20:19:24.167844+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -982,7 +894,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.705387+00:00",
+      "collected_at": "2027-01-01T20:19:24.168210+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1019,7 +931,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.705438+00:00",
+      "collected_at": "2027-01-01T20:19:24.168250+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1056,7 +968,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.705491+00:00",
+      "collected_at": "2027-01-01T20:19:24.168294+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1093,7 +1005,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.705544+00:00",
+      "collected_at": "2027-01-01T20:19:24.168335+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1130,7 +1042,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.705592+00:00",
+      "collected_at": "2027-01-01T20:19:24.168375+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1158,117 +1070,6 @@
       "coverage_label": "single_publisher"
     },
     {
-      "title": "Ayrılık, Paris Podyumu ve Yeni Film Derken Serenay Sarıkaya'nın Yılbaşı Dump'ında Kimin Olmadığı Belli Oldu!",
-      "normalized_title": "ayrilik paris podyumu ve yeni film derken serenay sarikaya nin yilbasi dump inda kimin olmadigi belli oldu",
-      "url": "https://onedio.com/haber/ayrilik-paris-podyumu-ve-yeni-film-derken-serenay-sarikaya-nin-yilbasi-dump-inda-kimin-olmadigi-belli-oldu-1407073",
-      "source": "onedio.com",
-      "source_role": "publisher",
-      "source_domain": "onedio.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.705655+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "onedio.com",
-          "source_domain": "onedio.com",
-          "url": "https://onedio.com/haber/ayrilik-paris-podyumu-ve-yeni-film-derken-serenay-sarikaya-nin-yilbasi-dump-inda-kimin-olmadigi-belli-oldu-1407073",
-          "title": "Ayrılık, Paris Podyumu ve Yeni Film Derken Serenay Sarıkaya'nın Yılbaşı Dump'ında Kimin Olmadığı Belli Oldu!"
-        }
-      ],
-      "publisher_domains": [
-        "onedio.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Ekin Koç: Tesadüfen oyuncu oldum",
-      "normalized_title": "ekin koc tesadufen oyuncu oldum",
-      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ekin-koc-tesadufen-oyuncu-oldum-43434139",
-      "source": "hurriyet.com.tr",
-      "source_role": "publisher",
-      "source_domain": "hurriyet.com.tr",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.705691+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "hurriyet.com.tr",
-          "source_domain": "hurriyet.com.tr",
-          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ekin-koc-tesadufen-oyuncu-oldum-43434139",
-          "title": "Ekin Koç: Tesadüfen oyuncu oldum"
-        }
-      ],
-      "publisher_domains": [
-        "hurriyet.com.tr"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
-      "title": "Ekin Koç sevgilisi kim, Ekin Koç sevgilisinden ayrıldı mı, Ekin Koç Irina Lunkova sevgili mi?",
-      "normalized_title": "ekin koc sevgilisi kim ekin koc sevgilisinden ayrildi mi ekin koc irina lunkova sevgili mi",
-      "url": "https://www.haberler.com/haber/ekin-koc-sevgilisi-kim-ekin-koc-sevgilisinden-20580330-haberi/",
-      "source": "haberler.com",
-      "source_role": "publisher",
-      "source_domain": "haberler.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.705809+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "haberler.com",
-          "source_domain": "haberler.com",
-          "url": "https://www.haberler.com/haber/ekin-koc-sevgilisi-kim-ekin-koc-sevgilisinden-20580330-haberi/",
-          "title": "Ekin Koç sevgilisi kim, Ekin Koç sevgilisinden ayrıldı mı, Ekin Koç Irina Lunkova sevgili mi?"
-        }
-      ],
-      "publisher_domains": [
-        "haberler.com"
-      ],
-      "publisher_count": 1,
-      "direct_article_count": 1,
-      "event_member_count": 1,
-      "discovery_item_count": 0,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 10.0,
-      "possible_syndication": false,
-      "verification_status": "manual_review_required",
-      "publication_approved": false,
-      "coverage_label": "single_publisher"
-    },
-    {
       "title": "Hikayesi, Kimliği Ve Kariyeriyle Özgün Bir İmza",
       "normalized_title": "hikayesi kimligi ve kariyeriyle ozgun bir imza",
       "url": "https://gq.com.tr/tony-ozkan-gq-moty-roportaji",
@@ -1278,7 +1079,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.705904+00:00",
+      "collected_at": "2027-01-01T20:19:24.168409+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1315,7 +1116,7 @@
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-01T15:13:05.705940+00:00",
+      "collected_at": "2027-01-01T20:19:24.168439+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -1329,6 +1130,191 @@
       ],
       "publisher_domains": [
         "gq.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Ayrılık, Paris Podyumu ve Yeni Film Derken Serenay Sarıkaya'nın Yılbaşı Dump'ında Kimin Olmadığı Belli Oldu!",
+      "normalized_title": "ayrilik paris podyumu ve yeni film derken serenay sarikaya nin yilbasi dump inda kimin olmadigi belli oldu",
+      "url": "https://onedio.com/haber/ayrilik-paris-podyumu-ve-yeni-film-derken-serenay-sarikaya-nin-yilbasi-dump-inda-kimin-olmadigi-belli-oldu-1407073",
+      "source": "onedio.com",
+      "source_role": "publisher",
+      "source_domain": "onedio.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2027-01-01T20:19:24.168487+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "onedio.com",
+          "source_domain": "onedio.com",
+          "url": "https://onedio.com/haber/ayrilik-paris-podyumu-ve-yeni-film-derken-serenay-sarikaya-nin-yilbasi-dump-inda-kimin-olmadigi-belli-oldu-1407073",
+          "title": "Ayrılık, Paris Podyumu ve Yeni Film Derken Serenay Sarıkaya'nın Yılbaşı Dump'ında Kimin Olmadığı Belli Oldu!"
+        }
+      ],
+      "publisher_domains": [
+        "onedio.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Ekin Koç: Tesadüfen oyuncu oldum",
+      "normalized_title": "ekin koc tesadufen oyuncu oldum",
+      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ekin-koc-tesadufen-oyuncu-oldum-43434139",
+      "source": "hurriyet.com.tr",
+      "source_role": "publisher",
+      "source_domain": "hurriyet.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2027-01-01T20:19:24.168516+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ekin-koc-tesadufen-oyuncu-oldum-43434139",
+          "title": "Ekin Koç: Tesadüfen oyuncu oldum"
+        }
+      ],
+      "publisher_domains": [
+        "hurriyet.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Ekin Koç sevgilisi kim, Ekin Koç sevgilisinden ayrıldı mı, Ekin Koç Irina Lunkova sevgili mi?",
+      "normalized_title": "ekin koc sevgilisi kim ekin koc sevgilisinden ayrildi mi ekin koc irina lunkova sevgili mi",
+      "url": "https://www.haberler.com/haber/ekin-koc-sevgilisi-kim-ekin-koc-sevgilisinden-20580330-haberi/",
+      "source": "haberler.com",
+      "source_role": "publisher",
+      "source_domain": "haberler.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2027-01-01T20:19:24.168616+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "haberler.com",
+          "source_domain": "haberler.com",
+          "url": "https://www.haberler.com/haber/ekin-koc-sevgilisi-kim-ekin-koc-sevgilisinden-20580330-haberi/",
+          "title": "Ekin Koç sevgilisi kim, Ekin Koç sevgilisinden ayrıldı mı, Ekin Koç Irina Lunkova sevgili mi?"
+        }
+      ],
+      "publisher_domains": [
+        "haberler.com"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Uraz Kaygılaroğlu'ndan Yeraltı itirafı. \"Beklentimin ötesinde oldu\"",
+      "normalized_title": "uraz kaygilaroglu ndan yeralti itirafi beklentimin otesinde oldu",
+      "url": "https://www.ntv.com.tr/yasam/galeri-uraz-kaygilaroglundan-yeralti-itirafi-beklentimin-otesinde-oldu-1758272",
+      "source": "ntv.com.tr",
+      "source_role": "publisher",
+      "source_domain": "ntv.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2027-01-01T20:19:24.168693+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "ntv.com.tr",
+          "source_domain": "ntv.com.tr",
+          "url": "https://www.ntv.com.tr/yasam/galeri-uraz-kaygilaroglundan-yeralti-itirafi-beklentimin-otesinde-oldu-1758272",
+          "title": "Uraz Kaygılaroğlu'ndan Yeraltı itirafı. \"Beklentimin ötesinde oldu\""
+        }
+      ],
+      "publisher_domains": [
+        "ntv.com.tr"
+      ],
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 10.0,
+      "possible_syndication": false,
+      "verification_status": "manual_review_required",
+      "publication_approved": false,
+      "coverage_label": "single_publisher"
+    },
+    {
+      "title": "Uraz Kaygılaroğlu'ndan 'Kurtlar Vadisi' açıklaması: \"Hayallerim gerçekleşti\"",
+      "normalized_title": "uraz kaygilaroglu ndan kurtlar vadisi aciklamasi hayallerim gerceklesti",
+      "url": "https://www.sozcu.com.tr/uraz-kaygilaroglu-ndan-kurtlar-vadisi-aciklamasi-hayallerim-gerceklesti-p395296",
+      "source": "sozcu.com.tr",
+      "source_role": "publisher",
+      "source_domain": "sozcu.com.tr",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2027-01-01T20:19:24.168729+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "sozcu.com.tr",
+          "source_domain": "sozcu.com.tr",
+          "url": "https://www.sozcu.com.tr/uraz-kaygilaroglu-ndan-kurtlar-vadisi-aciklamasi-hayallerim-gerceklesti-p395296",
+          "title": "Uraz Kaygılaroğlu'ndan 'Kurtlar Vadisi' açıklaması: \"Hayallerim gerçekleşti\""
+        }
+      ],
+      "publisher_domains": [
+        "sozcu.com.tr"
       ],
       "publisher_count": 1,
       "direct_article_count": 1,
