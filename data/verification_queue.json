@@ -1,20 +1,116 @@
 {
-  "generated_at": "2027-01-02T08:53:15.474317+00:00",
+  "generated_at": "2027-01-02T13:57:44.663246+00:00",
   "checked_count": 3,
   "publication_approved_count": 0,
   "note": "Başlık ve özet benzerliği geniş bir manuel inceleme aday listesi üretir. Adaylar haber doğrulaması, bağımsız teyit veya yayın onayı değildir.",
   "items": [
     {
-      "title": "Bir dönemin tanınmış reklam yüzü Peter Walker hayatını kaybetti",
-      "normalized_title": "bir donemin taninmis reklam yuzu peter walker hayatini kaybetti",
-      "url": "https://www.cumhuriyet.com.tr/magazin/bir-donemin-taninmis-reklam-yuzu-peter-walker-hayatini-kaybetti-2569577",
+      "title": "14 Bahar şarkısıyla tanınan Melih Görgün profesör unvanı aldı",
+      "normalized_title": "14 bahar sarkisiyla taninan melih gorgun profesor unvani aldi",
+      "url": "https://www.odatv.com/yasam/14-bahar-sarkisiyla-taninan-melih-gorgun-profesor-unvani-aldi-120177790",
+      "source": "odatv.com",
+      "source_role": "publisher",
+      "source_domain": "odatv.com",
+      "published_at": null,
+      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
+      "image_url": null,
+      "collected_at": "2027-01-02T13:57:05.008264+00:00",
+      "status": "publisher_article_decoded_from_google_news",
+      "discovery_source": "Google News Türkiye — Magazin gündemi",
+      "also_reported_by": [],
+      "source_articles": [
+        {
+          "source": "ntv.com.tr",
+          "source_domain": "ntv.com.tr",
+          "url": "https://www.ntv.com.tr/yasam/14-bahar-sarkisiyla-taninmisti-melih-gorgun-profesor-oldu-1758393",
+          "title": "14 Bahar şarkısıyla tanınmıştı. Melih Görgün profesör oldu"
+        },
+        {
+          "source": "milliyet.com.tr",
+          "source_domain": "milliyet.com.tr",
+          "url": "https://www.milliyet.com.tr/magazin/galeri/14-bahar-ile-hafizalara-kazinan-melih-gorgun-profesor-oldu-7838102",
+          "title": "'14 Bahar' ile hafızalara kazınan Melih Görgün profesör oldu"
+        },
+        {
+          "source": "odatv.com",
+          "source_domain": "odatv.com",
+          "url": "https://www.odatv.com/yasam/14-bahar-sarkisiyla-taninan-melih-gorgun-profesor-unvani-aldi-120177790",
+          "title": "14 Bahar şarkısıyla tanınan Melih Görgün profesör unvanı aldı"
+        }
+      ],
+      "publisher_domains": [
+        "milliyet.com.tr",
+        "ntv.com.tr",
+        "odatv.com"
+      ],
+      "publisher_count": 3,
+      "direct_article_count": 3,
+      "event_member_count": 3,
+      "discovery_item_count": 0,
+      "latest_published_at": null,
+      "age_hours": 48.0,
+      "popularity_score": 30.0,
+      "possible_syndication": false,
+      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
+      "publication_approved": false,
+      "coverage_label": "multi_publisher",
+      "source_page_check": {
+        "reachable": false,
+        "http_status": 403,
+        "page_title": "",
+        "og_title": "",
+        "description": "",
+        "error": "HTTP 403"
+      },
+      "independent_source_matches": [
+        {
+          "source": "ntv.com.tr",
+          "source_domain": "ntv.com.tr",
+          "title": "14 Bahar şarkısıyla tanınmıştı. Melih Görgün profesör oldu",
+          "summary": "",
+          "url": "https://www.ntv.com.tr/yasam/14-bahar-sarkisiyla-taninmisti-melih-gorgun-profesor-oldu-1758393",
+          "match_score": 0.75,
+          "shared_keywords": [
+            "bahar",
+            "gorgun",
+            "melih",
+            "profesor",
+            "sark"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        },
+        {
+          "source": "milliyet.com.tr",
+          "source_domain": "milliyet.com.tr",
+          "title": "'14 Bahar' ile hafızalara kazınan Melih Görgün profesör oldu",
+          "summary": "",
+          "url": "https://www.milliyet.com.tr/magazin/galeri/14-bahar-ile-hafizalara-kazinan-melih-gorgun-profesor-oldu-7838102",
+          "match_score": 0.62,
+          "shared_keywords": [
+            "bahar",
+            "gorgun",
+            "melih",
+            "nan",
+            "profesor"
+          ],
+          "match_basis": "title_and_context",
+          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
+        }
+      ],
+      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
+    },
+    {
+      "title": "TV8'de 14 yıllık dönem sona erdi: Furkan Dede resmen veda etti",
+      "normalized_title": "tv8 de 14 yillik donem sona erdi furkan dede resmen veda etti",
+      "url": "https://www.cumhuriyet.com.tr/yasam/tv8-de-14-yillik-donem-sona-erdi-furkan-dede-resmen-veda-etti-2570057",
       "source": "cumhuriyet.com.tr",
       "source_role": "publisher",
       "source_domain": "cumhuriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-02T08:52:38.885557+00:00",
+      "collected_at": "2027-01-02T13:57:05.010225+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
@@ -22,89 +118,19 @@
         {
           "source": "cumhuriyet.com.tr",
           "source_domain": "cumhuriyet.com.tr",
-          "url": "https://www.cumhuriyet.com.tr/magazin/bir-donemin-taninmis-reklam-yuzu-peter-walker-hayatini-kaybetti-2569577",
-          "title": "Bir dönemin tanınmış reklam yüzü Peter Walker hayatını kaybetti"
+          "url": "https://www.cumhuriyet.com.tr/yasam/tv8-de-14-yillik-donem-sona-erdi-furkan-dede-resmen-veda-etti-2570057",
+          "title": "TV8'de 14 yıllık dönem sona erdi: Furkan Dede resmen veda etti"
         },
         {
-          "source": "t24.com.tr",
-          "source_domain": "t24.com.tr",
-          "url": "https://t24.com.tr/dunya/sigara-reklamlariyla-taninan-oyuncu-peter-walker-99-yasinda-hayatini-kaybetti,1367159",
-          "title": "Sigara reklamlarıyla tanınan oyuncu Peter Walker 99 yaşında hayatını kaybetti"
+          "source": "halktv.com.tr",
+          "source_domain": "halktv.com.tr",
+          "url": "https://halktv.com.tr/magazin/tv-8de-14-yillik-donem-sona-erdi-1067893h",
+          "title": "TV 8'de 14 yıllık dönem sona erdi"
         }
       ],
       "publisher_domains": [
         "cumhuriyet.com.tr",
-        "t24.com.tr"
-      ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 3,
-      "discovery_item_count": 1,
-      "latest_published_at": null,
-      "age_hours": 48.0,
-      "popularity_score": 20.5,
-      "possible_syndication": false,
-      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
-      "publication_approved": false,
-      "coverage_label": "multi_publisher",
-      "source_page_check": {
-        "reachable": true,
-        "http_status": 200,
-        "page_title": "Bir dönemin tanınmış reklam yüzü Peter Walker hayatını kaybetti - Son Dakika Magazin Haberleri | Cumhuriyet",
-        "og_title": "Bir dönemin tanınmış reklam yüzü Peter Walker hayatını kaybetti",
-        "description": "Reklam kampanyalarının yanı sıra Broadway yapımları ve televizyon dizilerindeki rolleriyle tanınan oyuncu Peter Walker, 99 yaşında hayatını kaybetti. Oyuncunun ölüm haberini yeğeni Susan Thomas Walker duyurdu.",
-        "error": null
-      },
-      "independent_source_matches": [
-        {
-          "source": "t24.com.tr",
-          "source_domain": "t24.com.tr",
-          "title": "Sigara reklamlarıyla tanınan oyuncu Peter Walker 99 yaşında hayatını kaybetti",
-          "summary": "",
-          "url": "https://t24.com.tr/dunya/sigara-reklamlariyla-taninan-oyuncu-peter-walker-99-yasinda-hayatini-kaybetti,1367159",
-          "match_score": 0.54,
-          "shared_keywords": [
-            "kaybetti",
-            "peter",
-            "walker"
-          ],
-          "match_basis": "title_and_context",
-          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
-        }
-      ],
-      "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
-    },
-    {
-      "title": "Begüm Öner ile Ceyhun Fersoy’un minik kızı 10 aylık oldu! Karya’nın yüzünü gösterdiler",
-      "normalized_title": "begum oner ile ceyhun fersoy un minik kizi 10 aylik oldu karya nin yuzunu gosterdiler",
-      "url": "https://www.cnnturk.com/magazin/begum-oner-ile-ceyhun-fersoyun-minik-kizi-10-aylik-oldu-karyanin-yuzunu-gosterdiler-3518400",
-      "source": "cnnturk.com",
-      "source_role": "publisher",
-      "source_domain": "cnnturk.com",
-      "published_at": null,
-      "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
-      "image_url": null,
-      "collected_at": "2027-01-02T08:52:38.883292+00:00",
-      "status": "publisher_article_decoded_from_google_news",
-      "discovery_source": "Google News Türkiye — Magazin gündemi",
-      "also_reported_by": [],
-      "source_articles": [
-        {
-          "source": "milliyet.com.tr",
-          "source_domain": "milliyet.com.tr",
-          "url": "https://www.milliyet.com.tr/magazin/galeri/begum-oner-ve-ceyhun-fersoy-kizlarinin-yuzunu-ilk-kez-gosterdi-annesinin-kopyasi-7837292",
-          "title": "Begüm Öner ve Ceyhun Fersoy kızlarının yüzünü ilk kez gösterdi! 'Annesinin kopyası'"
-        },
-        {
-          "source": "cnnturk.com",
-          "source_domain": "cnnturk.com",
-          "url": "https://www.cnnturk.com/magazin/begum-oner-ile-ceyhun-fersoyun-minik-kizi-10-aylik-oldu-karyanin-yuzunu-gosterdiler-3518400",
-          "title": "Begüm Öner ile Ceyhun Fersoy’un minik kızı 10 aylık oldu! Karya’nın yüzünü gösterdiler"
-        }
-      ],
-      "publisher_domains": [
-        "cnnturk.com",
-        "milliyet.com.tr"
+        "halktv.com.tr"
       ],
       "publisher_count": 2,
       "direct_article_count": 2,
@@ -120,25 +146,23 @@
       "source_page_check": {
         "reachable": true,
         "http_status": 200,
-        "page_title": "Begüm Öner ile Ceyhun Fersoy’un minik kızı 10 aylık oldu! Karya’nın yüzünü gösterdiler - Son Dakika Magazin Haberleri",
-        "og_title": "Begüm Öner ile Ceyhun Fersoy’un minik kızı 10 aylık oldu! Karya’nın yüzünü gösterdiler - Magazin Haberleri",
-        "description": "Magazin Haberleri - Begüm Öner - Ceyhun Fersoy çifti 2015 yılında birlikte rol aldıkları dizide başlayan aşklarını evlilikle taçlandırmıştı. Sanal medya...",
+        "page_title": "TV8'de 14 yıllık dönem sona erdi: Furkan Dede resmen veda etti - Son Dakika Yaşam Haberleri | Cumhuriyet",
+        "og_title": "TV8'de 14 yıllık dönem sona erdi: Furkan Dede resmen veda etti",
+        "description": "Survivor 2027'nin sunucu kadrosundaki değişikliklerin ardından Acun Ilıcalı'nın ekibinde bir ayrılık daha yaşandı. Furkan Dede, 2013 yılından bu yana görev yaptığı TV8 ile yollarını ayırdığını duyurdu.",
         "error": null
       },
       "independent_source_matches": [
         {
-          "source": "milliyet.com.tr",
-          "source_domain": "milliyet.com.tr",
-          "title": "Begüm Öner ve Ceyhun Fersoy kızlarının yüzünü ilk kez gösterdi! 'Annesinin kopyası'",
+          "source": "halktv.com.tr",
+          "source_domain": "halktv.com.tr",
+          "title": "TV 8'de 14 yıllık dönem sona erdi",
           "summary": "",
-          "url": "https://www.milliyet.com.tr/magazin/galeri/begum-oner-ve-ceyhun-fersoy-kizlarinin-yuzunu-ilk-kez-gosterdi-annesinin-kopyasi-7837292",
-          "match_score": 0.56,
+          "url": "https://halktv.com.tr/magazin/tv-8de-14-yillik-donem-sona-erdi-1067893h",
+          "match_score": 0.72,
           "shared_keywords": [
-            "begum",
-            "ceyhun",
-            "fersoy",
-            "oner",
-            "yuzunu"
+            "donem",
+            "erdi",
+            "sona"
           ],
           "match_basis": "title_and_context",
           "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
@@ -147,76 +171,50 @@
       "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
     },
     {
-      "title": "Furkan Dede Survivor Panorama'dan neden ayrıldı? Hastalığı ne, tedavisi nasıl ilerledi?",
-      "normalized_title": "furkan dede survivor panorama dan neden ayrildi hastaligi ne tedavisi nasil ilerledi",
-      "url": "https://www.milligazete.com.tr/furkan-dede-survivor-panoramadan-neden-ayrildi-hastaligi-ne-tedavisi-nasil-ilerledi",
-      "source": "milligazete.com.tr",
+      "title": "Uraz Kaygılaroğlu: İyi ki Ada'nın annesi sensin",
+      "normalized_title": "uraz kaygilaroglu iyi ki ada nin annesi sensin",
+      "url": "https://www.hurriyet.com.tr/kelebek/hayat/uraz-kaygilaroglu-iyi-ki-adanin-annesi-sensin-43434888",
+      "source": "hurriyet.com.tr",
       "source_role": "publisher",
-      "source_domain": "milligazete.com.tr",
+      "source_domain": "hurriyet.com.tr",
       "published_at": null,
       "summary": "Yayıncı bağlantısı Google News bağlantı çözücüsüyle doğrudan URL olarak elde edildi.",
       "image_url": null,
-      "collected_at": "2027-01-02T08:52:38.883676+00:00",
+      "collected_at": "2027-01-02T13:57:05.007653+00:00",
       "status": "publisher_article_decoded_from_google_news",
       "discovery_source": "Google News Türkiye — Magazin gündemi",
       "also_reported_by": [],
       "source_articles": [
         {
-          "source": "milligazete.com.tr",
-          "source_domain": "milligazete.com.tr",
-          "url": "https://www.milligazete.com.tr/furkan-dede-survivor-panoramadan-neden-ayrildi-hastaligi-ne-tedavisi-nasil-ilerledi",
-          "title": "Furkan Dede Survivor Panorama'dan neden ayrıldı? Hastalığı ne, tedavisi nasıl ilerledi?"
-        },
-        {
-          "source": "haberler.com",
-          "source_domain": "haberler.com",
-          "url": "https://www.haberler.com/haber/furkan-dede-neden-yok-tv-8den-ayrildi-mi-2027-20583264-haberi/",
-          "title": "Furkan Dede neden yok, TV 8'den ayrıldı mı? 2027 Survivor Panorama'da Furkan Dede neden yok?"
+          "source": "hurriyet.com.tr",
+          "source_domain": "hurriyet.com.tr",
+          "url": "https://www.hurriyet.com.tr/kelebek/hayat/uraz-kaygilaroglu-iyi-ki-adanin-annesi-sensin-43434888",
+          "title": "Uraz Kaygılaroğlu: İyi ki Ada'nın annesi sensin"
         }
       ],
       "publisher_domains": [
-        "haberler.com",
-        "milligazete.com.tr"
+        "hurriyet.com.tr"
       ],
-      "publisher_count": 2,
-      "direct_article_count": 2,
-      "event_member_count": 2,
+      "publisher_count": 1,
+      "direct_article_count": 1,
+      "event_member_count": 1,
       "discovery_item_count": 0,
       "latest_published_at": null,
       "age_hours": 48.0,
-      "popularity_score": 20.0,
+      "popularity_score": 10.0,
       "possible_syndication": false,
-      "verification_status": "publisher_coverage_candidates_need_manual_confirmation",
+      "verification_status": "source_page_reachable_no_second_source_match",
       "publication_approved": false,
-      "coverage_label": "multi_publisher",
+      "coverage_label": "single_publisher",
       "source_page_check": {
         "reachable": true,
         "http_status": 200,
-        "page_title": "Furkan Dede Survivor Panorama'dan neden ayrıldı? Hastalığı ne, tedavisi nasıl ilerledi? - Milli Gazete",
-        "og_title": "Furkan Dede Survivor Panorama'dan neden ayrıldı? Hastalığı ne, tedavisi nasıl ilerledi?",
-        "description": "Survivor Panorama ve Survivor Ekstra programlarının sunucu ve yorumcularından Furkan Dede, TV8 ile yollarını ayırdığını duyurdu. 2013 yılında başlayan…",
+        "page_title": "Uraz Kaygılaroğlu: İyi ki Ada'nın annesi sensin - Magazin Haberleri",
+        "og_title": "Uraz Kaygılaroğlu: İyi ki Ada'nın annesi sensin",
+        "description": "URAZ Kaygılaroğlu, eski eşi Melis İşiten’in sunduğu ‘Zaten Şov’un yeni yıl bölümüne konuk oldu. ",
         "error": null
       },
-      "independent_source_matches": [
-        {
-          "source": "haberler.com",
-          "source_domain": "haberler.com",
-          "title": "Furkan Dede neden yok, TV 8'den ayrıldı mı? 2027 Survivor Panorama'da Furkan Dede neden yok?",
-          "summary": "",
-          "url": "https://www.haberler.com/haber/furkan-dede-neden-yok-tv-8den-ayrildi-mi-2027-20583264-haberi/",
-          "match_score": 0.59,
-          "shared_keywords": [
-            "ayr",
-            "dede",
-            "furkan",
-            "neden",
-            "panorama",
-            "survivor"
-          ],
-          "match_basis": "title_and_context",
-          "discovery_method": "Google News üzerinden bulunan yayıncı kapsamı; bağımsız doğrulama değildir"
-        }
-      ],
+      "independent_source_matches": [],
       "verification_note": "Google News üzerinden bulunan yayıncı kapsamı manuel inceleme adaylarıdır; bunlar doğrulanmış haber veya bağımsız teyit değildir. Sayfa erişimi haberi doğrulamaz. Yayın öncesinde olayın bağlamı, kaynağın bağımsızlığı ve görsel kullanım hakkı ayrıca kontrol edilmelidir."
     }
   ]
